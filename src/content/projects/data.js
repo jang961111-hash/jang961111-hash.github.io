@@ -750,7 +750,7 @@ export const portfolioProjects = [
     },
     title: {
       ko: "P-Match | 팀 전체를 막던 인증 오류의 원인을 찾아 재현하고 검증한 B2B 조달 매칭 플랫폼",
-      en: "P-Match | Tracing, Reproducing, and Verifying the Auth Error That Blocked a B2B Procurement Platform Team",
+      en: "P-Match | Tracing, Reproducing, and Verifying the Auth Error That Blocked the Whole Team on a B2B Procurement Platform",
     },
     summary: {
       ko: "구매기업과 공급기업을 잇는 B2B 조달 매칭 서비스의 6명 팀 실습입니다. User 도메인을 맡아 **팀 전체를 막던 role 충돌의 원인을 규명**하고, 해결안과 검증 테스트 14건을 만들었습니다.",
@@ -760,7 +760,7 @@ export const portfolioProjects = [
       what: { ko: "구매기업과 공급기업을 잇는 B2B 조달 매칭 서비스, SKALA 4기 6명 팀 실습(User 도메인 담당)", en: "B2B procurement matching service, SKALA Cohort 4 six-person team lab (User domain owner)" },
       pain: { ko: "구매기업과 공급기업 담당자가 로그인해도 내 정보 조회가 500 오류로 실패, 원인인 role 값 충돌이 팀 전체를 막음", en: "Buyer and supplier users hit a 500 error on profile lookup after login; the cause, a role-value clash, blocked the whole team" },
       solution: { ko: "충돌 원인 규명, 재현표, 해결안 A, B, C 제시와 OAuth2 로그인 흐름", en: "Root-cause analysis, a reproduction table, three fix options, and an OAuth2 login flow" },
-      how: { ko: "변환기 코드는 팀원이 작성하고, 본인은 검증 테스트 14건 작성(인증 서버는 모의 객체로 대체)", en: "A teammate wrote the converter; I wrote 14 verification tests (auth server replaced by a mock)" },
+      how: { ko: "변환기 코드는 팀원이 작성하고, 본인은 검증 테스트 14건 작성(UserServiceTest 8건은 Mockito 단위 시험, RoleConverterTest 6건)", en: "A teammate wrote the converter; I wrote 14 verification tests (8 Mockito unit tests in UserServiceTest, 6 in RoleConverterTest)" },
       effect: { ko: "본인 작성 검증 테스트 14건 통과\n한계: 실제 HTTP 500에서 200으로 바뀌는 과정은 미측정", en: "All 14 of my verification tests pass\nLimit: the real HTTP 500-to-200 change was not measured" },
     },
     context: {
@@ -777,8 +777,8 @@ export const portfolioProjects = [
         en: "The planned in-service login was impossible because the auth server did not support it\nSwitched to the OAuth2 Authorization Code Flow\nA reproduction table showed the conflict came from the difference between the two services' enum definitions, not from a defect on one side",
       },
       solution: {
-        ko: "원인 규명 → 재현표 작성 → 해결안 A, B, C 제시(A안은 저장 값과 도메인 값을 변환기로 분리)\n변환기 코드는 팀원이 작성, 저는 **검증 테스트 14건** 작성(매핑, 역매핑, 과도기 값, null, 예외, 왕복)\n로그아웃 오류 수정, 401 시 토큰 자동 갱신, OAuth2 state 파라미터 추가\n커밋된 환경 파일을 발견해 무시 규칙 추가와 팀 공유",
-        en: "Root cause → reproduction table → three options (option A separates stored values from domain values with a converter)\nA teammate wrote the converter; I wrote **14 verification tests** (mapping, reverse mapping, transitional values, null, exceptions, round trip)\nFixed logout, added automatic token refresh on 401, and added the OAuth2 state parameter\nFound a committed environment file, added an ignore rule, and told the team",
+        ko: "원인 규명 → 재현표 작성 → 해결안 A, B, C 제시(A안은 저장 값과 도메인 값을 변환기로 분리)\n변환기 코드는 팀원이 작성, 저는 **검증 테스트 14건** 작성(RoleConverterTest 6건: 매핑, 역매핑, 과도기 값, null, 예외, 왕복 / UserServiceTest 8건)\n로그아웃 오류 수정, 401 시 토큰 자동 갱신, OAuth2 state 파라미터 추가\n커밋된 환경 파일을 발견해 무시 규칙 추가와 팀 공유",
+        en: "Root cause → reproduction table → three options (option A separates stored values from domain values with a converter)\nA teammate wrote the converter; I wrote **14 verification tests** (6 in RoleConverterTest: mapping, reverse mapping, transitional values, null, exceptions, round trip / 8 in UserServiceTest)\nFixed logout, added automatic token refresh on 401, and added the OAuth2 state parameter\nFound a committed environment file, added an ignore rule, and told the team",
       },
     },
     team: {
@@ -811,12 +811,12 @@ export const portfolioProjects = [
     },
     proof: {
       ko: [
-        "내 담당 범위 밖에서 생긴 문제도 재현표로 원인을 좁혀 팀이 결정할 수 있게 정리",
-        "한계: 인증 서버는 모의 객체로 대체했고, 실제 HTTP 500에서 200으로 바뀌는 과정은 측정하지 못함",
+        "고칠 수 없는 인증 서버와 맞물린 문제를 재현표로 원인을 좁혀 팀이 결정할 수 있게 정리",
+        "한계: 테스트는 단위 시험이라 실제 인증 서버를 띄워 HTTP 500에서 200으로 바뀌는 과정은 측정하지 못함",
       ],
       en: [
-        "For a problem outside my own scope, I narrowed the cause with a reproduction table so the team could decide",
-        "Limit: the auth server was mocked, and the real HTTP 500-to-200 change was not measured",
+        "For a problem tied to an auth server we could not modify, I narrowed the cause with a reproduction table so the team could decide",
+        "Limit: these are unit tests, so the real HTTP 500-to-200 change with a running auth server was not measured",
       ],
     },
     metrics: [
@@ -848,8 +848,18 @@ export const portfolioProjects = [
       en: ["user-service README", "Reproduction table and options", "Verification tests"],
     },
     interviewQuestions: {
-      ko: [],
-      en: [],
+      ko: [
+        "/api/users/me 500 오류의 원인이 역할 값 정의 차이라는 것을 어떻게 확인했나요?",
+        "팀원이 A안을 구현한 뒤, 본인의 테스트는 무엇을 확인했나요?",
+        "변환기는 팀원이 작성했는데, 본인의 검증 테스트는 무엇을 지켜 주나요?",
+        "계획한 로그인 방식이 불가능하다는 것을 알았을 때 어떻게 바꿨나요?",
+      ],
+      en: [
+        "How did you confirm that the /api/users/me 500 error came from mismatched role definitions?",
+        "After a teammate implemented option A, what did your tests confirm?",
+        "A teammate wrote the converter. What do your verification tests protect?",
+        "When the planned login approach turned out to be impossible, how did you change course?",
+      ],
     },
     heroImage: "/projects/skala-p-match/role_enum_troubleshooting.webp",
     screenshots: [
