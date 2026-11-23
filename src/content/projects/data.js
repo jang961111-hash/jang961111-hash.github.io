@@ -2888,16 +2888,16 @@ export const portfolioProjects = [
   },
   {
     slug: "chronicle",
-    stack: ["React Native", "Figma"],
+    stack: ["React Native", "Expo", "FastAPI"],
     status: "completed",
-    sortDate: "2025-08-23",
+    sortDate: "2025-08-31",
     period: {
-      ko: "2025.08",
-      en: "Aug 2025",
+      ko: "2025.07.31 접수 - 2025.08.31 오프라인 본선",
+      en: "Jul 31 entry - Aug 31, 2025 offline finals",
     },
     category: {
-      ko: "신한은행 X SSAFY 해커톤",
-      en: "Shinhan Bank X SSAFY hackathon",
+      ko: "2025 Shinhan Hackathon with SSAFY",
+      en: "2025 Shinhan Hackathon with SSAFY",
     },
     title: {
       ko: "Campus Chronicle | 대학생의 성장 데이터를 금융 가치로 잇는 서비스",
@@ -2905,18 +2905,18 @@ export const portfolioProjects = [
     },
     summary: {
       ko: "대학생의 학습, 활동 데이터를 금융 가치와 연결한 플랫폼입니다. **성장 과정으로 신뢰를 쌓고** 금융 혜택을 받습니다.",
-      en: "A platform where students link learning and activity data to financial value, proving trust based on their growth process.",
+      en: "A platform where students link learning and activity data to financial value, building trust through their growth process.",
     },
     brief: {
-      what: { ko: "대학생 성장 데이터를 금융 가치와 잇는 앱, 신한은행 X SSAFY 해커톤 팀 언더독(5인), UI/UX 디자인과 프론트엔드", en: "App linking student growth data to financial value; Team Underdog (5), Shinhan Bank X SSAFY hackathon; UI/UX design and frontend" },
+      what: { ko: "대학생 성장 데이터를 금융 가치와 잇는 앱, 2025 신한 해커톤 with SSAFY 팀 언더독(5인), 본선 진출, 수상 없음", en: "App linking student growth data to financial value; Team Underdog (5) at the 2025 Shinhan Hackathon with SSAFY; reached the finals, no award" },
       pain: { ko: "소득과 자산이 없는 대학생은 금융 이용이 어렵고 활동 이력은 평가에 반영되지 않음", en: "Students without income or assets struggle to use finance, and activity history is not reflected in evaluation" },
       solution: { ko: "출결, 도서관 이용, 소비 같은 비금융 데이터를 대안신용점수로 환산하는 서비스", en: "A service converting non-financial data such as attendance, library use, and spending into an alternative credit score" },
-      how: { ko: "본인은 Figma로 앱과 게임 UI/UX를 설계하고 서브 화면(퀘스트, 크로니클 피드) 구현", en: "I designed the app and game UI/UX in Figma and built sub-screens (quests, chronicle feed)" },
+      how: { ko: "팀이 FastAPI와 React Native(Expo)로 구현(코드 커밋은 팀장이 대부분), 본인은 발표 마무리 서사를 제안하고 개발 기획서와 역할분담표를 팀 저장소에 올림", en: "The team built it with FastAPI and React Native (Expo), with most code commits by the team lead; I proposed the closing story of the pitch and uploaded the proposal and role plan to the team repo" },
       effect: { ko: "기대 효과: 우대금리 등 실질 혜택과 연결(팀 기획서의 구조, 측정 결과 없음)", en: "Expected: linkage to real benefits such as preferential rates (structure in the team proposal; no measured result)" },
     },
     context: {
-      ko: "금융 이력이 부족한 씬파일러(Thin-filer) 대학생을 위한 서비스 디자인과 프론트엔드 사례\n활동 기록을 신뢰 데이터로 전환하려 한 시도",
-      en: "Service design and frontend case for thin-filer university students with little financial history\nAn attempt to turn activity records into trust data",
+      ko: "금융 이력이 부족한 씬파일러(Thin-filer) 대학생을 위한 팀 해커톤 프로젝트\n활동 기록을 신뢰 데이터로 전환하려 한 시도, 결과는 본선 진출과 참가 수료증",
+      en: "A team hackathon project for thin-filer university students with little financial history\nAn attempt to turn activity records into trust data; reached the finals and received a participation certificate",
     },
     story: {
       problem: {
@@ -2924,74 +2924,74 @@ export const portfolioProjects = [
         en: "University students face big limits using financial services because they have no income or assets\nPotential and activity history are not reflected in existing financial evaluation",
       },
       insight: {
-        ko: "학업 성취도, 대외 활동 등 '성장 데이터'를 정량화하면 대학생용 신용 평가 모델이 가능하다고 판단",
-        en: "Quantifying 'growth data' like academic achievement and extracurriculars could enable a new credit model specifically for students.",
+        ko: "팀은 학업 성취도, 대외 활동 등 '성장 데이터'를 정량화하면 대학생용 신용 평가 모델이 가능하다고 판단",
+        en: "The team judged that quantifying 'growth data' like academic achievement and extracurriculars could enable a new credit model specifically for students.",
       },
       solution: {
-        ko: "React Native 앱 설계\n출결, 도서관 이용, 소비 내역 같은 비금융 데이터를 '캠퍼스 크레도' 대안신용점수로 환산\n스킬 트리와 2D 픽셀 육성 게임(Phaser.js WebView)으로 성장 시각화",
-        en: "Designed a React Native app\nConverts non-financial data such as attendance, library use, and spending into a 'Campus Credo' alternative credit score\nVisualizes growth with a skill tree and a 2D pixel companion game (Phaser.js in WebView)",
+        ko: "팀이 React Native 앱으로 구현\n출결, 도서관 이용, 소비 내역 같은 비금융 데이터를 '캠퍼스 크레도' 대안신용점수로 환산\n스킬 트리와 2D 픽셀 육성 게임(Phaser.js WebView)으로 성장 시각화",
+        en: "The team built a React Native app\nConverts non-financial data such as attendance, library use, and spending into a 'Campus Credo' alternative credit score\nVisualizes growth with a skill tree and a 2D pixel companion game (Phaser.js in WebView)",
       },
     },
     team: {
-      ko: "팀 언더독(5인)",
-      en: "Team Underdog (5 members)",
+      ko: "팀 언더독(5인), 코드 커밋은 팀장이 대부분",
+      en: "Team Underdog (5 members); most code commits by the team lead",
     },
     role: {
-      ko: "UI/UX 디자인, 프론트엔드 | Figma로 앱과 게임 전체 UI/UX 설계, 디자인 시스템과 컴포넌트 관리, React Native 서브 화면(퀘스트, 크로니클 피드) 구현",
-      en: "UI/UX Design & Frontend | End-to-end app/game UI/UX in Figma, design system & components, React Native sub-screens (quests, chronicle feed)",
+      ko: "팀원 | 계획표상 담당은 디자인(Figma)과 프론트엔드, 기록으로 확인되는 기여는 발표 마무리 서사 제안, 팀 운영 정보 정리, 개발 기획서와 역할분담표 저장소 업로드",
+      en: "Team member | Assigned design (Figma) and frontend in the role plan; contributions on record are the pitch's closing story, team logistics notes, and uploading the proposal and role plan to the repo",
     },
     tags: {
-      ko: ["핀테크", "성장 데이터", "UI/UX 디자인", "금융 UX"],
-      en: ["Fintech", "Growth data", "UI/UX design", "Financial UX"],
+      ko: ["핀테크", "성장 데이터", "해커톤", "금융 UX"],
+      en: ["Fintech", "Growth data", "Hackathon", "Financial UX"],
     },
     highlights: {
       ko: [
-        "대학생의 금융 소외(씬파일러) 문제를 '증명 가능한 성장 데이터의 부재'로 정의",
-        "비금융 활동을 **'캠퍼스 크레도' 대안신용점수**로 환산해 우대금리 등 실질 혜택과 연결하는 구조 설계",
-        "노력이 쌓이는 과정을 **스킬 트리와 2D 픽셀 캐릭터 육성**으로 보여주는 게이미피케이션 UX 디자인",
-        "Figma 디자인 시스템과 React Native 컴포넌트 관리 담당(팀 기획서에 역할 명시)",
+        "팀은 대학생의 금융 소외(씬파일러) 문제를 '증명 가능한 성장 데이터의 부재'로 정의",
+        "팀은 비금융 활동을 **'캠퍼스 크레도' 대안신용점수**로 환산해 우대금리 등 혜택과 연결하는 구조를 기획",
+        "노력이 쌓이는 과정을 **스킬 트리와 캐릭터 육성**으로 보여 주는 게이미피케이션(팀 기획)",
+        "본인은 '독립 앱으로 만들었지만 헤이영캠퍼스와 솔앱의 이 자리에 붙으면 좋겠다'는 **발표 마무리 서사를 제안**",
       ],
       en: [
-        "Defined student financial exclusion (thin-filers) as a lack of provable growth data.",
-        "Designed the structure converting non-financial activity into a 'Campus Credo' score tied to real benefits like preferential rates.",
-        "Designed gamification UX visualizing growth via skill trees and a 2D pixel companion.",
-        "Owned the Figma design system and React Native component management (role stated in the team proposal).",
+        "The team defined student financial exclusion (thin-filers) as a lack of provable growth data.",
+        "The team planned a structure converting non-financial activity into a 'Campus Credo' score tied to benefits like preferential rates.",
+        "Gamification showing growth through a skill tree and a character (team plan).",
+        "I proposed the pitch's closing story: a standalone app that would fit into specific spots in the bank's existing student and banking apps.",
       ],
     },
     proof: {
       ko: [
-        "사용자 문제를 **금융 비즈니스 구조 안에서** 풀어 본 시도",
-        "복잡한 평가 과정을 **따라가기 쉬운 사용자 흐름**으로 설계",
+        "사용자 문제를 **은행의 기존 앱 안에서** 풀어 보자는 발표 방향 제안",
+        "디자인과 기획 기여가 저장소 밖에만 남았던 경험에서, **비개발 기여도 이슈와 문서로 저장소에 남긴다**는 기준을 세움",
       ],
       en: [
-        "Shows a perspective of solving user problems within financial business models.",
-        "Demonstrates ability to design intuitive flows for complex evaluation processes.",
+        "Proposed solving the user problem inside the bank's existing apps.",
+        "Because my design and planning work stayed outside the repo, I set a rule to leave non-code contributions in the repo as issues and documents.",
       ],
     },
     metrics: [
       {
-        value: "Credit",
+        value: "본선",
         label: {
-          ko: "신용 평가 모델 대안 제시",
-          en: "Alternative credit model",
+          ko: "본선 진출, 수상 없음(참가 수료증)",
+          en: "Reached the finals; no award (participation certificate)",
         },
       },
       {
         label: {
-          ko: "앱과 게임 UI/UX 설계",
-          en: "App and game UI/UX design",
+          ko: "팀 5인, 온라인 개발 3주와 오프라인 본선 3일",
+          en: "Team of 5; 3 weeks online, 3-day offline finals",
         },
       },
       {
         label: {
-          ko: "팀 기획서에 금융 API 연동 포함(본인 역할은 디자인)",
-          en: "Financial API integration in the team proposal (my role: design)",
+          ko: "팀 기획서에 금융 API 연동 포함(팀 몫)",
+          en: "Financial API integration in the team proposal (team work)",
         },
       },
     ],
     artifacts: {
-      ko: ["개발 기획서(11p)", "서비스 흐름도", "ERD, 시스템 아키텍처"],
-      en: ["Development proposal (11p)", "Service flow diagram", "ERD & system architecture"],
+      ko: ["팀 개발 기획서", "서비스 흐름도", "ERD, 시스템 아키텍처"],
+      en: ["Team development proposal", "Service flow diagram", "ERD & system architecture"],
     },
     media: {
       presentationHref: "/projects/chronicle/chronicle-proposal.pdf",
@@ -3000,8 +3000,8 @@ export const portfolioProjects = [
         en: "Development Proposal",
       },
       presentationLabel: {
-        ko: "팀 언더독 개발 기획서 보기(PDF, 11p)",
-        en: "View team proposal (PDF, 11p)",
+        ko: "팀 언더독 개발 기획서 보기(PDF, 요약서와 역할 분담 쪽 제외 9p)",
+        en: "View team proposal (PDF, 9p, summary and role pages removed)",
       },
     },
     heroImage: "/projects/chronicle/cover-app-mockup.webp",

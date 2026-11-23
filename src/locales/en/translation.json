@@ -137,23 +137,23 @@
         }
       },
       "campuschronicle": {
-        "title": "Campus Chronicle | Growth Data-Driven Financial Service",
-        "context": "An attempt to transform student growth data into trust data for thin-filers lacking financial history.",
-        "summary": "A platform where students link learning and activity data to financial value, proving trust based on their growth process.",
+        "title": "Campus Chronicle | Growth-Data Financial Service for Students",
+        "context": "A Team Underdog (5) project at the 2025 Shinhan Hackathon with SSAFY; reached the finals, no award.",
+        "summary": "The team planned and built an app that turns students' non-financial activity into an alternative credit score linked to bank benefits.",
         "metrics": {
-          "1": "Entry for the Shinhan Bank SSAFY hackathon",
-          "2": "Defined student financial exclusion as the absence of provable growth data",
-          "3": "Designed the user journey and screens that convert activity records into financial value"
+          "1": "Reached the finals of the 2025 Shinhan Hackathon with SSAFY; no award",
+          "2": "The team defined student financial exclusion as a lack of provable growth data",
+          "3": "I proposed the pitch's closing story of fitting into the bank's existing apps"
         },
-        "problem": "Students face significant financial barriers due to lack of income or assets, as their potential and activity history are ignored by traditional models.",
-        "insight": "Quantifying 'growth data' like academic achievement and extracurriculars could enable a new credit model specifically for students.",
-        "architecture": "Designed UX around data submission flows and a user journey that translates activities into financial value.",
-        "role": "Design & Frontend | Figma UI/UX design and screen implementation",
-        "learning": "Learned how data-driven trust design impacts user experience in the financial domain.",
+        "problem": "Students without income or assets struggle to use finance, and activity history is not reflected in evaluation.",
+        "insight": "The team judged that quantifying growth data could enable a student credit model.",
+        "architecture": "The team built it with FastAPI and React Native (Expo); most code commits were by the team lead.",
+        "role": "Team member | Design and frontend in the role plan; contributions on record are the pitch story and uploading planning documents",
+        "learning": "Learned that non-code contributions should also be left in the repo as issues and documents.",
         "proof": {
-          "1": "Scoped what was actually feasible inside a heavily regulated financial domain.",
-          "2": "Simplified complex evaluation processes into step-by-step user flows.",
-          "3": "Checked the idea's feasibility by pairing planning with UI implementation."
+          "1": "Proposed solving the user problem inside the bank's existing apps.",
+          "2": "Organized and shared team logistics and planning documents.",
+          "3": "Reflected on contributions left outside the repo and set a recording rule."
         }
       }
     },
