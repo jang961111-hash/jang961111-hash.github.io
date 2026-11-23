@@ -1370,7 +1370,7 @@ export const portfolioProjects = [
       pain: { ko: "어머니의 질문에 답하기까지 47분간 어머니는 혼자였고, 판단을 대신하면 어머니에게 남는 것이 없음", en: "My mother waited 47 minutes alone for my answer, and judging for her left her with nothing" },
       solution: { ko: "판별해 주지 않고 질문으로 이끄는 「어머니의 판별 카드」 코치 프롬프트", en: "A 'Mother's Judgment Card' coach prompt that guides with questions instead of judging" },
       how: { ko: "AI는 답 대신 질문을 던져 이상한 곳을 직접 찾게 하고, 직접 찾은 것만 카드에 축적", en: "AI asks questions so parents find what looks wrong themselves; only self-found items go on the card" },
-      effect: { ko: "Life AX 부문 최우수상 수상(개인)", en: "Won the Top Excellence Award, Life AX category (individual)" },
+      effect: { ko: "Life AX 부문 최우수상 수상(개인), 총 480건 접수, 부문별 최우수상 1명(전체 수상자 12명)", en: "Won the Top Excellence Award, Life AX category (individual); 480 entries in total, one Top Excellence winner per category (12 award winners overall)" },
     },
     cardRole: {
       ko: "문제 정의, 서비스 기획(개인 출품)",
@@ -1510,8 +1510,8 @@ export const portfolioProjects = [
       {
         src: "/projects/skt-prompt/four-step-flow.webp",
         alt: {
-          ko: "따라 하는 법 4단계",
-          en: "The four steps to follow",
+          ko: "제출 자료의 '따라 하는 법' 4단계(자녀와 부모님이 쓰는 순서, 프롬프트 내부 5단계와 별개)",
+          en: "The four-step how-to for families (separate from the prompt's five internal steps)",
         },
       },
       {
@@ -1522,7 +1522,19 @@ export const portfolioProjects = [
         },
       },
     ],
-    sections: [],
+    sections: [
+      {
+        id: "review",
+        title: {
+          ko: "외부 평가",
+          en: "External Review",
+        },
+        body: {
+          ko: "SKT 뉴스룸 수상작 소개(2026.09.02)의 심사평\n\"일회성 판별이 아니라 판단 능력을 남기는 방식으로, AI가 알려준 항목은 카드에 넣지 못하게 해 설계 의도가 실제 기록에서도 유지된 점이 돋보였다\"\n심사평이 짚은 부분은 제약 6번('AI가 알려준 것은 카드에 넣지 마라'), 여기서 '기록'은 출품작에 담은 모의 실행 대화의 판별 카드(실사용 기록 아님)",
+          en: "Judges' comment from the SKT Newsroom feature on winning entries (Sep 2, 2026, translated)\n\"Instead of a one-off verdict, it builds lasting judgment; by keeping items the AI pointed out off the card, the design intent held up in the card records of its demo runs.\"\nThe part the judges singled out is constraint 6 ('Do not add what the AI pointed out to the card'); the 'records' are the judgment cards in the simulated conversations included in the entry, not records of real use",
+        },
+      },
+    ],
     artifacts: {
       ko: ["공모전 출품작"],
       en: ["Contest entry"],
@@ -1530,9 +1542,13 @@ export const portfolioProjects = [
     interviewQuestions: {
       ko: [
         "왜 '판별해주는 AI'가 아니라 '판별해주지 않는 AI'를 택했나요?",
+        "실제로 어머니가 이 프롬프트로 훈련하셨나요? 효과는 어떻게 확인했나요?",
+        "제약 6개 중 가장 지키기 어려웠던 것과, 그것을 어떻게 확인했는지 말해 주세요.",
       ],
       en: [
         "Why did you choose an AI that doesn't judge for the user over one that does?",
+        "Did your mother actually train with this prompt? How did you confirm it works?",
+        "Which of the six constraints was hardest to keep, and how did you check it?",
       ],
     },
     links: {},
