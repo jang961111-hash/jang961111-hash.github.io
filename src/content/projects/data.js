@@ -1931,12 +1931,12 @@ export const portfolioProjects = [
       en: "Jul 3 - 5, 2026 (24-hour build)",
     },
     category: {
-      ko: "Defense Tech / Hackathon",
+      ko: "디펜스테크 해커톤(D4D APAC 서울)",
       en: "Defense Tech / Hackathon",
     },
     title: {
       ko: "SUPPORTY | AI 코파일럿이 돕는 무인자산 작전지속지원 통제 시스템",
-      en: "SUPPORTY | AI-Copilot Operator Console for Contested Logistics",
+      en: "SUPPORTY | AI Copilot Operator Console for Contested Logistics",
     },
     summary: {
       ko: "D4D(Deploy for Defense) APAC 서울 해커톤에서 **24시간 동안 개발**한 작전지속지원 통제 시스템입니다. 오퍼레이터 한 명이 AI 코파일럿과 함께 지상(UGV)과 공중(VTOL) 무인자산을 동시에 지휘합니다.",
@@ -1955,25 +1955,25 @@ export const portfolioProjects = [
     },
     story: {
       problem: {
-        ko: "현행 무인체계 운용은 자산 1대당 조종사 1명이 붙는 선형 인력 구조\n장비가 늘수록 인력도 똑같이 늘어야 하는 한계\n병력이 줄어드는 환경에서는 지속 불가능, 대가는 전장의 가장 절박한 순간에 청구\n우크라이나 의용군 인터뷰에서 나온 증언\n'지원을 요청할 수단조차 없어 제때 조치를 받지 못했다'",
-        en: "Current unmanned operations use a linear staffing model: one pilot per asset\nLimit: staff must grow as fast as equipment\nUnsustainable as forces shrink; the cost is billed at the most desperate moments of the battlefield\nTestimony from interviews with Ukrainian volunteer fighters\n'We could not get action in time because we had no means even to request support'",
+        ko: "현행 무인체계 운용은 자산 1대당 조종사 1명이 붙는 선형 인력 구조\n장비가 늘수록 인력도 똑같이 늘어야 하는 한계\n병력이 줄어드는 환경에서는 유지하기 어려운 구조\n우크라이나 의용군 인터뷰에서 나온 증언\n'지원을 요청할 수단조차 없어 제때 조치를 받지 못했다'",
+        en: "Current unmanned operations use a linear staffing model: one pilot per asset\nLimit: staff must grow as fast as equipment\nHard to sustain as forces shrink\nTestimony from interviews with Ukrainian volunteer fighters\n'We could not get action in time because we had no means even to request support'",
       },
       insight: {
         ko: "전투가 아니라 '작전지속지원(보급, 정찰, 중계)'을 서비스로 재설계\n작전 판단은 군, 요청 접수 → 우선순위 분류 → 자산 배분, 실행만 맡는 As-a-Service 구조 구상\n1인 다중 통제의 병목은 오퍼레이터의 인지 과부하\nAI가 트리아지와 저위험 구간을 맡는 코파일럿 구조로 풀어야 한다고 판단",
         en: "Reframed the domain from combat to 'operational sustainment support (supply, reconnaissance, relay)' as a service\nAs-a-Service structure in which the military keeps operational judgment, and the service handles only request intake → priority triage → asset allocation and execution\nBottleneck of one-to-many control is operator cognitive overload\nJudged it should be solved with an AI copilot that handles triage and low-risk phases",
       },
       solution: {
-        ko: "자연어 지휘(문장 → 제어 시퀀스 변환)\nAI 트리아지(생명 직결도 → 시간 민감도 → 임무 파급효과 순 정렬)\n듀얼 카메라 병렬 제어, GPS 재밍 대비 비전 항법 전환, 셀룰러↔위성 링크 핫스탠바이\n위 기능을 하나의 오퍼레이터 콘솔로 설계\n실물 UGV, VTOL로 시연",
-        en: "Natural-language command (sentence → control sequence conversion)\nAI triage (sorted by life criticality → time sensitivity → mission impact)\nParallel dual-camera control, vision-navigation fallback for GPS jamming, cellular/satellite link hot-standby\nAll of the above designed as one operator console\nDemoed with a real UGV and VTOL",
+        ko: "자연어 지휘(문장 → 제어 시퀀스 변환)\nAI 트리아지(생명 직결도 → 시간 민감도 → 임무 파급효과 순 정렬)\n팀 설계: 듀얼 카메라 병렬 제어, GPS 재밍 대비 비전 항법 전환, 셀룰러↔위성 링크 자동 전환(본인은 콘솔 화면과 시연 시나리오 담당)\n위 기능을 하나의 오퍼레이터 콘솔로 묶음\n실물 UGV, VTOL로 시연(장비 연동은 하드웨어, 운용 리드)",
+        en: "Natural-language command (sentence → control sequence conversion)\nAI triage (sorted by life criticality → time sensitivity → mission impact)\nTeam design: parallel dual-camera control, vision-navigation fallback for GPS jamming, automatic cellular/satellite link switching (my part was the console screens and demo scenarios)\nAll of the above combined in one operator console\nDemoed with a real UGV and VTOL (hardware integration by the hardware and operations lead)",
       },
     },
     team: {
-      ko: "SUPPORTY 2인 팀(하드웨어, 운용 리드 / 기획, 소프트웨어)",
-      en: "SUPPORTY, two-person team (hardware & operations lead / planning & software)",
+      ko: "SUPPORTY 2인 팀(팀장: 하드웨어, 운용 리드 / 본인: 기획, 소프트웨어)",
+      en: "SUPPORTY, two-person team (team lead: hardware & operations / me: planning & software)",
     },
     role: {
-      ko: "기획, 프론트엔드 | 오퍼레이터 콘솔 기획, 데모 시나리오 설계, 콘솔과 랜딩 페이지 프론트엔드 구현",
-      en: "Planning & Frontend | Operator console design, demo scenario design, console & landing page frontend",
+      ko: "기획, 프론트엔드 | 오퍼레이터 콘솔 기획, 시연 시나리오 설계, 콘솔과 랜딩 페이지 프론트엔드, 시연",
+      en: "Planning & Frontend | Operator console design, demo scenario design, console & landing page frontend, live demo",
     },
     tags: {
       ko: ["Defense Tech", "AI 코파일럿", "자연어 지휘", "무인체계 통제"],
@@ -1984,14 +1984,14 @@ export const portfolioProjects = [
         "자산 1대당 조종사 1명의 선형 인력 구조를 **'1인 오퍼레이터 + AI 코파일럿'** 통제 구조로 재설계",
         "긴급 요청을 생명 직결도 → 시간 민감도 → 임무 파급효과 순으로 정렬하는 **AI 트리아지 큐** 기획",
         "'전진 5초' 같은 자연어 명령을 **실제 제어 시퀀스로 변환**하는 지휘 UX 설계",
-        "24시간 안에 실물 UGV와 VTOL에 연동한 **라이브 콘솔**, 공개 랜딩 페이지, 기획서를 완성해 시연",
+        "24시간 개발에서 실물 UGV, VTOL 연동 시연을 위해 **콘솔 프론트엔드**, 공개 랜딩 페이지, 시연 시나리오를 맡아 완성",
         "Oregon UAS Accelerator 특별 트랙 선정",
       ],
       en: [
         "Redesigned the one-pilot-per-asset staffing model into a single-operator-plus-AI-copilot control structure.",
         "Planned an AI triage queue ordering urgent requests by life criticality, time sensitivity, and mission impact.",
         "Designed a command UX translating natural-language orders like 'forward 5 seconds' into control sequences.",
-        "Shipped a live console wired to a real UGV & VTOL, a public landing page, and a proposal deck within the 24-hour build.",
+        "In the 24-hour build, handled the console frontend, the public landing page, and the demo scenarios for a live demo with a real UGV and VTOL.",
         "Selected for the Oregon UAS Accelerator special track.",
       ],
     },
@@ -2003,7 +2003,7 @@ export const portfolioProjects = [
       ],
       en: [
         "Resolved military-domain constraints through service-scope design: judgment stays with the military; triage, dispatch, and execution with the service.",
-        "Used AI as the structure that removes the cognitive-overload bottleneck, not as decoration.",
+        "Used AI to remove the cognitive-overload bottleneck.",
         "Translated field expertise into product language, working with the hardware and operations lead.",
       ],
     },
@@ -2040,8 +2040,8 @@ export const portfolioProjects = [
         en: "Deciding that the biggest risk of a civilian service on the battlefield is overreach, not missing features",
       },
       content: {
-        ko: "민간 서비스가 군 작전 영역에 들어갈 때 가장 위험한 것은 기능 부족보다 '역할의 월권'이라고 판단\n작전 판단과 승인은 군(지휘관, FDC), 서비스는 우선순위 분류, 자산 배분, 배송, 관측 대행까지만 담당\n콜센터가 콜 우선순위를 정하는 것과 같은 '서비스 제공자의 정당한 판단 범위'라는 프레임\n이 경계 덕분에 AI 트리아지의 권고 근거를 화면에 한 줄로 노출하는 UX 설계 가능\n심사, 질의의 '작전 판단을 민간이 하는 것 아닌가'라는 가장 어려운 질문에 구조로 답변",
-        en: "Judged that the greatest risk when a civilian service enters military operations is 'role overreach', not missing features\nOperational judgment and approval stay with the military (commander, FDC); the service covers only priority triage, asset allocation, delivery, and observation by proxy\nFramed as the 'legitimate scope of a service provider's judgment', like a call center prioritizing calls\nThis boundary made a UX possible that shows the AI triage rationale on screen in a single line\nAnswered the hardest judging question, 'isn't a civilian making operational decisions?', with structure",
+        ko: "민간 서비스가 군 작전 영역에 들어갈 때 가장 위험한 것은 기능 부족보다 '역할의 월권'이라고 판단\n작전 판단과 승인은 군(지휘관, FDC), 서비스는 우선순위 분류, 자산 배분, 배송, 관측 대행까지만 담당\n콜센터가 콜 우선순위를 정하는 것과 같은 '서비스 제공자의 정당한 판단 범위'라는 프레임\n이 경계 덕분에 AI 트리아지의 권고 근거를 화면에 한 줄로 노출하는 UX 설계 가능\n심사 질의의 '작전 판단을 민간이 하는 것 아닌가'라는 질문에 팀이 이 경계로 답했고(파이널 발표는 팀장), 본인은 그 근거가 되는 화면과 시연 시나리오를 설계",
+        en: "Judged that the greatest risk when a civilian service enters military operations is 'role overreach', not missing features\nOperational judgment and approval stay with the military (commander, FDC); the service covers only priority triage, asset allocation, delivery, and remote observation\nFramed as the 'legitimate scope of a service provider's judgment', like a call center prioritizing calls\nThis boundary made a UX possible that shows the AI triage rationale on screen in a single line\nTo the judges' question 'isn't a civilian making operational decisions?', the team answered with this boundary (the team lead gave the final presentation), and I designed the screens and demo scenarios behind that answer",
       },
     },
     sections: [
@@ -2052,8 +2052,8 @@ export const portfolioProjects = [
           en: "Operator Console Design",
         },
         body: {
-          ko: "한 화면에 듀얼 카메라(지상 전면, 공중 노즈)와 전술 지도 배치\nP1~P3 자동 우선순위 Mission Queue, 자산 로스터, 음성 AI 패널도 같은 화면\n오퍼레이터는 한 번에 한 자산에 집중\nAI가 이륙, 순항, 대기 같은 저위험 구간 담당\n험로, 관측, 회피처럼 인간이 필요한 순간에만 제어권 핸드오버",
-          en: "One screen holds dual cameras (ground front, aerial nose) and a tactical map\nP1-P3 auto-prioritized Mission Queue, asset roster, and voice AI panel on the same screen\nOperator focuses on one asset at a time\nAI handles low-risk phases such as takeoff, cruise, and loiter\nControl handed over only at moments that need a human: rough terrain, observation, evasion",
+          ko: "한 화면에 듀얼 카메라(지상 전면, 공중 노즈)와 전술 지도 배치\nP1~P3 자동 우선순위 Mission Queue, 자산 로스터, 음성 AI 패널도 같은 화면\n오퍼레이터는 한 번에 한 자산에 집중\n설계 구상: AI가 이륙, 순항, 대기 같은 저위험 구간을 맡고, 험로, 관측, 회피처럼 사람이 필요한 순간에만 제어권을 넘김(시연은 사람 제어 중심)",
+          en: "One screen holds dual cameras (ground front, aerial nose) and a tactical map\nP1-P3 auto-prioritized Mission Queue, asset roster, and voice AI panel on the same screen\nOperator focuses on one asset at a time\nDesign concept: AI would take low-risk phases such as takeoff, cruise, and loiter, handing control to a human only for rough terrain, observation, or evasion (the demo was mainly human-controlled)",
         },
       },
     ],
@@ -2066,11 +2066,15 @@ export const portfolioProjects = [
         "왜 전투 자동화가 아니라 작전지속지원을 서비스 범위로 선택했나요?",
         "1인 다중 자산 통제에서 오퍼레이터의 인지 과부하를 어떤 설계로 줄였나요?",
         "민간 서비스가 작전 판단을 하지 않도록 경계를 어떻게 설계했나요?",
+        "2인 팀에서 본인 몫과 팀장 몫은 각각 무엇이었나요?",
+        "통신 두절에 대비한 LLM 이중화에서 본인이 한 일은 무엇인가요?",
       ],
       en: [
         "Why did you scope the service to contested logistics rather than combat automation?",
         "How did your design reduce operator cognitive overload in one-to-many control?",
         "How did you draw the boundary so a civilian service never makes operational judgments?",
+        "In a two-person team, what was your part and what was the team lead's?",
+        "What was your part in designing the LLM redundancy for communication outages?",
       ],
     },
     heroImage: "/projects/supporty/console-live.webp",
