@@ -1813,35 +1813,35 @@ export const portfolioProjects = [
       en: "SSAFY Startup Camp",
     },
     title: {
-      ko: "EasyExam | 학원 출제, 채점, 관리를 하나의 루프로 만드는 AI SaaS",
-      en: "EasyExam | An AI SaaS Turning Academy Exam Work into One Loop",
+      ko: "EasyExam(Qlog) | 학원 출제, 채점, 관리를 하나의 루프로 만드는 AI SaaS 사업 피칭",
+      en: "EasyExam (Qlog) | Pitching an AI SaaS That Turns Academy Exam Work into One Loop",
     },
     summary: {
       ko: "SSAFY 창업캠프(삼성, JA Korea)에 팀 No Problem으로 참가해 피칭한, 학원 강사용 AI 문제은행, 시험지 생성, 자동 채점 SaaS입니다. **창업관심팀 최우수팀**으로 선정되었습니다.",
-      en: "An AI question-bank, exam-builder, and auto-grading SaaS for academy instructors, pitched by Team No Problem at the SSAFY Startup Camp (Samsung and JA Korea). Selected as Best Team.",
+      en: "An AI question-bank, exam-builder, and auto-grading SaaS for academy instructors, pitched by Team No Problem at the SSAFY Startup Camp (Samsung and JA Korea). Selected as Best Team among startup-interest teams.",
     },
     brief: {
       what: { ko: "학원 강사용 AI 문제은행, 시험지 생성, 자동 채점 SaaS, SSAFY 창업캠프 팀 No Problem(5인) 피칭", en: "AI question bank, exam builder, and auto-grading SaaS for academy instructors; pitched by Team No Problem (5) at SSAFY Startup Camp" },
-      pain: { ko: "사업 소개 덱 가정으로 강사가 주 10시간 이상을 출제, 채점, 관리에 씀", en: "By the business deck's assumption, instructors spend 10+ hours a week on exam creation, grading, and management" },
-      solution: { ko: "등록, AI 분류, 시험지 생성, 자동 채점, 약점 분석이 이어지는 데이터 선순환 루프", en: "A data loop of registration, AI classification, exam generation, auto-grading, and weakness analytics" },
-      how: { ko: "팀이 문제 촬영 후 OCR과 자동 태깅, 자연어 시험지 조립, 루브릭 채점으로 설계, 본인은 마케팅과 SEO 담당", en: "The team designed photo-to-OCR tagging, natural-language exam assembly, and rubric grading; I owned marketing and SEO" },
+      pain: { ko: "사업 소개 덱 가정으로 강사가 주 10시간 이상을 채점과 출제에 씀", en: "By the business deck's assumption, instructors spend 10+ hours a week on grading and exam creation" },
+      solution: { ko: "팀이 설계한, 등록, AI 분류, 시험지 생성, 자동 채점, 약점 분석이 이어지는 데이터 선순환 루프", en: "A team-designed data loop of registration, AI classification, exam generation, auto-grading, and weakness analytics" },
+      how: { ko: "팀이 문제 촬영 후 OCR과 자동 태깅, 자연어 시험지 조립, 루브릭 채점으로 설계, 본인은 마케팅과 SEO 담당(발표 당일 SEO Q&A 맵 초안 공유)", en: "The team designed photo-to-OCR tagging, natural-language exam assembly, and rubric grading; I owned marketing and SEO (shared a draft SEO Q&A map on pitch day)" },
       effect: { ko: "창업관심팀 최우수팀 선정", en: "Selected as Best Team among startup-interest teams" },
     },
     context: {
-      ko: "팀 No Problem(5인)으로 참가, 학원 강사 팀원의 현장 페인 포인트에서 출발\n15장 사업 소개 덱 발표로 창업관심팀 최우수팀 선정\n저는 마케팅, SEO 담당",
-      en: "Joined as Team No Problem (5 members), starting from the field pain points of an academy instructor on the team\nSelected Best Team among the startup-interest teams after pitching a 15-page business deck\nOwned marketing and SEO",
+      ko: "팀 No Problem(5인)으로 참가, 학원 강사 팀원의 현장 페인 포인트에서 출발\n사업 소개 덱 발표로 창업관심팀 최우수팀 선정\n저는 마케팅, SEO 담당",
+      en: "Joined as Team No Problem (5 members), starting from the field pain points of an academy instructor on the team\nSelected Best Team among the startup-interest teams after pitching a business deck\nOwned marketing and SEO",
     },
     story: {
       problem: {
-        ko: "학원 강사는 가르치는 일에 집중해야 하지만 사업 소개 덱의 가정으로는 주 10시간 이상을 출제, 채점, 관리에 사용\n기존 도구가 막히는 세 지점은 불편한 문제 등록, 번거로운 시험지 제작, 시간이 걸리는 수기 채점",
+        ko: "학원 강사는 가르치는 일에 집중해야 하지만 사업 소개 덱의 가정으로는 주 10시간 이상을 채점과 출제에 사용\n기존 도구가 막히는 세 지점은 불편한 문제 등록, 번거로운 시험지 제작, 시간이 걸리는 수기 채점",
         en: "Instructors should focus on teaching, but by the business deck's assumption spend 10+ hours a week on exam creation, grading, and management\nExisting tools block at three points: inconvenient question registration, cumbersome paper assembly, time-consuming manual grading",
       },
       insight: {
-        ko: "개별 기능 세 개를 파는 대신 하나의 데이터 선순환 루프로 설계해야 한다고 판단\n루프는 '등록 → AI 분류 → 시험지 생성 → 자동 채점 → 약점 분석'\n쓸수록 똑똑해지고 갈아타기 어려운 제품이 되는 조건",
-        en: "Judged that one data flywheel, not three separate features, should be sold\nLoop: 'registration → AI classification → paper generation → auto-grading → weakness analytics'\nCondition for a product that gets smarter with use and is hard to switch away from",
+        ko: "팀은 개별 기능 세 개 대신 하나의 데이터 선순환 루프로 제품을 구성(덱 4쪽)\n루프는 '등록 → AI 분류 → 시험지 생성 → 자동 채점 → 약점 분석'\n쓸수록 똑똑해지고 갈아타기 어려운 제품이 되는 조건",
+        en: "The team built the product as one data flywheel instead of three separate features (deck p.4)\nLoop: 'registration → AI classification → paper generation → auto-grading → weakness analytics'\nCondition for a product that gets smarter with use and is hard to switch away from",
       },
       solution: {
-        ko: "책상에서 문제를 찍으면 원근 보정, OCR, 레이아웃 분리 후 학년, 과목, 유형 자동 태깅\n태깅된 문제는 문제은행에 축적\n자연어 한 문장으로 맞춤 시험지 조립\n답안을 찍으면 OCR, VLM, 루브릭 기반으로 즉시 채점, 오답노트 자동 생성\n학원 단위 SaaS 구독(월 9.9/19.9만 원)으로 설계",
+        ko: "책상에서 문제를 찍으면 원근 보정, OCR, 레이아웃 분리 후 학년, 과목, 유형 자동 태깅\n태깅된 문제는 문제은행에 축적\n자연어 한 문장으로 맞춤 시험지 조립\n답안을 찍으면 OCR, VLM, 루브릭 기반으로 즉시 채점, 오답노트 자동 생성\n학원 단위 월 구독으로 설계, 요금은 덱 가정안 9.9만 원과 19.9만 원",
         en: "Photograph a problem at the desk: perspective correction, OCR, layout separation, then automatic tagging by grade, subject, and type\nTagged problems accumulate in the question bank\nOne natural-language sentence assembles a custom exam\nPhotograph answers: instant grading via OCR, VLM, and rubric; mistake notes generated automatically\nDesigned as per-academy SaaS subscription (₩99K/199K per month)",
       },
     },
@@ -1850,37 +1850,37 @@ export const portfolioProjects = [
       en: "Team No Problem (5: CEO, CTO, instructor, marketing, infra)",
     },
     role: {
-      ko: "마케팅, SEO 담당 | 시장과 고객 검증, 서비스 확산 설계 파트",
-      en: "Marketing & SEO | Market-customer validation and growth design",
+      ko: "마케팅, SEO 담당 | 발표 당일 팀 대화방에 SEO Q&A 맵 초안과 발표 참고 자료(PDF, 영상) 공유",
+      en: "Marketing & SEO | On pitch day, shared a draft SEO Q&A map and reference material (PDF, video) in the team chat",
     },
     tags: {
-      ko: ["EdTech SaaS", "AI 파이프라인", "BM 설계", "창업"],
-      en: ["EdTech SaaS", "AI Pipeline", "Business Model", "Startup"],
+      ko: ["EdTech SaaS", "사업 피칭", "마케팅, SEO", "창업"],
+      en: ["EdTech SaaS", "Pitching", "Marketing, SEO", "Startup"],
     },
     highlights: {
       ko: [
         "SSAFY 창업캠프 창업관심팀 최우수팀 선정(삼성, JA Korea 주최)",
-        "캠프 3일 동안 팀은 아이디어 검증과 사업 소개 덱(15장) 발표 진행, 저는 **마케팅과 SEO** 담당",
-        "출제, 채점, 분석이 이어지는 데이터 선순환 루프로 제품 구성, **쓸수록 문제은행이 똑똑해지는** 설계",
-        "전국 학원 8만여 곳 기준 **SAM 965억 원** 산정 등 시장과 수익모델을 덱의 사업 가정치로 제시",
+        "캠프 3일 동안 팀은 사업 소개 덱 발표까지 진행, 저는 **마케팅과 SEO** 담당",
+        "팀이 출제, 채점, 분석을 하나의 데이터 선순환 루프로 구성, **쓸수록 문제은행이 쌓이는** 구조",
+        "학교교과교습학원 8만여 곳 기준 **SAM 965억 원** 산정 등 시장과 수익모델을 덱의 사업 가정치로 제시",
       ],
       en: [
-        "Selected as Best Team in the SSAFY Startup Camp (hosted by Samsung and JA Korea).",
-        "Over the 3-day camp the team validated the idea and pitched a 15-page business deck; I owned marketing and SEO.",
-        "Structured the product as a data flywheel connecting creation, grading, and analytics.",
-        "Presented the market and revenue model as deck assumptions: ₩96.5B SAM across ~80K academies.",
+        "Selected as Best Team among startup-interest teams at the SSAFY Startup Camp (hosted by Samsung and JA Korea).",
+        "Over the 3-day camp the team got as far as pitching a business deck; I owned marketing and SEO.",
+        "The team structured the product as a data flywheel connecting creation, grading, and analytics.",
+        "Presented the market and revenue model as deck assumptions: ₩96.5B SAM across ~80K subject-tutoring academies.",
       ],
     },
     proof: {
       ko: [
-        "현장 전문가(전직 강사)가 겪은 불편을 AI 파이프라인 서비스 구조에 반영",
-        "**데이터 선순환이라는 제품 전략**을 앞세워 심사 설득",
-        "짧은 캠프 일정(3일) 안에 기획과 발표를 마친 팀에 마케팅, SEO 담당으로 참여",
+        "전직 학원 강사 팀원의 불편을 팀이 AI 파이프라인 구조로 설계",
+        "팀은 **데이터 선순환**을 제품 전략으로 발표",
+        "발표 당일 SEO Q&A 맵 초안을 공유하고, 장표 형식 요청을 팀에 전달하고, **PDF 대신 링크로 발표**하자고 제안",
       ],
       en: [
-        "Translated a field expert's pain points into an AI-pipeline service structure.",
-        "Won the judges over with a data-flywheel product strategy rather than a feature list.",
-        "Took part as the marketing and SEO owner in a team that finished planning and the pitch within a 3-day camp.",
+        "The team designed an AI-pipeline structure around the pain points of a former instructor on the team.",
+        "The team pitched a data flywheel as its product strategy.",
+        "On pitch day, shared a draft SEO Q&A map, passed on a slide-format request, and suggested presenting from a link instead of a PDF.",
       ],
     },
     metrics: [
@@ -1903,8 +1903,8 @@ export const portfolioProjects = [
       {
         id: "ai-pipeline",
         title: {
-          ko: "기능 뒤에서 도는 AI 파이프라인",
-          en: "The AI Pipeline Behind Each Feature",
+          ko: "팀이 설계한 AI 파이프라인",
+          en: "The AI Pipeline the Team Designed",
         },
         body: {
           ko: "등록(INGEST)은 촬영 → 원근 보정, OCR → 문항 분할 → 임베딩 분류 → 지식그래프 태깅\n생성(GENERATE)은 자연어 요청 → 의도 파싱 → 조건 제약 → 문제은행 RAG 검색 → 문항 조합\n채점(GRADE)은 답안 촬영 → OCR, 손글씨 인식(VLM) → 정답, 루브릭 채점\n이어서 신뢰도 분기(낮으면 교사 검수 라우팅) → 기록, 약점 분석\n학원별 데이터 격리(멀티테넌트)를 전제로 설계",
@@ -1918,14 +1918,14 @@ export const portfolioProjects = [
     },
     interviewQuestions: {
       ko: [
-        "왜 개별 기능이 아니라 데이터 선순환 루프를 제품 전략으로 삼았나요?",
-        "AI 채점의 신뢰도 문제를 서비스 설계에서 어떻게 다뤘나요?",
-        "3일 캠프에서 마케팅, SEO 담당으로 무엇에 집중했나요?",
+        "마케팅, SEO 담당으로 발표 당일 무엇을 했나요?",
+        "팀이 설계한 AI 채점 신뢰도 분기를 학원 원장에게 어떻게 설명하겠나요?",
+        "덱의 시장 숫자(SAM 965억 원)는 어떻게 계산됐나요?",
       ],
       en: [
-        "Why did you make the data flywheel the product strategy instead of individual features?",
-        "How did the service design handle AI grading reliability?",
-        "As the marketing and SEO owner in a 3-day camp, what did you focus on?",
+        "As the marketing and SEO owner, what did you do on pitch day?",
+        "How would you explain the team's AI grading confidence routing to an academy owner?",
+        "How was the deck's market figure (₩96.5B SAM) calculated?",
       ],
     },
     heroImage: "/projects/easyexam/award-best-team.webp",
