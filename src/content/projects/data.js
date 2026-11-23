@@ -1618,83 +1618,82 @@ export const portfolioProjects = [
     status: "completed",
     sortDate: "2026-03-28",
     period: {
-      ko: "2026.03.28 (Round 1, Day 1)",
-      en: "Mar 28, 2026 (Round 1, Day 1)",
+      ko: "2026.03.28 (예선 Day 1, 4시간)",
+      en: "Mar 28, 2026 (Qualifier Day 1, 4 hours)",
     },
     category: {
       ko: "AI R&D / Hackathon",
       en: "AI R&D / Hackathon",
     },
     title: {
-      ko: "MultiplierBoard | 1-Layer 어텐션으로 이진 곱셈을 푸는 KRAFTON AI R&D 과제",
-      en: "MultiplierBoard | Binary Multiplication with 1-Layer Attention (KRAFTON AI R&D)",
+      ko: "MultiplierBoard | 6비트 이진 곱셈을 하는 작은 트랜스포머 설계 (KRAFTON AI R&D 해커톤 예선)",
+      en: "MultiplierBoard | Designing a Small Transformer for 6-bit Binary Multiplication (KRAFTON AI R&D Hackathon Qualifier)",
     },
     summary: {
-      ko: "KRAFTON AI R&D Hackathon 라운드 1의 개인 과제입니다. 1-layer causal self-attention 제약 아래 6비트×6비트 이진 곱셈을 푸는 두 가지 해법(수학적 구성 해법, 학습 모델)을 **하루 안에 설계하고 검증**해 제출했습니다.",
-      en: "A solo Round-1 task from the KRAFTON AI R&D Hackathon: designing and verifying two solutions, a constructive-exact model and a learned model, for 6-bit binary multiplication under a 1-layer causal self-attention constraint, within a single day.",
+      ko: "KRAFTON AI R&D 채용 연계형 해커톤 예선의 개인 과제입니다. 6비트 x 6비트 이진 곱셈을 하는 **가장 작은 트랜스포머를 만드는 과제**에서, 정확성 증명이 붙은 구성 해법과 학습 모델 두 가지를 내고 **제한 시간 4시간 안에 답안을 접수**했습니다. 결과는 본선 미진출입니다.",
+      en: "A solo task from the qualifier of the KRAFTON AI R&D recruitment-linked hackathon. In a task to build the smallest transformer that multiplies two 6-bit numbers, I submitted a constructive solution with a correctness proof and a learned model, and filed the answer within the 4-hour limit. I did not advance to the finals.",
     },
     brief: {
-      what: { ko: "1-layer 어텐션으로 6비트 x 6비트 이진 곱셈을 푸는 KRAFTON AI R&D 해커톤 라운드 1 개인 과제", en: "Solo Round 1 task of the KRAFTON AI R&D Hackathon: 6-bit x 6-bit binary multiplication with 1-layer attention" },
-      pain: { ko: "1-layer causal self-attention 제약 안에서 곱셈을 표현하고 학습할 수 있는지가 과제", en: "The task: can multiplication be represented and learned under a 1-layer causal self-attention constraint" },
-      solution: { ko: "해법 방향을 설계하고 생성형 AI와 함께 구현한 수학적 구성 해법(98,328 파라미터)과 학습 모델(274,898 파라미터) 두 가지", en: "Two solutions whose direction I designed and implemented with generative AI: a constructive exact model (98,328 parameters) and a learned model (274,898 parameters)" },
-      how: { ko: "입력 12비트를 스칼라 코드로 압축해 스플라인 복원, 학습 모델은 입력 비트를 라우팅하는 희소 어텐션", en: "Compressed the 12 input bits into a scalar code recovered by spline; the learned model uses routed sparse attention" },
-      effect: { ko: "4,096쌍 전수 검증 정확도 100%\n한계: 고정 프로토콜 200에폭이 아닌 20에폭 실측", en: "100% accuracy on exhaustive 4,096-pair check\nLimit: measured at 20 epochs, not the fixed 200-epoch protocol" },
+      what: { ko: "6비트 x 6비트 이진 곱셈을 하는 작은 트랜스포머를 만드는 KRAFTON AI R&D 해커톤 예선 개인 과제", en: "Solo qualifier task of the KRAFTON AI R&D Hackathon: a small transformer for 6-bit x 6-bit binary multiplication" },
+      pain: { ko: "자기 어텐션을 한 층 이상 쓰라는 규칙 아래, 파라미터를 최대한 줄이면서 곱셈을 정확히 수행하는 것이 과제", en: "Under a rule of at least one self-attention layer, perform multiplication exactly with as few parameters as possible" },
+      solution: { ko: "파라미터를 최대한 줄이라는 과제에서 구성 해법(98,328개)과 학습 모델(274,898개)을 제출", en: "In a task asking for as few parameters as possible, submitted a constructive solution (98,328) and a learned model (274,898)" },
+      how: { ko: "구성 해법은 1층 어텐션으로 입력 12비트를 유일한 스칼라 코드로 바꾸고 스플라인으로 출력 비트를 복원, 학습 모델은 입력 비트를 고정 라우팅하는 희소 어텐션과 MLP", en: "The constructive solution maps the 12 input bits to a unique scalar code with one attention layer and recovers output bits by spline; the learned model uses fixed-routed sparse attention plus an MLP" },
+      effect: { ko: "4,096쌍 전수 검증 정확도 100%\n한계: 고정 프로토콜 200에폭이 아닌 20에폭 실측, 결과는 본선 미진출", en: "100% accuracy on exhaustive 4,096-pair check\nLimit: measured at 20 epochs, not the fixed 200-epoch protocol; did not advance to the finals" },
     },
     context: {
-      ko: "생성형 AI를 실행, 검증 파트너로 쓰는 핸드오프 워크플로우 프로젝트\n코드, 체크포인트, 리포트, 재현 명령까지 완결된 제출 패키지 제작",
-      en: "Hand-off workflow project that uses generative AI as an execution and verification partner\nProduced a complete submission package: code, checkpoints, report, and reproduction commands",
+      ko: "검증된 것과 안 된 것을 나눠 적은 제출 패키지(코드, 체크포인트, 리포트, 재현 명령)\n구현과 교차 검토에는 생성형 AI를 함께 씀",
+      en: "A submission package (code, checkpoints, report, reproduction commands) that separates verified from unverified items\nGenerative AI was used alongside for implementation and cross-review",
     },
     story: {
       problem: {
-        ko: "1-layer causal self-attention(트랜스포머의 최소 구성)을 다루는 과제\n곱셈이라는 조합적 연산을 표현하고 학습할 수 있는가가 질문\n12개 출력 비트를 자기회귀로 예측\n학습 문제(1-2)는 옵티마이저, 에폭, 배치까지 학습 프로토콜 고정\n아키텍처 설계만으로 승부해야 하는 조건",
-        en: "Task on 1-layer causal self-attention (the minimal transformer)\nQuestion: can it represent and learn multiplication, a combinatorial operation\nPredicts 12 output bits autoregressively\nLearned problem (1-2) fixes the training protocol down to optimizer, epochs, and batch\nArchitecture design is the only lever",
+        ko: "자기 어텐션 한 층 이상, 자기회귀 예측, 그리디 디코딩이 규칙인 과제\n문제 1-1은 손으로 정한 가중치와 정확성 증명, 문제 1-2는 학습으로 정확도 99% 이상\n1-2는 옵티마이저, 에폭, 배치까지 학습 프로토콜이 고정",
+        en: "Rules: at least one self-attention layer, autoregressive prediction, greedy decoding\nProblem 1-1 needs hand-set weights with a correctness proof; Problem 1-2 needs training to at least 99% accuracy\n1-2 fixes the training protocol down to optimizer, epochs and batch size",
       },
       insight: {
-        ko: "두 문제의 성격이 다르다고 판단\n1-1은 '표현 가능성 증명'이라 학습 대신 수학적 구성 허용\nprefix-average 어텐션으로 입력 12비트를 유일한 스칼라 코드로 압축\n출력 비트 복원은 1차원 스플라인 보간 문제로 환원\n1-2는 '학습 가능성' 문제, 입력 비트를 명시적으로 라우팅하는 희소 어텐션이 학습 안정화의 열쇠",
-        en: "Judged the two problems to be different in kind\n1-1 is a 'representability proof', so a mathematical construction is allowed instead of training\nPrefix-average attention compresses the 12 input bits into a unique scalar code\nOutput-bit recovery reduced to a 1-D spline interpolation problem\n1-2 is a 'learnability' problem; sparse attention that explicitly routes input bits was the key to stable training",
+        ko: "1-1은 증명이 필요하므로, 증명하기 쉬운 구성을 고름\n1층 prefix-average 어텐션으로 입력 12비트를 유일한 스칼라 코드로 압축\n출력 비트 복원은 49,152개 점의 1차원 스플라인 보간으로 처리(곱셈 알고리즘을 구현한 것이 아니라 정답을 가중치에 담는 방식)\n1-2는 입력 비트를 명시적으로 라우팅하는 희소 어텐션으로 학습(단일 구성에서만 확인)",
+        en: "Since 1-1 needs a proof, chose a construction that is easy to prove\nOne prefix-average attention layer compresses the 12 input bits into a unique scalar code\nOutput bits are recovered by 1-D spline interpolation over 49,152 points (storing answers in the weights, not implementing a multiplication algorithm)\n1-2 trains a sparse attention that routes input bits explicitly (checked with a single configuration only)",
       },
       solution: {
-        ko: "1-1은 구성적 정확 모델(98,328 파라미터)로 4,096쌍 전수 검증 100% 달성\n1-2는 fixed-routed 희소 어텐션 + MLP(274,898 파라미터)\n10K 랜덤, 4,096쌍 전수 검증 모두 정확도 1.0 기록\n구현 → 교차 리뷰 → 최종 검토로 이어지는 생성형 AI 핸드오프 문서 체계\n하루 안에 리포트까지 패키징",
-        en: "1-1: constructive exact model (98,328 parameters), 100% on exhaustive check of all 4,096 pairs\n1-2: fixed-routed sparse attention + MLP (274,898 parameters)\nAccuracy 1.0 on both 10K random and exhaustive 4,096-pair checks\nGenerative-AI hand-off document system: implementation → cross-review → final review\nPackaged through the report within a day",
+        ko: "1-1은 구성적 정확 모델(98,328 파라미터)로 4,096쌍 전수 검증 100%\n1-2는 고정 라우팅 희소 어텐션과 MLP(274,898 파라미터)\n10K 랜덤, 4,096쌍 전수 검증 모두 정확도 1.0 기록\n검토용 핸드오프 문서와 리뷰 프롬프트 준비\n답안 폼을 접수하고, 첨부 오류는 19분 뒤 다시 보내 운영팀 반영 회신을 받음",
+        en: "1-1: constructive exact model (98,328 parameters), 100% on exhaustive check of all 4,096 pairs\n1-2: fixed-routed sparse attention plus MLP (274,898 parameters)\nAccuracy 1.0 on both 10K random and exhaustive 4,096-pair checks\nPrepared a hand-off document and a review prompt for checking\nFiled the answer form, resent the attachment 19 minutes later after a file error, and got the organizers' confirmation",
       },
     },
     team: {
-      ko: "개인 참가",
-      en: "Solo entry",
+      ko: "개인 참가(채용 연계형 해커톤 예선)",
+      en: "Solo entry (recruitment-linked hackathon qualifier)",
     },
     role: {
-      ko: "개인 참가 | 문제 분석, 해법 방향 설계, 생성형 AI 실행과 검증 워크플로우 구성, 결과 검증과 리포트 작성",
-      en: "Solo | Problem analysis, solution direction, generative-AI execution & verification workflow, result verification and reporting",
+      ko: "개인 참가 | 문제 분석, 해법 방향 결정, 검증 범위 판단, 리포트 검토와 제출. 구현과 교차 검토에는 생성형 AI를 함께 씀",
+      en: "Solo | Problem analysis, solution direction, deciding the verification scope, reviewing and submitting the report; generative AI used alongside for implementation and cross-review",
     },
     tags: {
-      ko: ["Transformer", "AI 페어 워크플로우", "검증 설계", "AI R&D"],
-      en: ["Transformer", "AI Pair Workflow", "Verification", "AI R&D"],
+      ko: ["Transformer", "파라미터 최소화", "검증 설계", "AI R&D"],
+      en: ["Transformer", "Parameter Minimization", "Verification", "AI R&D"],
     },
     highlights: {
       ko: [
-        "1-layer 어텐션 제약에서 곱셈을 '스칼라 코드 + 스플라인 복원' 문제로 환원하는 구성적 해법",
-        "**4,096쌍 전수 검증 100%** 확인",
-        "입력 비트 명시적 라우팅 희소 어텐션 설계, 학습 모델(274,898 파라미터)로 **정확도 1.0 재현**",
-        "구현 → 교차 리뷰 → 최종 검토의 생성형 AI 핸드오프 흐름 문서화, **하루 안에 제출 패키지 완성**",
+        "1층 어텐션 구성 해법으로 **4,096쌍 전수 검증 100%** 확인",
+        "학습 모델(274,898 파라미터)로 10K 랜덤과 전수 검증 모두 **정확도 1.0 기록**",
         "고정 프로토콜(200에폭)과 달리 실측은 20에폭이라는 한계를 **리포트에 그대로 기재**",
+        "제한 시간 안에 답안 폼을 접수하고, 첨부 오류는 19분 뒤 다시 보내 반영 회신을 받음",
       ],
       en: [
-        "Reduced multiplication to a 'scalar code + spline recovery' problem under the 1-layer constraint, 100% on exhaustive 4,096-pair verification.",
-        "Designed an explicitly-routed sparse attention architecture; the learned model (274,898 params) reproduced accuracy 1.0.",
-        "Documented an implement → cross-review → final-review generative-AI hand-off workflow, completing the submission package in one day.",
-        "Reported honestly that the measured run used 20 epochs versus the fixed 200-epoch protocol, stating verification scope and limits as they were.",
+        "Confirmed **100% on an exhaustive 4,096-pair check** with a one-layer attention construction.",
+        "The learned model (274,898 parameters) **recorded accuracy 1.0** on both 10K random and exhaustive checks.",
+        "**Stated in the report** that the measured run used 20 epochs versus the fixed 200-epoch protocol.",
+        "Filed the answer form within the limit, and resent the attachment 19 minutes later after a file error, with the organizers confirming.",
       ],
     },
     proof: {
       ko: [
-        "생성형 AI와 함께 작업하되 **전수 검증과 결과 보고는 사람이** 책임지는 방식으로 진행",
-        "곱셈을 스칼라 함수 보간 문제로 바꿔 보는 방식으로 **제약 조건 안에서 해법** 도출",
-        "하루 마감 안에 코드, 체크포인트, 리포트, 재현 명령을 **하나의 패키지로 묶어** 제출",
+        "검증된 것(전수 4,096쌍)과 안 된 것(200에폭)을 **나눠서 보고**",
+        "증명이 필요한 문제에 **증명하기 쉬운 구성**을 고른 판단",
+        "제출 뒤 첨부 오류를 발견하고 **바로 다시 보내 반영 확인**",
       ],
       en: [
-        "Shows a collaboration model where generative AI executes, but exhaustive verification and honest reporting remain a human responsibility.",
-        "Broke through constraints with reductive thinking: multiplication as scalar-function interpolation.",
-        "Demonstrated delivery under a one-day deadline: code, checkpoints, report, and reproduction commands as one complete package.",
+        "Reported verified items (all 4,096 pairs) and unverified ones (200 epochs) separately.",
+        "Chose a construction that is easy to prove for a problem that requires a proof.",
+        "Found an attachment error after submitting and resent it right away, getting confirmation.",
       ],
     },
     metrics: [
@@ -1703,6 +1702,13 @@ export const portfolioProjects = [
         label: {
           ko: "4,096쌍 전수 검증 정확도",
           en: "Exhaustive 4,096-pair accuracy",
+        },
+      },
+      {
+        value: "98,328",
+        label: {
+          ko: "구성 해법 파라미터",
+          en: "Constructive model parameters",
         },
       },
       {
@@ -1715,8 +1721,8 @@ export const portfolioProjects = [
       {
         value: "1-Layer",
         label: {
-          ko: "Causal self-attention 제약",
-          en: "Causal self-attention constraint",
+          ko: "직접 고른 self-attention 층 수",
+          en: "Self-attention layers I chose",
         },
       },
     ],
@@ -1726,24 +1732,24 @@ export const portfolioProjects = [
         en: "If It Isn't Verified, Say So",
       },
       summary: {
-        ko: "AI가 산출물을 만드는 속도가 빨라질수록, 신뢰의 기준은 사람의 검증과 정직한 보고로 이동한다는 판단",
-        en: "As AI accelerates output, trust shifts to human verification and honest reporting",
+        ko: "시간 안에 다 돌리지 못한 학습 프로토콜을 숨기지 않고, 검증 범위를 나눠 적은 사례",
+        en: "Not hiding a training protocol that could not finish in time, and reporting the verification scope separately",
       },
       content: {
-        ko: "시간 제약으로 고정 프로토콜(200에폭) 미완주, 수치 부풀리기나 모호한 표현 배제\n'측정된 것은 20에폭 실행이며 200에폭 재실행은 중단되었다'고 리포트에 명시, 재현 명령 첨부\n신뢰의 근거는 가능한 전체 입력 4,096쌍에 대한 그리디 디코딩 전수 검증\n생성형 AI가 구현을 빠르게 만들수록 병목은 '검토와 판단'으로 이동\n다음 검토자가 몇 분 안에 제출 여부를 판단하도록 검증 여부를 구분한 핸드오프 문서를 산출물로 설계",
-        en: "Fixed protocol (200 epochs) not completed due to time; no inflated numbers or vague wording\nReport states 'the measured run is 20 epochs; the 200-epoch rerun was interrupted', with reproduction commands attached\nTrust grounded in exhaustive greedy-decoding check over all 4,096 possible input pairs\nThe faster generative AI builds, the more the bottleneck moves to review and judgment\nDesigned the deliverable as a hand-off document separating verified from unverified, so the next reviewer can decide on submission in minutes",
+        ko: "시간 제약으로 고정 프로토콜(200에폭) 미완주\n'측정된 것은 20에폭 실행이며 200에폭 재실행은 중단되었다'고 리포트에 명시, 재현 명령 첨부\n신뢰의 근거는 가능한 전체 입력 4,096쌍에 대한 그리디 디코딩 전수 검증\n결과는 본선 미진출이고 순위와 점수는 공개되지 않음",
+        en: "Did not complete the fixed 200-epoch protocol due to time\nThe report states 'the measured run is 20 epochs; the 200-epoch rerun was interrupted', with reproduction commands\nTrust rests on exhaustive greedy-decoding checks of all 4,096 possible inputs\nDid not advance to the finals; rank and score were not disclosed",
       },
     },
     sections: [
       {
         id: "ai-workflow",
         title: {
-          ko: "생성형 AI 핸드오프 워크플로우",
-          en: "Generative-AI Hand-off Workflow",
+          ko: "검토용 핸드오프 문서",
+          en: "Hand-off Document for Review",
         },
         body: {
-          ko: "구현 세션이 끝날 때마다 다음 검토자(사람이든 모델이든)가 몇 분 안에 판단할 핸드오프 문서 작성\n담은 내용은 최선의 제출 수치, 검증된 것과 안 된 것의 구분, 재현 명령, 폴더 맵, 최종 의사결정 권고\n별도의 리뷰 프롬프트로 다른 모델에게 교차 검토를 시키는 체계 운영\nAI의 산출 속도가 빨라질수록 병목은 검토와 판단으로 이동한다는 점 체감\n'검토가 빠른 산출물 구조' 자체를 설계 대상으로 설정",
-          en: "Wrote a hand-off document at the end of each implementation session so the next reviewer (human or model) could decide in minutes\nContents: best submission numbers, verified vs. unverified items, reproduction commands, folder map, final-decision recommendation\nRan a cross-review setup in which another model reviews through a separate review prompt\nFelt that the faster AI produces, the more the bottleneck moves to review and judgment\nSet 'artifact structure that is fast to review' as a design target itself",
+          ko: "구현을 마친 뒤 다음 검토자가 몇 분 안에 판단하도록 검증된 것과 안 된 것을 나눈 핸드오프 문서를 남김\n담은 내용은 최선의 제출 수치, 검증 범위, 재현 명령, 폴더 구조, 최종 제출 권고\n다른 모델에 맡길 검토 질문을 리뷰 프롬프트로 정리",
+          en: "After implementation, left a hand-off document that separates verified from unverified items so the next reviewer could decide in minutes\nContents: best submission numbers, verification scope, reproduction commands, folder map, final submission recommendation\nWrote the review questions for another model as a review prompt",
         },
       },
     ],
