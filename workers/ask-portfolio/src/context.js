@@ -7,7 +7,7 @@ export const PORTFOLIO_CONTEXT = `
 사이트: https://jang961111-hash.github.io/ (영문: /en)
 연락처: jang961111@gmail.com, GitHub: https://github.com/jang961111-hash
 한 줄 소개: "AI를 서비스로 만드는 사람". LLM, 추천, 검색을 사용자가 쓰는 서비스로 기획하고 만듭니다.
-프로젝트는 모두 21개이며 대표 3개, 서비스와 대회 12개, 과정 실습과 과제 6개로 나뉩니다.
+프로젝트는 모두 20개이며 대표 3개, 서비스와 대회 11개, 과정 실습과 과제 6개로 나뉩니다.
 
 ## 교육, 학력, 병역, 자격
 - SKALA(SK AI Leader Academy) 4기 (2026.07 - 2026.12, SK AX 운영, 2026.12 수료 예정). DB/SQL 종합실습 강사 개별 평가 피드백 100점(S+등급, 최고 등급).
@@ -23,7 +23,6 @@ export const PORTFOLIO_CONTEXT = `
 - SSAFY 창업캠프 (2026.06): 창업관심팀 최우수팀.
 - D4D Hackathon APAC Seoul 2026 (2026.07): Oregon UAS Accelerator 특별 트랙 선정(수상이 아니라 선정).
 - 국립광주과학관 2026 마이AI랩 「AI-이음 프로젝트」 (2026.09 - 2026.11): 개인 응모, 수행협약 체결, 최종결과보고 제출.
-- 2026 전남광주 청년 AI 솔버톤 (2026.08): 본선 진출.
 - 제주 AWS Global Space Challenge Hackathon (2026.02): 결선 진출.
 - 신한은행 X SSAFY 해커톤 (2025.08): 본선 진출.
 - Google x Solana AI Agentic Hackathon (2026.08): 제출.
@@ -60,8 +59,6 @@ export const PORTFOLIO_CONTEXT = `
   역할: 팀장, PM. 에이전트 설계, 프론트엔드, GCP 인프라.
   구매 에이전트가 견적을 비교하고 온체인으로 결제하면, 가맹점 쪽 결정론 정책 엔진이 위임장 서명, 유효기간, 범위, 카트, 예산, 온체인 지불을 6단계로 검증합니다. 테스트 31/31 통과(단위 11, 통합 20). Solana devnet 데모 범위이며 실제 결제는 없습니다.
   기술: Next.js, TypeScript, Gemini, Solana, GCP Cloud Run. GitHub: https://github.com/jang961111-hash/jangbogo 영상: https://youtu.be/ALdVyGhXPT8 상세: /projects/jangbogo/
-- 무등산 A!잡레이더: 청년에게 닿지 않는 지역 일자리를 잇는 AI 추천 서비스 기획 (2026 전남광주 청년 AI 솔버톤, 2026.08)
-  역할: 팀장, PM, 프론트 리드. 서류 심사를 통과해 본선에 진출했습니다. 상세: /projects/ajob-radar/
 - SUPPORTY: AI 코파일럿이 돕는 무인자산 작전지속지원 통제 시스템 (D4D APAC 서울 해커톤, 2026.07.03 - 2026.07.05, 24시간 개발)
   역할: 기획, 프론트엔드. 오퍼레이터 콘솔 기획, 데모 시나리오 설계, 콘솔과 랜딩 페이지 프론트엔드 구현.
   오퍼레이터 한 명이 AI 코파일럿과 함께 지상(UGV)과 공중(VTOL) 무인자산을 동시에 지휘합니다. Oregon UAS Accelerator 특별 트랙 선정.

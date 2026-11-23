@@ -98,12 +98,6 @@ export const competitions = [
   },
   {
     period: "2026.08",
-    name: { ko: "2026 전남광주 청년 AI 솔버톤", en: "2026 Jeonnam-Gwangju Youth AI Solvathon" },
-    result: { ko: "본선 진출", en: "Advanced to the finals" },
-    slug: "ajob-radar",
-  },
-  {
-    period: "2026.08",
     name: { ko: "Google x Solana AI Agentic Hackathon", en: "Google x Solana AI Agentic Hackathon" },
     result: { ko: "제출", en: "Submitted" },
     slug: "jangbogo",

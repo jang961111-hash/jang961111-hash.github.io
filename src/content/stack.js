@@ -34,7 +34,7 @@ export const stackGroups = [
     id: "frontend",
     label: { ko: "프런트엔드", en: "Frontend" },
     items: [
-      { name: "React", projects: ["loggy", "ajob-radar"] },
+      { name: "React", projects: ["loggy"] },
       { name: "TypeScript", projects: ["loggy", "ssafy-startup-track"] },
       { name: "Next.js", projects: ["jangbogo", "ssafy-startup-track"] },
       { name: "Vue 3", projects: ["argus"] },
