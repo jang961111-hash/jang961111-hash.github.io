@@ -37,7 +37,7 @@ export const portfolioProjects = [
     },
     context: {
       ko: "SKT 「모두의 Promp.T」 수상작에서 이어진 과제\n국립광주과학관 2026 마이AI랩 「AI-이음 프로젝트」 개인 응모 선정\n2026년 9월 29일 수행협약 체결\n11월 13일 광주 북구 임동의 한 기관에서 현장 실증\n11월 16일 최종결과보고 제출, 성과발표 평가는 11월 25일",
-      en: "Task that grew out of my SKT 'Promp.T for Everyone' prize entry\nSelected as an individual entry for the Gwangju National Science Museum's 2026 My AI Lab 'AI-Ieum Project'\nProject agreement signed on September 29, 2026\nField session at an institution in Im-dong, Buk-gu, Gwangju on November 13\nFinal report submitted on November 16; final presentation review on November 25",
+      en: "Project that grew out of my SKT 'Promp.T for Everyone' prize entry\nSelected as an individual entry for the Gwangju National Science Museum's 2026 My AI Lab 'AI-Ieum Project'\nProject agreement signed on September 29, 2026\nField session at an institution in Im-dong, Buk-gu, Gwangju on November 13\nFinal report submitted on November 16; final presentation review on November 25",
     },
     story: {
       problem: {
@@ -46,11 +46,11 @@ export const portfolioProjects = [
       },
       insight: {
         ko: "처음 설계는 의심 문자를 판별해 주는 서비스\n2차 멘토링에서 탐지 제품을 쫓아가며 기획이 커졌다는 진단\n주 기능을 사기 상황을 미리 겪어 보는 **3단계 훈련으로 재설정**\n문자 확인은 보조 기능으로 유지",
-        en: "First design: a service that judges suspicious texts\nSecond mentoring session: told the plan had grown by chasing detection products\nReset the main feature to **a three-step rehearsal of scam situations**\nText checking kept as a secondary feature",
+        en: "First design: a service that judges suspicious texts\nSecond mentoring session: a mentor told me the plan had grown by chasing detection products\nReset the main feature to **a three-step rehearsal of scam situations**\nText checking kept as a secondary feature",
       },
       solution: {
         ko: "규칙이 먼저 판별, AI는 마지막에 보태는 순서\n**AI는 위험 등급 상향만 가능**, 3초 안에 답하지 못하면 규칙 결과로 응답\n문자 원문 미저장\n훈련은 사례 20개를 받기, 고르기, 결과 확인의 3단계로 진행\n글이 어려운 분을 위한 그림 연습 20개 별도 구성",
-        en: "Rules judge first; AI adds to the result last\n**AI can only raise the risk level**; if it does not answer within 3 seconds, the rule result is returned\nOriginal texts not stored\nTraining in three steps (receive, choose, review) over 20 cases\n20 picture-based exercises built separately for people who find reading difficult",
+        en: "Rules run first; the AI reviews afterward\n**AI can only raise the risk level**; if it does not answer within 3 seconds, the rule result is returned\nOriginal texts not stored\nTraining in three steps (receive, choose, review) over 20 cases\n20 picture-based exercises built separately for people who find reading difficult",
       },
     },
     team: {
@@ -68,25 +68,25 @@ export const portfolioProjects = [
     stack: ["Python", "FastAPI", "Claude API", "SQLite", "Docker", "AWS EC2", "GitHub Actions"],
     highlights: {
       ko: [
-        "규칙 조정에 쓴 데이터의 정확도 99.0%는 **공식 수치에서 제외**, 별도 검증셋 200건으로만 산출",
+        "규칙 조정에 쓴 데이터의 정확도 99.0%는 **대표 수치에서 제외**, 별도 검증셋 200건으로만 산출",
         "놓치는 쪽이 잘못 경고하는 쪽보다 위험하다는 기준, 미탐 0건, 정상 문자의 8.0%에 '조심' 경고",
         "AI는 위험 등급 상향만, 응답이 3초를 넘기거나 실패하면 규칙 결과로 답하도록 기준 정의",
         "실사용 규모에 맞춘 서버 1대 블루그린 전환 결정, 리허설 전환 실패 0건, 버린 대안과 한계 기록",
-        "실증 참여자 의견은 'QR 첫 접속이 가장 어렵다', 다음 회기 접속 동행, 짧은 주소, 보조 진행자",
+        "현장에서 관찰한 가장 어려운 단계는 QR 첫 접속, 다음 회기에는 접속 동행, 짧은 주소, 보조 진행자",
       ],
       en: [
-        "The 99.0% accuracy measured on data used to tune the rules was **left out of the official numbers**. Official numbers come only from a separately written 200-item validation set.",
+        "The 99.0% accuracy measured on data used to tune the rules was **left out of the headline numbers**. Headline numbers come only from a separately written 200-item validation set.",
         "I set the criteria on the view that a miss is more dangerous than a false warning. As a result there were no misses, but 8.0% of normal texts receive a 'caution' warning.",
         "Set the criteria that the AI may only raise the risk level, and that the service answers with the rule result if the AI takes longer than 3 seconds or fails.",
         "Chose blue-green switching on a single server to match the real usage scale. The rehearsal switch had zero failed requests, and the rejected alternatives and limits are recorded as decision records.",
-        "In the field session, participants said the first QR-code access step was the hardest. For the next session I plan to help with access from the start and prepare a short address and an assistant facilitator.",
+        "In the field session, I observed that first access via QR code was the hardest step. For the next session I plan to walk each participant through first access, and to prepare a short address and an assistant facilitator.",
       ],
     },
     proof: {
       ko: [
         "목표 50명 2회 중 20명 1회 실증, 만족도 미측정",
-        "정확도와 미탐률은 목표 수치 초과, 두 사람 교차 표시는 미완",
-        "제출 발표자료에 **미달을 미달로 표기**, 성과발표도 못 한 것부터 말할 계획",
+        "정확도(90% 이상)와 미탐률(5% 이하)은 목표 충족, 두 사람 교차 표시는 미완",
+        "제출 발표자료에 **미달을 미달로 표기**",
         "좋은 수치부터 의심, 규칙 보강의 직접 근거가 아닌 검증셋 200건으로 재측정, 일부 문장 노출 사실 명시",
       ],
       en: [
@@ -126,7 +126,7 @@ export const portfolioProjects = [
     ],
     caseStudy: {
       title: {
-        ko: "놓친 11건을 보고도 규칙을 고치지 않은 이유",
+        ko: "규칙만으로 놓친 11건을 보고도 규칙을 고치지 않은 이유",
         en: "Why I Left the Rules Alone After Seeing the 11 Misses",
       },
       summary: {
@@ -134,8 +134,8 @@ export const portfolioProjects = [
         en: "The more you tune rules to a validation set, the less you can trust numbers measured on that same set.",
       },
       content: {
-        ko: "11월 11일, 공식 검증셋에서 규칙만으로 놓친 사기 문자 11건을 유형별로 분석\n선택지 셋은 규칙 유지, AI 실패 때만 쓰는 안전판 추가, 놓친 문장의 낱말로 규칙 보강\n낱말 보강은 이미 두 번 시도, 새 작성자가 쓴 검증셋에서는 효과가 이어지지 않은 방법\n규칙은 고치지 않고 규칙과 AI를 함께 쓴 값을 공식 수치로 결정\n규칙만 썼을 때의 정확도 93.5%, 미탐률 11.0%는 AI가 멈췄을 때의 바닥 성능으로 병기",
-        en: "On November 11, analyzed by type the 11 scam texts that rules alone missed on the official validation set\nThree options: keep the rules, add a safety net used only when the AI fails, or patch the rules with words from the missed sentences\nWord-level patches already tried twice; the gains did not carry over to a validation set written by a new author\nRules left untouched; the rules-plus-AI result set as the official number\nRules-only 93.5% accuracy and 11.0% miss rate reported alongside as the floor when the AI is down",
+        ko: "11월 11일, 측정용 검증셋에서 규칙만으로 놓친 사기 문자 11건을 유형별로 분석\n선택지 셋은 규칙 유지, AI 실패 때만 쓰는 안전판 추가, 놓친 문장의 낱말로 규칙 보강\n낱말 보강은 이미 두 번 시도, 별도 AI 작성 역할이 새로 쓴 검증셋에서는 효과가 이어지지 않은 방법\n규칙은 고치지 않고 규칙과 AI를 함께 쓴 값을 대표 수치로 결정\n규칙만 썼을 때의 정확도 93.5%, 미탐률 11.0%는 AI가 멈췄을 때의 바닥 성능으로 병기",
+        en: "On November 11, analyzed by type the 11 scam texts that rules alone missed on the measurement validation set\nThree options: keep the rules, add a safety net used only when the AI fails, or patch the rules with words from the missed sentences\nWord-level patches already tried twice; the gains did not carry over to a validation set written by a separate AI writing role\nRules left untouched; the rules-plus-AI result set as the headline number\nRules-only 93.5% accuracy and 11.0% miss rate reported alongside as the floor when the AI is down",
       },
     },
     heroImage: "/projects/ansim-ieum/about-desktop.webp",
@@ -144,7 +144,7 @@ export const portfolioProjects = [
       {
         src: "/projects/ansim-ieum/train-mobile.webp",
         alt: {
-          ko: "훈련 시작 화면. 문자와 전화 사례 5개를 5분 안팎으로 연습",
+          ko: "훈련 시작 화면. 전체 사례 20개 중 문자와 전화 사례 5개를 한 번에 5분 안팎으로 연습",
           en: "Training start screen: five text and call cases in about five minutes",
         },
       },
@@ -178,24 +178,24 @@ export const portfolioProjects = [
           en: "How It Was Measured, and the Caveats",
         },
         body: {
-          ko: "2026년 11월 16일, 검증셋 200건(사기 100건, 정상 100건)으로 측정\n규칙과 AI를 함께 쓴 측정은 세 번 실행, 응답 지연 한 건이 섞인 회차는 무효 처리\n유효 2회의 결과가 같아 공식 수치로 사용, 정상 문자의 8.0%는 조심 단계로 상향\n정답 표시는 한 사람이 담당\n일부 문장은 규칙을 고칠 때 본 적이 있어 완전히 처음 보는 데이터는 아니라는 한계",
-          en: "Measured on November 16, 2026 with a 200-item validation set (100 scam, 100 normal)\nRules-plus-AI measurement run three times; the run containing one delayed response voided\nBoth valid runs gave the same result, used as the official numbers; 8.0% of normal texts raised to the caution level\nLabels assigned by one person\nLimitation: some sentences were seen while editing the rules, so the set is not fully unseen",
+          ko: "2026년 11월 16일, 검증셋 200건(사기 100건, 정상 100건)으로 측정\n규칙과 AI를 함께 쓴 측정은 세 번 실행, 응답 지연 한 건이 섞인 회차는 무효 처리\n유효 2회의 결과가 같아 대표 수치로 사용(본인이 정한 측정 절차 기준), 정상 문자의 8.0%는 조심 단계로 상향\n검증셋 문장은 사람이 아니라 별도 AI 작성 역할이 만들고, 정답 표시는 한 사람(본인)이 담당\n일부 문장은 규칙을 고칠 때 본 적이 있어 완전히 처음 보는 데이터는 아니라는 한계",
+          en: "Measured on November 16, 2026 with a 200-item validation set (100 scam, 100 normal)\nRules-plus-AI measurement run three times; the run containing one delayed response was voided\nBoth valid runs gave the same result, used as the headline numbers (by my own measurement procedure); 8.0% of normal texts raised to the caution level\nSentences written by a separate AI writing role, not a person, and labeled by a single annotator (me)\nLimitation: some sentences were seen while editing the rules, so the set is not fully unseen",
         },
         table: {
           ko: {
             columns: ["조건", "정확도", "미탐률", "쓰임"],
             rows: [
-              ["규칙과 AI 결합(검증셋 200건, 유효 2회)", "96.0%", "0.0%", "공식 수치"],
+              ["규칙과 AI 결합(검증셋 200건, 유효 2회)", "96.0%", "0.0%", "대표 수치"],
               ["규칙만(같은 검증셋)", "93.5%", "11.0%", "AI가 멈췄을 때의 바닥 성능으로 병기"],
-              ["규칙 조정에 쓴 데이터", "99.0%", "미기재", "공식 수치에서 제외"],
+              ["규칙 조정에 쓴 데이터", "99.0%", "미기재", "대표 수치에서 제외"],
             ],
           },
           en: {
             columns: ["Condition", "Accuracy", "Miss rate", "Use"],
             rows: [
-              ["Rules plus AI (200-item validation set, two valid runs)", "96.0%", "0.0%", "Official numbers"],
+              ["Rules plus AI (200-item validation set, two valid runs)", "96.0%", "0.0%", "Headline numbers"],
               ["Rules only (same validation set)", "93.5%", "11.0%", "Reported alongside as the floor when the AI is down"],
-              ["Data used to tune the rules", "99.0%", "Not reported", "Left out of the official numbers"],
+              ["Data used to tune the rules", "99.0%", "Not reported", "Left out of the headline numbers"],
             ],
           },
         },
@@ -229,8 +229,22 @@ export const portfolioProjects = [
       en: ["Web service (ansimieum.kr)", "Final report deck (5 pages)", "User manual (2 pages)", "Demo video (2 min 22 s)"],
     },
     interviewQuestions: {
-      ko: [],
-      en: [],
+      ko: [
+        "정확도 96.0%면 충분히 좋은 수치인데, 왜 단서를 그렇게 많이 붙였나요?",
+        "규칙만으로 놓친 11건을 보고도 규칙을 고치지 않은 이유는 무엇인가요?",
+        "규칙만으로도 93.5%인데 AI가 왜 필요한가요?",
+        "정상 문자의 8.0%에 조심 경고가 붙는 것은 어르신에게 받아들일 만한가요?",
+        "목표가 50명 2회였는데 20명 1회였습니다. 무엇을 배웠고 다음에는 무엇을 바꾸나요?",
+        "AI가 틀리거나 늦으면 서비스는 어떻게 동작하나요?",
+      ],
+      en: [
+        "96.0% accuracy is already good. Why did you attach so many caveats?",
+        "Why did you leave the rules unchanged even after seeing the 11 texts the rules alone missed?",
+        "Rules alone reach 93.5%. Why do you need the AI?",
+        "Is a caution warning on 8.0% of normal texts acceptable for seniors?",
+        "The goal was two sessions with 50 seniors, but you ran one with 20. What did you learn and what will you change?",
+        "How does the service behave when the AI is wrong or slow?",
+      ],
     },
     links: {
       demo: "https://ansimieum.kr/",
