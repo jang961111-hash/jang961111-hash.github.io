@@ -3098,7 +3098,7 @@ export const portfolioProjects = [
   },
   {
     slug: "ssafy-startup-track",
-    stack: ["Next.js", "FastAPI", "PostgreSQL", "GA4"],
+    stack: ["Next.js", "FastAPI", "PostgreSQL"],
     featured: false,
     status: "completed",
     sortDate: "2026-05-21",
@@ -3122,8 +3122,8 @@ export const portfolioProjects = [
       what: { ko: "AI 노하우를 실행 가능한 워크플로우 상품으로 파는 마켓플레이스, SSAFY 14기 자율 프로젝트 F107 6인 팀", en: "Marketplace selling AI know-how as executable workflow products; SSAFY Cohort 14 autonomous project, six-person team F107" },
       pain: { ko: "안정적인 AI 결과물에는 노하우가 필요한데 흩어져 있고, 기존 프롬프트 마켓은 원문 노출과 복제 위험이 있음", en: "Stable AI outputs need know-how that is scattered, and existing prompt markets risk exposing and copying raw prompts" },
       solution: { ko: "템플릿 구매, 슬롯 입력, 결과 생성으로 노하우가 실행되는 워크플로우 마켓", en: "A workflow market where know-how runs through template purchase, slot input, and result generation" },
-      how: { ko: "프롬프트 원문은 비공개, 슬롯 값만 입력하는 실행 구조(팀 설계)\n본인은 AI 모델 관련 구축과 시장, 경쟁사 분석에 기여", en: "Raw prompts kept private and only slot values entered (team design)\nI contributed to AI model integration support and to market and competitor analysis" },
-      effect: { ko: "기대 효과: 크리에이터 노하우 보호와 사용자 편의 확보(측정 결과 없음)", en: "Expected: protecting creator know-how while keeping users' effort low (no measured result)" },
+      how: { ko: "프롬프트 원문은 비공개, 슬롯 값만 입력하는 실행 구조(팀 설계)\n덱 팀원 소개상 본인 역할은 AI 모델 관련 구축과 마케팅, 기록으로 확인되는 기여는 결제 요건 조사와 시장, 경쟁사 분석", en: "Raw prompts kept private and only slot values entered (team design)\nPer the deck's team page my role was AI model integration and marketing; contributions on record are payment-requirement research and market and competitor analysis" },
+      effect: { ko: "목표는 2개월 내 유료 사용자와 매출이었지만, 유료 결제 없이 최종 발표에서 '모든 기능 무료화'를 1년 차 유입 전략으로 제시", en: "The goal was paying users and revenue within two months, but there were no paid transactions; the final presentation proposed 'all features free' as a year-one acquisition strategy" },
     },
     context: {
       ko: "F107 유캔두 팀 프로젝트\n프롬프트 단순 판매 대신 프롬프트, 작업 흐름, 수정 노하우를 함께 상품화하는 방향 검토",
@@ -3148,8 +3148,8 @@ export const portfolioProjects = [
       en: "F107 YouCanDo | 6-person team project",
     },
     role: {
-      ko: "AI 모델 관련 구축, 마케팅, 사업/서비스 기획 보조, 발표자료 및 시장/경쟁사 분석 기여, Q&A 대응 준비",
-      en: "AI model integration support, marketing, business/service planning support, presentation and market/competitor analysis contribution, Q&A preparation",
+      ko: "AI 모델 관련 구축, 마케팅(최종 발표 팀원 소개 기준) | 결제 연동 요건 조사, 시장과 경쟁사 분석, 발표 Q&A 준비",
+      en: "AI model integration and marketing (per the final deck's team page) | Researching payment-integration requirements, market and competitor analysis, Q&A preparation",
     },
     tags: {
       ko: ["Next.js", "FastAPI", "AI Marketplace", "Prompt Engineering", "GA4", "Fabric.js"],
@@ -3160,13 +3160,13 @@ export const portfolioProjects = [
         "AI 노하우를 실행 가능한 워크플로우 상품으로 전환하는 서비스 방향 정리",
         "프롬프트 원문 비공개, 슬롯에 값을 넣어 실행하는 흐름으로 **크리에이터 노하우 보호**와 사용자 편의 확보",
         "템플릿 판매 수수료와 실행 기반 크레딧 모델 중심으로 수익 구조 검토",
-        "GA4를 연결해 **사용자 이탈을 볼 수 있게** 구성",
+        "매출 목표를 세웠지만 **유료 결제 없이 무료로 발표**하게 된 과정을 회고",
       ],
       en: [
         "Defined the service direction of converting AI know-how into executable workflow products.",
         "Balanced creator protection and user convenience through hidden prompts, slot-based execution, and generated outputs.",
         "Reviewed revenue structures around template commission and execution-based credits.",
-        "Connected GA4 so user drop-off could be observed.",
+        "Reflected on how a project with a revenue goal ended up presenting itself as free, with no paid transactions.",
       ],
     },
     metrics: [
@@ -3185,10 +3185,10 @@ export const portfolioProjects = [
         },
       },
       {
-        value: "GA4",
+        value: "무료",
         label: {
-          ko: "GA4 이탈 분석 연결",
-          en: "GA4 drop-off tracking",
+          ko: "최종 발표 때 수익 구조(결제 연동 전)",
+          en: "Revenue model at the final presentation (before payment integration)",
         },
       },
     ],
@@ -3241,8 +3241,8 @@ export const portfolioProjects = [
           en: "Key Features",
         },
         body: {
-          ko: "AI 노하우/템플릿 마켓플레이스\n슬롯 기반 템플릿 실행, 프롬프트 원문 비공개\n이미지 및 문서 결과물 생성, AI 문서 편집과 객체별 지침 부여\n커뮤니티/협업 기반 공유와 피드백\nGA4 기반 사용자 이탈 분석",
-          en: "AI know-how and template marketplace\nSlot-based template execution, raw prompts kept private\nImage and document output generation, AI document editing with per-object instructions\nCommunity and collaboration-based sharing and feedback\nGA4-based user drop-off analysis",
+          ko: "AI 노하우/템플릿 마켓플레이스\n슬롯 기반 템플릿 실행, 프롬프트 원문 비공개\n이미지 및 문서 결과물 생성, AI 문서 편집과 객체별 지침 부여\n커뮤니티/협업 기반 공유와 피드백\n발표 덱 기술 스택에 GA4 표기(실사용 지표는 없음)",
+          en: "AI know-how and template marketplace\nSlot-based template execution, raw prompts kept private\nImage and document output generation, AI document editing with per-object instructions\nCommunity and collaboration-based sharing and feedback\nGA4 listed in the deck's stack (no usage metrics)",
         },
       },
       {
@@ -3263,8 +3263,19 @@ export const portfolioProjects = [
           en: "Technical and Product Considerations",
         },
         body: {
-          ko: "기술 과제는 여러 AI 모델을 API로 연동, 슬롯 기반 실행 구조, 문서 편집 경험, 사용자 이탈 분석\n사업 과제는 고품질 템플릿 확보, 공급자와 소비자 양면시장 형성\n크리에이터 노하우 보호와 실행 기반 수익모델 설계도 사업 과제",
-          en: "Technical challenges: connecting several AI models through their APIs, slot-based execution, document editing experience, user drop-off analysis\nBusiness challenges: securing high-quality templates, forming a two-sided market of suppliers and consumers\nProtecting creator know-how and designing an execution-based revenue model are also business challenges",
+          ko: "기술 과제는 여러 AI 모델을 API로 연동, 슬롯 기반 실행 구조, 문서 편집 경험\n사업 과제는 고품질 템플릿 확보, 공급자와 소비자 양면시장 형성\n크리에이터 노하우 보호와 실행 기반 수익모델 설계도 사업 과제",
+          en: "Technical challenges: connecting several AI models through their APIs, slot-based execution, document editing experience\nBusiness challenges: securing high-quality templates, forming a two-sided market of suppliers and consumers\nProtecting creator know-how and designing an execution-based revenue model are also business challenges",
+        },
+      },
+      {
+        id: "failure",
+        title: {
+          ko: "유료 결제 없이 무료로 발표한 과정",
+          en: "How We Ended Up Presenting It Free, Without Payments",
+        },
+        body: {
+          ko: "4월 7일 본인이 정리한 프로젝트 목표는 '2개월 내 실제 유료 사용자 확보와 매출 발생'\n5월 7일 생성형 AI로 결제 연동 요건을 1차 조사해 보니 PG 심사에는 사업자등록, 에스크로, 통신판매업 신고가 먼저 필요\n5월 21일 최종 발표 덱은 '서비스 내의 모든 기능 무료화'를 1년 차 유저 유입 전략으로 제시, 유료 결제는 없었음\n배운 점: 돈을 받는 서비스는 결제 코드보다 사업자와 법적 요건을 첫 주에 확인해야 함",
+          en: "On Apr 7, the project goal I wrote down was 'paying users and revenue within two months'\nOn May 7, a first pass with generative AI on payment integration showed that PG review first requires business registration, escrow and a mail-order sales report\nThe May 21 final deck proposed 'all features free' as a year-one acquisition strategy; there were no paid transactions\nLesson: a paid service must check business and legal requirements in week one, before payment code",
         },
       },
       {
@@ -3309,12 +3320,12 @@ export const portfolioProjects = [
       ko: [
         "Promtree를 단순 프롬프트 마켓이 아니라 실행 가능한 AI 노하우 상품으로 정의한 이유는 무엇인가요?",
         "프롬프트 원문 비공개와 슬롯 기반 실행 구조가 크리에이터 보호와 사용자 편의성을 어떻게 함께 만족시키나요?",
-        "콜드스타트, 양면시장, 크레딧 모델 같은 사업적 질문을 어떻게 서비스 구조에 반영했나요?",
+        "매출 목표가 있었는데 왜 무료로 발표했고, 다시 한다면 무엇을 먼저 하겠나요?",
       ],
       en: [
         "Why did you define Promtree as executable AI know-how rather than a simple prompt marketplace?",
         "How do hidden prompts and slot-based execution balance creator protection with user convenience?",
-        "How did you reflect business questions such as cold start, two-sided marketplace dynamics, and credit models in the service structure?",
+        "You had a revenue goal; why did you present it as free, and what would you do first next time?",
       ],
     },
     heroImage: "/projects/promtree/template-purchase-screen.webp",

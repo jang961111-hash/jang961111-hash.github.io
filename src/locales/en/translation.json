@@ -201,9 +201,9 @@
       "promptProduct": {
         "project": "Promtree",
         "title": "Making prompts a sellable product",
-        "problem": "AI know-how (prompts) loses its value the moment it is copy-pasted, so no market could form.",
-        "approach": "Converted prompts into execution templates with variable slots\nRevised the execution flow **based on GA4 drop-off data**",
-        "result": "Extended the idea into an 'AI know-how market' business model with market and competitor analysis."
+        "problem": "Existing prompt markets expose raw prompts, so they can be copied.",
+        "approach": "The team turned prompts into execution templates with variable slots\nI used generative AI for a first pass on **payment-integration requirements** and laid out the order: business registration, escrow, mail-order report, PG review",
+        "result": "The final presentation proposed **every feature free** as an acquisition strategy; I reflected on ending without paid revenue."
       },
       "agentPartner": {
         "project": "GenWing",
