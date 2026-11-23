@@ -1005,7 +1005,7 @@ export const portfolioProjects = [
       en: "ARGUS | An On-Premise AI Agent for Semiconductor Fab Part-Replacement Approval",
     },
     summary: {
-      ko: "반도체 공장(fab) 설비의 부품 교체 요청이 들어오면 AI 에이전트가 규격과 호환, 법령과 조문, 안전서류를 검토해 근거를 붙입니다. **승인 여부는 안전관리자가 결정**하며, 외부 전송을 기본으로 막고 사내에 설치해 쓰는(온프레미스) 승인 워크플로우 서비스입니다.",
+      ko: "반도체 공장(fab) 설비의 부품 교체 요청이 들어오면 AI 에이전트가 규격과 호환, 법령과 조문, 안전서류를 검토해 근거를 붙이는 흐름입니다(3일 범위에서는 에이전트를 고정 응답으로 두고 흐름만 검증). **승인 여부는 안전관리자가 결정**하며, 외부 전송을 기본으로 막고 사내에 설치해 쓰는(온프레미스) 승인 워크플로우 서비스입니다.",
       en: "An on-premise approval workflow for semiconductor fab part replacements: AI agents review spec compatibility, applicable regulations, and safety documents and attach the evidence, while the safety manager makes the approval decision.",
     },
     notice: {
@@ -1046,8 +1046,8 @@ export const portfolioProjects = [
       en: "Five-person team (SKALA Cohort 4)",
     },
     role: {
-      ko: "백엔드 설계, 최종 발표",
-      en: "Backend design & final presentation",
+      ko: "팀 저장소 백엔드 설계, 최종 발표 / 개인 저장소 병행 구축",
+      en: "Backend design for the team repository & final presentation / personal repository built in parallel",
     },
     tags: {
       ko: ["AI 에이전트", "온프레미스", "Human-in-the-loop", "FastAPI", "Vue 3"],
@@ -1058,14 +1058,14 @@ export const portfolioProjects = [
         "팀원이 진행한 현직자 통화 인터뷰에서 처음 세운 **가설 두 개가 틀린 것** 확인",
         "'증명은 에이전트가, 판단은 사람이' 원칙, **AI 결과는 근거로만**, 승인과 거절은 안전관리자로 설계",
         "외부 전송 차단 기본값, 외부 AI 공급자는 명시 허용 시에만 기동, **온프레미스 전제를 코드로 강제**",
-        "OpenAPI 명세, DBML 8개 테이블, 41장 발표자료로 **설계부터 발표까지 3일 안에** 정리",
+        "OpenAPI 명세, DBML ERD, 41장 발표자료로 **설계부터 발표까지 3일 안에** 정리",
         "기각된 가설은 발표자료에 일부러 남기고, 승인 시간 단축 같은 효과 수치는 **실측이 없어 미기재**",
       ],
       en: [
         "A practitioner phone interview conducted by a teammate showed that two of our initial hypotheses were wrong.",
         "Under 'agents prove, people decide', AI review output serves only as evidence; approval and rejection stay with the safety manager.",
         "Made egress-off the default and required explicit permission before any external AI provider can start, enforcing the on-premise premise in code.",
-        "Delivered an OpenAPI spec, an 8-table DBML schema, and a 41-slide deck within three days.",
+        "Delivered an OpenAPI spec, a DBML ERD, and a 41-slide deck within three days.",
         "Kept the rejected hypotheses in the deck on purpose, and left out effect numbers such as approval-time reduction because they were never measured.",
       ],
     },
@@ -1083,10 +1083,10 @@ export const portfolioProjects = [
     },
     metrics: [
       {
-        value: "On-prem",
+        value: "94%",
         label: {
-          ko: "외부 전송 차단 기본값(egress_allowed=false)",
-          en: "Egress disabled by default (egress_allowed=false)",
+          ko: "개인 저장소 라인 커버리지(pytest 30/30, 2026.09.28 재측정)",
+          en: "Line coverage of the personal repository (pytest 30/30, re-measured Sep 28, 2026)",
         },
       },
       {
@@ -1120,14 +1120,25 @@ export const portfolioProjects = [
     },
     sections: [
       {
+        id: "defect",
+        title: {
+          ko: "부하를 걸다 찾은 결함",
+          en: "A Defect Found Under Load",
+        },
+        body: {
+          ko: "AI 에이전트로 돌린 개인 저장소 재측정에서, 요청 번호 발급에 부하를 건 결과를 검토하다 발견(운영 환경 아님)\n증상: 하루 1,001번째 요청부터 등록이 전부 실패(500)\n원인: 일련번호를 **문자열로 비교**해 \"999\"가 \"1000\"보다 크다고 판단, 이미 있는 번호를 다시 만들려다 충돌, 재시도 5회를 모두 소진해 실패\n기존 테스트는 3건만 만들고 번호 형식도 세 자리로 고정해 이 경우가 설계에서 빠져 있었음\n999와 1000을 심고 다음 번호가 1001인지 보는 **회귀 테스트를 먼저** 써서, 수정 브랜치에서 수정 전 실패와 수정 뒤 통과 확인\n수정은 별도 브랜치와 PR로 올렸고 아직 main에는 반영하지 않음\n배운 점: 문자열로 저장한 숫자는 9→10, 99→100, 999→1000 같은 경계값을 먼저 시험해야 함",
+          en: "Found while reviewing an AI-agent-run re-measurement of the personal repository that load-tested request-number generation (not a production environment)\nSymptom: every registration failed (500) from the 1,001st request of the day\nCause: serial numbers were **compared as strings**, so \"999\" ranked above \"1000\"; it tried to create an existing number again, hit a conflict, and failed after using up all five retries\nThe existing tests created only three requests and fixed the number format at three digits, so this case was never covered\nWrote a **regression test first** that seeds 999 and 1000 and expects 1001 next; on the fix branch, confirmed it failed before the fix and passed after\nThe fix is on a separate branch and pull request and has not been merged into main yet\nLesson: numbers stored as strings need boundary tests such as 9→10, 99→100, and 999→1000 first",
+        },
+      },
+      {
         id: "architecture",
         title: {
           ko: "시스템 구조",
           en: "System Architecture",
         },
         body: {
-          ko: "Vue 3 + Vite 프론트엔드와 FastAPI(Python) 백엔드가 REST JSON으로 통신\nPostgreSQL(Supabase) 전제, 로컬에서는 SQLite로 검증\n에이전트는 **공통 인터페이스 뒤에 배치**, 3일 범위에서는 고정 응답(Mock)으로 흐름 검증\n이후 LLM 구현체로 교체할 수 있게 설계\n엔지니어와 안전관리자 역할에 따라 화면과 권한 분리",
-          en: "Vue 3 + Vite frontend and FastAPI (Python) backend communicate over REST JSON\nPostgreSQL (Supabase) assumed, verified locally on SQLite\nAgents placed **behind a common interface**; within the three-day scope, fixed responses (Mock) validated the flow\nDesigned so LLM implementations can replace them later\nScreens and permissions split by role, engineer and safety manager",
+          ko: "Vue 3 + Vite 프론트엔드와 FastAPI(Python) 백엔드가 REST JSON으로 통신\nPostgreSQL(Supabase) 전제, 로컬 SQLite와 PostgreSQL 17 실기동으로 검증(2026.09.28 재측정)\n에이전트는 **공통 인터페이스 뒤에 배치**, 3일 범위에서는 고정 응답(Mock)으로 흐름 검증\n이후 LLM 구현체로 교체할 수 있게 설계\n엔지니어와 안전관리자 역할에 따라 화면과 권한 분리",
+          en: "Vue 3 + Vite frontend and FastAPI (Python) backend communicate over REST JSON\nPostgreSQL (Supabase) assumed; verified locally on SQLite and by actually starting PostgreSQL 17 (re-measured Sep 28, 2026)\nAgents placed **behind a common interface**; within the three-day scope, fixed responses (Mock) validated the flow\nDesigned so LLM implementations can replace them later\nScreens and permissions split by role, engineer and safety manager",
         },
       },
     ],
@@ -1140,11 +1151,15 @@ export const portfolioProjects = [
         "인터뷰에서 어떤 가설이 틀린 것으로 확인되었나요?",
         "왜 AI가 승인까지 하지 않고 근거 수집에서 멈추도록 설계했나요?",
         "외부 LLM을 쓸 수 없는 환경이라는 제약을 설계에 어떻게 반영했나요?",
+        "1,001번째 요청 결함은 어떻게 찾았고, 왜 기존 테스트가 잡지 못했나요?",
+        "결함 수정 PR을 아직 머지하지 않은 이유는 무엇인가요?",
       ],
       en: [
         "Which hypotheses did the interview show to be wrong?",
         "Why did you stop the AI at evidence gathering instead of letting it approve?",
         "How did the no-external-LLM constraint shape the design?",
+        "How did you find the 1,001st-request defect, and why did the existing tests miss it?",
+        "Why haven't you merged the fix pull request yet?",
       ],
     },
     heroImage: "/projects/argus/agent-run-polling.webp",
