@@ -2266,8 +2266,8 @@ export const portfolioProjects = [
       en: "SSAFY specialized-project team (6 members)",
     },
     role: {
-      ko: "PM, 프론트엔드 | 문제 정의, 사용자 여정 설계, 기능 우선순위 조율, 화면 구현, 발표",
-      en: "PM & Frontend | Problem framing, user journey design, prioritization, UI implementation, and presentation",
+      ko: "PM, 프론트엔드 | 문제 정의, 사용자 여정 설계, 기능 우선순위 조율, 화면 구현, 발표 / 2026.11 혼자 이어받아 결함 수정과 검증",
+      en: "PM & Frontend | Problem framing, user journey design, prioritization, UI implementation, and presentation / Nov 2026: took it over solo to fix and verify defects",
     },
     tags: {
       ko: ["AI 회고", "추천 시스템", "서비스 기획", "PM"],
@@ -2279,12 +2279,14 @@ export const portfolioProjects = [
         "사용자 말을 Event, Emotion, Cause 등 **슬롯**으로 나눠 받아 기록하기 쉽게 구성",
         "기록을 바탕으로 **'내일 바로 실행 가능한 행동 1개'** 추천, 회고가 실행으로 이어지게 구성",
         "SSAFY 14기 특화프로젝트 발표회 광주1반 3등",
+        "팀 프로젝트 뒤(2026.11) 혼자 이어받아 **남의 일기 접근을 막고** 자동 테스트를 1개에서 438개로, 출시 전에 남은 일까지 정리",
       ],
       en: [
         "Reframed recording failure as 'psychological friction' and 'lack of structure'.",
         "Structured each day into slots (Event, Emotion, Cause, etc.) to make logging easier.",
         "Connected reflection to action by recommending 'one immediate task for tomorrow'.",
         "Placed 3rd in Gwangju Class 1 at the SSAFY Cohort 14 Specialized Project showcase.",
+        "Later took over the project solo (Nov 2026): blocked access to other users' diaries, grew automated tests from 1 to 438, and listed what remains before release.",
       ],
     },
     proof: {
@@ -2359,6 +2361,16 @@ export const portfolioProjects = [
           ko: "AI가 글을 대신 써주지 않는 설계\n**사용자가 스스로 생각하고 기록하도록** 질문을 던지는 비서 역할로 한정\n사용자의 자기 효능감과 기록의 질을 함께 높이려는 선택",
           en: "Designed so AI does not write for the user\nLimited to an assistant that asks questions so **users think and record on their own**\nA choice to raise the user's self-efficacy and record quality together",
         },
+      },      {
+        id: "takeover",
+        title: {
+          ko: "이어받아 결함을 고치고 출시 조건을 점검 (2026.11)",
+          en: "Taking It Over: Fixing Defects and Checking Release Readiness (Nov 2026)",
+        },
+        body: {
+          ko: "팀 프로젝트가 끝난 뒤, 실제 사용자가 쓸 수 있는 서비스로 운영해 보려고 저장소를 혼자 이어받음\n이어받을 때 상태: 로그인 막힘, 빈 DB 마이그레이션 깨짐, 자동 테스트 1개, 남의 일기를 열 수 있음\n기능 추가보다 **측정과 검증을 먼저**: 주요 결함은 재현 테스트를 먼저 쓰고, 고친 뒤 되돌리면 실패하는지 확인\n남의 일기와 세션을 열 수 있던 소유자 검사 누락 8곳을 막고, 실패 응답은 404로 통일\nAI 응답을 기다리는 동안 DB 연결을 쥐지 않게 분리: 동시 20명 시험에서 다른 요청 조회 2,442ms에서 1~4ms(실제 DB와 Redis, AI 지연은 흉내 냄)\nAI 호출의 실패와 대체 응답을 성공과 따로 세고, 합성 사례 12개로 일기 품질을 검사하는 평가 도구를 만듦(모델 실호출 결과는 아직 없음)\n자동 테스트: 백엔드 1개에서 **438개**(통합 270개), 앱 단위 0개에서 283개, AI 서버 0개에서 72개\n끝으로 출시 기준으로 점검해 **아직 출시할 수 없는 이유**(위기 대응, 민감정보 동의, 탈퇴 시 실제 삭제)를 찾음. 코드가 좋아져도 출시는 다른 문제라는 것을 배웠고, 이 기준을 다음 프로젝트의 첫날 기준으로 옮김",
+          en: "After the team project ended, I took over the repository alone to try running it as a service real users could use\nWhen I took over: login was broken, migrations failed on an empty DB, there was one automated test, and other users' diaries were readable\n**Measurement and verification before new features**: for major defects I wrote a reproducing test first, then confirmed it fails when the fix is reverted\nAdded 8 missing ownership checks that exposed other users' diaries and sessions, and unified failures as 404\nStopped holding DB connections while waiting for AI responses: with 20 concurrent users, other requests' queries went from 2,442 ms to 1-4 ms (real DB and Redis, simulated AI latency)\nCounted AI call failures and fallback responses separately from successes, and built an evaluation tool that checks diary quality with 12 synthetic cases (no results from real model calls yet)\nAutomated tests: backend from 1 to **438** (270 integration), app unit tests from 0 to 283, AI server tests from 0 to 72\nFinally checked it against release criteria and found **why it still cannot ship** (crisis response, separate consent for sensitive data, actual data deletion on account removal). I learned that better code does not mean ready to release, and carried these criteria into my next project as day-one requirements",
+        },
       },
     ],
     artifacts: {
@@ -2370,11 +2382,13 @@ export const portfolioProjects = [
         "기록 지속 실패를 왜 의지 문제가 아니라 입력 부담과 회고 구조 문제로 정의했나요?",
         "AI 질문 흐름에서 사용자가 스스로 회고한다고 느끼게 만들기 위해 어떤 기준을 세웠나요?",
         "SenseVoice, Thompson Sampling, pgvector를 서비스 경험과 어떻게 연결했나요?",
+        "이어받은 뒤 어떤 결함을 먼저 고쳤고, 고쳤다는 것을 어떻게 확인했나요?",
       ],
       en: [
         "Why did you define journaling failure as input friction and reflection-structure issues rather than a willpower problem?",
         "What criteria did you use to make AI questioning feel like guided self-reflection rather than automation?",
         "How did you connect SenseVoice, Thompson Sampling, and pgvector to the service experience?",
+        "After taking it over, which defects did you fix first, and how did you confirm the fixes worked?",
       ],
     },
     heroImage: "/projects/dailylog/card-app-screens.webp",
