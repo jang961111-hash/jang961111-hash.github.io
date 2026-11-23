@@ -265,12 +265,12 @@ export const portfolioProjects = [
       en: "SKALA Cohort 4 Individual Assignment / AI Agent Evaluation",
     },
     title: {
-      ko: "장애 대응 에이전트 Ablation | 개선을 하나씩 켜고 끄며 무엇이 효과였는지 통계로 가린 평가 설계",
-      en: "Incident-Response Agent Ablation | Switching Each Improvement On and Off to Show Statistically Which One Worked",
+      ko: "장애 대응 에이전트 Ablation | 개선을 하나씩 켜고 끄며 무엇이 효과였는지 나눠 잰 평가 설계",
+      en: "Incident-Response Agent Ablation | Switching Each Improvement On and Off to Measure Which One Worked",
     },
     summary: {
       ko: "강사 제공 장애 대응 에이전트에 RAG(문서 검색), Judge(답을 내보내기 전 AI 검사), 비용 최적화를 설정 스위치로 붙이고 7개 구성으로 비교했습니다. 처음 보는 시험 문제 36개 중 정답 매뉴얼이 있는 질문에서 **필수 매뉴얼 누락이 56%에서 9%로** 줄었고, 채점하는 AI가 후한지도 따로 쟀습니다.",
-      en: "I added RAG, a judge, and cost optimizations to an instructor-provided incident-response agent as config switches and compared seven configurations. Among the 36 held-out questions that have a matching runbook, **missed required runbooks fell from 56% to 9%**, and I separately measured how lenient the grading AI was.",
+      en: "I added RAG, a judge, and cost optimizations to an instructor-provided incident-response agent as config switches and compared seven configurations. Among the holdout questions (of 36) that have a matching runbook, **missed required runbooks fell from 56% to 9%**, and I separately measured how lenient the grading AI was.",
     },
     brief: {
       what: { ko: "강사 제공 장애 대응 에이전트에 개선을 스위치로 붙여 효과를 가린 SKALA 4기 개인 평가 과제", en: "SKALA Cohort 4 individual task: added improvements to an instructor-provided incident agent as switches and isolated each effect" },
@@ -350,8 +350,8 @@ export const portfolioProjects = [
       {
         value: "-84%",
         label: {
-          ko: "장애 1건 API 요금($0.00343 → $0.00057, 공개 단가 추정)",
-          en: "API cost per incident ($0.00343 → $0.00057, estimated from list prices)",
+          ko: "장애 1건 API 요금($0.00343 → $0.00057, 공개 단가 추정, 에이전트 밖 평가 Judge 비용 제외)",
+          en: "API cost per incident ($0.00343 → $0.00057, estimated from list prices, excluding the external evaluation Judge)",
         },
       },
       {
@@ -362,10 +362,10 @@ export const portfolioProjects = [
         },
       },
       {
-        value: "0/19 → 18/18",
+        value: "0/71 → 71/71",
         label: {
-          ko: "조회 30% 고장 주입 시 끝까지 답한 질문(답 품질은 미측정)",
-          en: "Questions answered to completion with 30% injected tool failures (answer quality not measured)",
+          ko: "조회 30% 고장 주입 시 끝까지 답한 질문, 고장 위치 5가지 합계(답 품질은 미측정)",
+          en: "Questions answered to completion with 30% injected tool failures, summed over 5 failure points (answer quality not measured)",
         },
       },
     ],
@@ -420,8 +420,20 @@ export const portfolioProjects = [
       en: ["Public repository (README, CLAIMS.md with number sources)", "Presentation deck", "Retrospective"],
     },
     interviewQuestions: {
-      ko: [],
-      en: [],
+      ko: [
+        "원본 에이전트는 강사 제공 코드였는데, 본인이 한 일은 무엇인가요?",
+        "평가 Judge를 믿지 않고 코드로 센 지표로 결론을 낸 이유는 무엇인가요?",
+        "파이프라인 Judge가 품질을 올리지 못했는데도 남긴 이유와, 질의당 +2.5초를 감수한 판단은?",
+        "합성 문제 60개로 낸 결과를 실제 운영에 그대로 믿을 수 있나요?",
+        "holdout에서는 누락이 9%인데 다른 AI가 쓴 블라인드 15문항에서는 58%입니다. 기준값이 개발 문항에 맞춰진 것 아닌가요?",
+      ],
+      en: [
+        "The base agent was instructor-provided code. What did you yourself do?",
+        "Why did you draw conclusions from code-counted metrics instead of trusting the evaluation Judge?",
+        "The pipeline Judge did not improve quality. Why keep it, and why accept +2.5 seconds per query?",
+        "Can results from 60 synthetic questions be trusted as-is in production?",
+        "Misses were 9% on the holdout but 58% on 15 blind questions written by another AI. Isn't the threshold fitted to the dev questions?",
+      ],
     },
     links: {
       github: "https://github.com/jang961111-hash/incident-agent-ablation",
