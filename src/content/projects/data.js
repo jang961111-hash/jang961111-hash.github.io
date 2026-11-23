@@ -1227,8 +1227,8 @@ export const portfolioProjects = [
       effect: { ko: "단위 11 + 통합 20 테스트 31/31 통과, 예산 초과 등 5종 차단을 테스트로 확인(devnet 데모 범위, 실제 결제 없음)", en: "11 unit + 20 integration tests passed (31/31), five attack and error types blocked in tests (devnet demo scope, no real payments)" },
     },
     context: {
-      ko: "Google x Solana AI Agentic Hackathon에 팀 사공이(402, 등록 2인)로 제출\nAI Agent와 간편결제를 한 프로젝트에서 미리 경험",
-      en: "Submitted to the Google x Solana AI Agentic Hackathon as Team Sagong-i (402, two registered members)\nEarly hands-on experience with AI agents and easy payments in a single project",
+      ko: "Google x Solana AI Agentic Hackathon에 팀 사공이(402, 등록 2인)로 제출\n결제 승인을 모델 밖 결정론 코드에 두는 구조를 해커톤 범위(devnet)에서 시험",
+      en: "Submitted to the Google x Solana AI Agentic Hackathon as Team Sagong-i (402, two registered members)\nTested, within hackathon scope (devnet), a structure that keeps payment approval in deterministic code outside the model",
     },
     story: {
       problem: {
@@ -1240,8 +1240,8 @@ export const portfolioProjects = [
         en: "Analysis: competing entries concentrate on buyer-side spending-limit wallets\nTargeted the empty merchant side (onboarding and verification)\nJudged that prompt injection cannot be fully prevented\nTrust boundary set so a deterministic policy engine, not the LLM, enforces limits",
       },
       solution: {
-        ko: "Gemini는 견적 비교와 선택 사유 서술에만 사용, 결제 승인은 정책 엔진\n가맹점은 코드 없이 온보딩해 엔드포인트 발급\nx402 방식(HTTP 402 → USDC 지불 → 재요청)으로 Solana devnet에서 결제\n주문 nonce를 memo로 묶어 온체인 지불 대조\n검증 6단계는 UI 스텝퍼로 시각화",
-        en: "Gemini only compares quotes and writes the selection rationale; payment approval by the policy engine\nMerchants onboard without code and receive an endpoint\nPayment on Solana devnet via the x402 pattern (HTTP 402 → USDC payment → retry)\nOrder nonce bound into the memo to match on-chain payment\nSix verification steps visualized as a UI stepper",
+        ko: "견적 선택은 최저 단가 규칙, Gemini는 선택 사유 두 문장 서술에만 사용, 결제 승인은 정책 엔진\n가맹점은 코드 없이 온보딩해 엔드포인트 발급\nx402 방식(HTTP 402 → USDC 지불 → 재요청)으로 Solana devnet에서 결제\n주문 nonce를 memo로 묶어 온체인 지불 대조\n검증 6단계는 UI 스텝퍼로 시각화",
+        en: "Quotes are chosen by a lowest-unit-price rule; Gemini only writes a two-sentence rationale; payment approval by the policy engine\nMerchants onboard without code and receive an endpoint\nPayment on Solana devnet via the x402 pattern (HTTP 402 → USDC payment → retry)\nOrder nonce bound into the memo to match on-chain payment\nSix verification steps visualized as a UI stepper",
       },
     },
     team: {
@@ -1249,8 +1249,8 @@ export const portfolioProjects = [
       en: "Team Sagong-i (402), two registered members",
     },
     role: {
-      ko: "팀장, PM | 에이전트 설계, 프론트엔드, GCP 인프라",
-      en: "Team lead, PM | Agent design, frontend, GCP infrastructure",
+      ko: "팀장, PM | 기획안 선정과 승인, UX 개선 지시, GCP 계정과 키 설정, 제출과 팀 운영",
+      en: "Team lead, PM | Chose and approved the plan, directed UX fixes, set up GCP accounts and keys, and handled submission and team coordination",
     },
     tags: {
       ko: ["AI 에이전트", "Gemini", "Solana", "x402", "Next.js", "Cloud Run"],
@@ -1259,26 +1259,26 @@ export const portfolioProjects = [
     highlights: {
       ko: [
         "구매자 쪽에 몰린 경쟁 흐름과 달리 **판매자 쪽(가맹점 온보딩과 검증)**을 문제로 설정",
-        "LLM은 견적 비교, 사유 서술만, 예산, 범위, 만료 집행은 **결정론 정책 엔진**에 둔 신뢰 경계 설계",
+        "견적 선택은 최저 단가 규칙, LLM은 선택 사유 서술만, 예산과 범위와 만료 집행은 **결정론 정책 엔진**에 둔 신뢰 경계",
         "예산 초과, 만료 위임장, 범위 밖, 과소지불, 리플레이 5종 차단",
         "차단 동작을 테스트로 확인(단위 11 + 통합 20 = **31/31 통과**)",
         "개발 중 원두 조달 지시에 에이전트가 **방금 온보딩된 최저가 베이글**을 사 온 사고",
         "이 사고를 계기로 맞는 상품이 없으면 빈 견적을 돌려주도록 수정",
       ],
       en: [
-        "Unlike competing entries clustered on the buyer side, framed the problem on the merchant side (onboarding + verification).",
-        "Designed the trust boundary so the LLM only compares quotes and writes rationale, while a deterministic policy engine enforces budget, scope, and expiry.",
-        "Verified by tests that five failure/attack types are blocked: over-budget, expired mandate, out-of-scope, underpayment, replay (11 unit + 20 integration = 31/31 passing).",
+        "Unlike competing entries clustered on the buyer side, the problem was set on the merchant side (onboarding + verification).",
+        "Trust boundary: a lowest-unit-price rule picks the quote, the LLM only writes the rationale, and a deterministic policy engine enforces budget, scope, and expiry.",
+        "Tests confirm that five failure/attack types are blocked: over-budget, expired mandate, out-of-scope, underpayment, replay (11 unit + 20 integration = 31/31 passing).",
         "After an incident where the agent, asked to source coffee beans, bought the cheapest newly onboarded bagel instead, quoting was changed to return an empty quote when nothing matches.",
       ],
     },
     proof: {
       ko: [
-        "AI에게 맡길 일(비교와 설명)과 **맡기면 안 되는 일(결제 승인)**을 나눠 구조에 반영",
+        "AI에게 맡길 일(선택 사유 설명)과 **맡기면 안 되는 일(견적 선택, 결제 승인)**을 나눠 구조에 반영",
         "테스트로 확인한 동작과 데모 한계(devnet, 고정 환율 시뮬레이션 등)를 **README에 구분 공개**",
       ],
       en: [
-        "Separated what AI should do (comparison, explanation) from what it must not (payment approval), and built that into the architecture.",
+        "Separated what AI should do (explaining the choice) from what it must not (choosing quotes, approving payment), and built that into the architecture.",
         "Published test-verified behavior separately from demo-scope limits (devnet, fixed-rate simulation, etc.) in the README.",
       ],
     },
@@ -1313,8 +1313,8 @@ export const portfolioProjects = [
           en: "Trust Boundary: Six Checks Without the LLM",
         },
         body: {
-          ko: "검증 순서는 ① 위임장, 카트 ed25519 서명 → ② 위임 유효기간 → ③ 위임 범위(카테고리)\n이어서 ④ 카트 정합성(단가, 재고) → ⑤ 누적 예산 한도\n마지막 ⑥ 온체인 지불 일치(금액, 수취인, memo=nonce, 리플레이)\n1~5단계는 결제가 일어나기 전에 거절되어 자금이 이동하지 않는 구간\n6단계는 온체인 트랜잭션을 조회해 대조",
-          en: "Verification order: ① mandate and cart ed25519 signatures → ② mandate expiry → ③ mandate scope (category)\nThen ④ cart consistency (unit price, stock) → ⑤ cumulative budget limit\nFinally ⑥ on-chain payment match (amount, recipient, memo = nonce, replay)\nSteps 1-5 reject before any payment happens, so no funds move\nStep 6 checks against the on-chain transaction",
+          ko: "검증 순서는 ① 위임장, 카트 ed25519 서명 → ② 위임 유효기간 → ③ 위임 범위(카테고리)\n이어서 ④ 카트 정합성(단가, 재고) → ⑤ 누적 예산 한도\n마지막 ⑥ 온체인 지불 일치(금액, 수취인, memo=nonce, 리플레이)\n1~5단계는 결제가 일어나기 전에 거절되어 자금이 이동하지 않는 구간(순차 요청 기준, 동시 요청 경합은 제출 뒤 점검에서 따로 확인)\n6단계는 온체인 트랜잭션을 조회해 대조",
+          en: "Verification order: ① mandate and cart ed25519 signatures → ② mandate expiry → ③ mandate scope (category)\nThen ④ cart consistency (unit price, stock) → ⑤ cumulative budget limit\nFinally ⑥ on-chain payment match (amount, recipient, memo = nonce, replay)\nSteps 1-5 reject before any payment happens, so no funds move (for sequential requests; concurrent races were examined separately after submission)\nStep 6 checks against the on-chain transaction",
         },
       },
     ],
@@ -1326,12 +1326,14 @@ export const portfolioProjects = [
       ko: [
         "왜 구매자측이 아니라 판매자측을 문제로 잡았나요?",
         "LLM과 정책 엔진의 역할을 어떻게 나눴고, 그 이유는 무엇인가요?",
-        "베이글 사고 이후 검증 로직을 어떻게 바꿨나요?",
+        "베이글 사고의 원인은 무엇이었고, 어떻게 막았나요?",
+        "짧은 해커톤 일정에서 무엇을 먼저 정하고 무엇을 뺐나요?",
       ],
       en: [
         "Why did you target the merchant side instead of the buyer side?",
         "How did you split responsibilities between the LLM and the policy engine, and why?",
-        "How did you change the verification logic after the bagel incident?",
+        "What caused the bagel incident, and how did you prevent it?",
+        "On a short hackathon schedule, what did you decide first and what did you cut?",
       ],
     },
     heroImage: "/projects/jangbogo/agent-run.webp",
