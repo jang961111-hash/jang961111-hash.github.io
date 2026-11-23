@@ -884,39 +884,39 @@ export const portfolioProjects = [
     slug: "skala-db-sql-lab",
     featured: false,
     status: "completed",
-    sortDate: "2026-07-24",
+    sortDate: "2026-07-27",
     stack: ["PostgreSQL", "SQL", "Materialized View", "EXPLAIN (BUFFERS)"],
     period: {
-      ko: "2026.07",
-      en: "Jul 2026",
+      ko: "2026.07.22 - 2026.07.27",
+      en: "Jul 22 - 27, 2026",
     },
     category: {
       ko: "SKALA 4기 종합실습 / DB와 SQL",
-      en: "SKALA Cohort 4 Capstone Lab / Database & SQL",
+      en: "SKALA Cohort 4 Comprehensive Lab / Database & SQL",
     },
     title: {
-      ko: "DB/SQL 종합실습 | 외부 리뷰 뒤 다시 검증해, 정상처럼 보이던 지표의 상쇄된 오류 두 개를 정정",
-      en: "DB/SQL Capstone Lab | Re-verifying After a Review and Correcting Two Offsetting Errors in a Metric That Looked Correct",
+      ko: "DB/SQL 종합실습 | 정상처럼 보이던 재구매율에서 서로 상쇄된 오류 두 개를 정의부터 다시 검증해 정정",
+      en: "DB/SQL Comprehensive Lab | Re-verifying a Repurchase Rate from Its Definition and Correcting Two Offsetting Errors",
     },
     summary: {
-      ko: "학사관리 DB 설계부터 고급 SQL, 성능 튜닝까지 다룬 개인 종합실습입니다. 재구매율 지표의 오류 두 개가 서로 상쇄돼 정상처럼 보이던 것을 정정했고, 강사 개별 평가 피드백에서 **100점(S+등급, 최고 등급)**을 받았습니다.",
-      en: "An individual capstone lab covering schema design, advanced SQL, and performance tuning. I corrected a repurchase-rate metric in which two errors had been cancelling each other out, and received **100 points (grade S+, the top grade)** in the instructor's individual evaluation feedback.",
+      ko: "학사관리 DB 설계부터 고급 SQL, 성능 튜닝까지 다룬 개인 종합실습입니다. 재구매율 지표의 오류 두 개가 서로 상쇄돼 정상처럼 보이던 것을 정정했고, 강사 개별 평가 피드백에서 **100점(S+)**을 받았습니다.",
+      en: "An individual comprehensive lab covering schema design, advanced SQL, and performance tuning. I corrected a repurchase-rate metric in which two errors had been cancelling each other out, and received **100 points (S+)** in the instructor's individual feedback.",
     },
     brief: {
       what: { ko: "학사관리 DB 설계부터 고급 SQL, 성능 튜닝까지 다룬 SKALA 4기 개인 종합실습", en: "SKALA Cohort 4 individual capstone lab covering database design, advanced SQL, and performance tuning" },
       pain: { ko: "재구매율이 오류 두 개가 서로 상쇄돼 정상처럼 보임(초안 10.10%)", en: "The repurchase rate looked normal (draft 10.10%) because two errors offset each other" },
       solution: { ko: "분자와 분모 정의를 따로 검증해 바로잡은 지표와 SQL", en: "A corrected metric and queries, with numerator and denominator definitions verified separately" },
-      how: { ko: "외부 리뷰 지적 뒤 자체 검증으로 두 오류를 함께 수정하고 EXCEPT로 집합 검증, 순차 스캔을 끈 조건에서 5회 반복 실측", en: "After an outside review, verified on my own and fixed both errors together, checked sets with EXCEPT, and measured 5 repeated runs with sequential scans disabled" },
-      effect: { ko: "30일 내 재구매율 10.13%로 정정, 오분류 902건 교정, 강사 개별 평가 100점(S+등급, 최고 등급)", en: "30-day repurchase rate corrected to 10.13%, 902 misclassified rows fixed; instructor's individual evaluation 100 points (grade S+, the top grade)" },
+      how: { ko: "리뷰의 분모 지적 뒤 자체 검증으로 두 오류를 함께 수정하고 EXCEPT로 집합 검증, 순차 스캔을 끈 조건에서 5회 반복 실측", en: "After an outside review, verified on my own and fixed both errors together, checked sets with EXCEPT, and measured 5 repeated runs with sequential scans disabled" },
+      effect: { ko: "재구매율 분모를 2,228명에서 1,698명으로 바로잡아 10.13%로 정정, 종합실습 2에서 오분류 902건 교정", en: "Corrected the repurchase-rate denominator from 2,228 to 1,698 customers (10.13%), and fixed 902 misclassified rows in lab 2" },
     },
     context: {
-      ko: "SKALA 4기 DB/SQL 종합실습(개인), 실습 세 개가 각각 100점(S)\n완성된 SQL을 받아 적지 않고 직접 쓴다는 규칙을 세우고 진행\n주석은 가이드 문구를 옮기지 않고 이해한 내용을 내 표현으로 다시 정리한다는 원칙으로 진행",
-      en: "SKALA Cohort 4 DB/SQL capstone lab (individual); each of the three labs scored 100 (S)\nI set the rule of writing every query myself rather than copying finished SQL\nI worked on the principle of restating comments in my own words instead of copying the guide",
+      ko: "SKALA 4기 DB/SQL 종합실습(개인), 실습 세 개가 각각 100점(S)\n완성된 답을 베끼지 않고 쿼리를 직접 작성\n주석은 가이드 문구를 옮기지 않고 이해한 내용을 내 표현으로 다시 정리한다는 원칙으로 진행",
+      en: "SKALA Cohort 4 DB/SQL comprehensive lab (individual); each of the three labs scored 100 (S)\nWrote the queries myself instead of copying finished answers\nI worked on the principle of restating comments in my own words instead of copying the guide",
     },
     story: {
       problem: {
-        ko: "30일 내 재구매율 초안 값 10.10%, 겉으로는 정상\n외부 리뷰 지적 뒤 다시 검증하니 **오류 두 개가 서로 상쇄**된 값\n하나만 고치면 8.98%로 오히려 더 틀어지는 구조",
-        en: "The first draft of the 30-day repurchase rate was 10.10%, which looked fine\nRe-checking after an outside review showed **two errors cancelling each other out**\nFixing only one of them made it worse, at 8.98%",
+        ko: "30일 내 재구매율 초안 값 10.10%, 겉으로는 정상\n리뷰에서 분모 정의를 지적받아 다시 검증하니 오류가 하나가 아니라 **둘이었고 서로 상쇄**된 값\n하나만 고치면 8.98%로 오히려 더 틀어지는 구조",
+        en: "The first draft of the 30-day repurchase rate was 10.10%, which looked fine\nAfter a review flagged the denominator definition, re-checking showed not one but **two errors cancelling each other out**\nFixing only one of them made it worse, at 8.98%",
       },
       insight: {
         ko: "미래 주문이 분자에 섞인 오류와, 관찰 30일을 채우지 못한 고객이 분모에 섞인 오류\n숫자가 그럴듯해도 분모와 분자의 정의를 따로 검증해야 한다는 교훈",
@@ -941,18 +941,18 @@ export const portfolioProjects = [
     },
     highlights: {
       ko: [
-        "재구매율 10.10%를 10.13%로 정정, **상쇄된 오류 두 개**를 외부 리뷰 뒤 자체 검증으로 확인",
-        "SQL 삼값 논리(NULL 처리) 결함을 규명해 오분류 902건 교정",
+        "30일 내 재구매율 정의를 다시 세워 **분모를 2,228명에서 1,698명으로** 바로잡고 10.13%로 정정, 오류 하나만 고치면 8.98%로 더 틀어지는 상쇄 구조 확인",
+        "종합실습 2(고급 SQL)에서 NULL이 끼어든 삼값 논리 결함을 규명해 오분류 902건 교정, EXCEPT로 집합 검증",
         "학사관리 DB를 엔티티 5개, 3NF로 설계하고 RESTRICT와 CASCADE 옵션 구분",
         "순차 스캔을 끈 조건에서 5회 반복 실측으로 실행 계획 비교",
-        "강사 개별 평가 피드백 기준 100점(S+등급, 최고 등급), 세부 실습 3개 각 100점(S)",
+        "강사 개별 평가 피드백 100점(S+), 세부 실습 3개 각 100점(S)",
       ],
       en: [
-        "Corrected the repurchase rate from 10.10% to 10.13%, confirming **two offsetting errors** through my own verification after an outside review",
-        "Traced an SQL three-valued-logic (NULL handling) flaw and corrected 902 misclassified rows",
+        "Rebuilt the 30-day repurchase-rate definition, correcting the **denominator from 2,228 to 1,698** customers (10.13%), and found that fixing only one error made it worse (8.98%)",
+        "In lab 2 (advanced SQL), traced a three-valued-logic flaw involving NULL and corrected 902 misclassified rows, verified with EXCEPT",
         "Designed an academic database with 5 entities in 3NF, distinguishing RESTRICT from CASCADE",
         "Compared execution plans with 5 repeated runs under sequential scans disabled",
-        "Instructor's individual evaluation feedback: 100 points (grade S+, the top grade), with 100 (S) on each of the three labs",
+        "100 points (S+) in the instructor's individual feedback, with 100 (S) on each of the three labs",
       ],
     },
     proof: {
@@ -967,10 +967,10 @@ export const portfolioProjects = [
     },
     metrics: [
       {
-        value: { ko: "100점", en: "100" },
+        value: "10.13%",
         label: {
-          ko: "강사 개별 평가 피드백 종합(S+등급, 최고 등급)",
-          en: "Instructor's individual evaluation feedback (grade S+, the top grade)",
+          ko: "정정한 30일 내 재구매율(초안 10.10%)",
+          en: "Corrected 30-day repurchase rate (draft 10.10%)",
         },
       },
       {
@@ -981,10 +981,10 @@ export const portfolioProjects = [
         },
       },
       {
-        value: "10.13%",
+        value: { ko: "100점", en: "100" },
         label: {
-          ko: "정정한 30일 내 재구매율(초안 10.10%)",
-          en: "Corrected 30-day repurchase rate (draft 10.10%)",
+          ko: "강사 개별 평가 피드백 종합(S+, 최고 등급)",
+          en: "Instructor's individual feedback (S+)",
         },
       },
     ],
@@ -994,8 +994,16 @@ export const portfolioProjects = [
       en: ["Lab report", "87 psql captures from capstone lab 2"],
     },
     interviewQuestions: {
-      ko: [],
-      en: [],
+      ko: [
+        "10.10%가 정상처럼 보였는데 무엇을 보고 다시 검증했나요?",
+        "오류 하나만 고치면 8.98%로 더 틀어지는 이유를 설명해 주세요.",
+        "NULL 때문에 902건이 잘못 분류된 원리와 EXCEPT로 확인한 방법은 무엇인가요?",
+      ],
+      en: [
+        "10.10% looked normal; what made you verify it again?",
+        "Why does fixing only one of the two errors make the rate worse, at 8.98%?",
+        "How did NULL misclassify 902 rows, and how did you confirm the fix with EXCEPT?",
+      ],
     },
     heroImage: "/projects/skala-db-sql-lab/repurchase_rate_decompose.webp",
     screenshots: [
