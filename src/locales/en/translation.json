@@ -35,7 +35,7 @@
     "proofItems": {
       "product": "Led DailyLog as PM; the team placed 3rd in Gwangju Class 1 at the SSAFY Cohort 14 Specialized Project showcase",
       "ai": "Designed one reflection flow combining voice input (SenseVoice), recommendations (Thompson Sampling), and vector search (pgvector)",
-      "execution": "Implemented Loggy's real-time WebSocket review screens in React myself"
+      "execution": "Checked Loggy's planned screen flow early with a 25-screen React prototype"
     },
     "viewProjects": "See Flagship Work",
     "getInTouch": "Contact Me",
@@ -98,22 +98,22 @@
       },
       "loggy": {
         "title": "Loggy | Git-Inspired Collaboration & Decision Support",
-        "context": "Solving fragmented and repetitive decision-making issues by adopting GitHub-style workflows for general collaboration.",
-        "summary": "A platform that maximizes collaboration efficiency by formalizing scattered discussions into Git's Issue-Branch-PR-Merge structures.",
+        "context": "A planning case that tried to address scattered, repeated decision-making by borrowing GitHub-style workflows.",
+        "summary": "A platform that organizes scattered discussions into Git's Issue, Branch, PR and Merge structure to reduce repeated discussions.",
         "metrics": {
           "1": "Ported Git's Issue → Branch → PR → Merge flow into everyday team decision-making",
-          "2": "Implemented real-time WebSocket review and approval screens in React",
-          "3": "Designed a searchable decision archive with structured filtering"
+          "2": "Owned the plan, wireframes and pitch script, and ran the final demo (implementation by teammates)",
+          "3": "Planned a retention rule: general chat is cleared when a meeting ends; only tagged commits are kept"
         },
         "problem": "Decisions from meetings and messengers were often lost, leading to repetitive discussions and wasted organizational energy.",
         "insight": "The problem was not just missing records, but a lack of 'systemic certainty' that a decision had been finalized.",
-        "architecture": "Designed a WebSocket-based real-time review flow and structured filtering to ensure discussion and approval stay within the workflow.",
-        "role": "Planning & Frontend Lead | Service planning, decision flow structuring, and frontend lead",
-        "learning": "Gained the perspective of solving chronic workplace problems by translating developer tool philosophies into general services.",
+        "architecture": "Laid out the flow of discussion, commit, review and approval in wireframes; teammates implemented the real-time messaging (WebSocket).",
+        "role": "Planning | Plan and scenarios, wireframes, pitch script, final demo, personal UI prototype",
+        "learning": "Learned that planners should also leave plan documents and demo scenarios in the repository so their contribution is on record.",
         "proof": {
-          "1": "Solved a collaboration-record problem with a structure developers already trust (PR/Merge).",
-          "2": "Turned the real-time constraint into a UX decision: the review flow.",
-          "3": "Ran planning and frontend implementation in parallel, keeping direction and execution aligned."
+          "1": "Tried to address a collaboration-record problem with a structure developers know (PR, Merge).",
+          "2": "Checked the plan's screen flow early with a 25-screen React prototype.",
+          "3": "Set the screen flow through the plan and wireframes, then operated that flow live in the final demo."
         }
       },
       "tamnaai": {

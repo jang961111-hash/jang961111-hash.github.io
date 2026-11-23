@@ -2545,30 +2545,30 @@ export const portfolioProjects = [
   },
   {
     slug: "loggy",
-    stack: ["React 18", "TypeScript", "Zustand", "TanStack Query", "WebSocket (STOMP)"],
+    stack: ["React", "Zustand", "TanStack Query", "STOMP", "Spring Boot", "FastAPI"],
     status: "completed",
-    sortDate: "2026-02-15",
+    sortDate: "2026-02-13",
     period: {
-      ko: "2026.01 - 2026.02",
-      en: "Jan 2026 - Feb 2026",
+      ko: "2026.01.07 - 2026.02.13",
+      en: "Jan 7 - Feb 13, 2026",
     },
     category: {
-      ko: "SSAFY 프로젝트",
-      en: "SSAFY project",
+      ko: "SSAFY 2학기 공통 프로젝트",
+      en: "SSAFY 2nd-semester common project",
     },
     title: {
       ko: "Loggy | 논의, 승인, 기록으로 의사결정의 맥락을 남기는 협업 플랫폼",
       en: "Loggy | Decision Recording & Collaboration Platform",
     },
     summary: {
-      ko: "회의와 메신저에 흩어진 논의를 **논의, 승인, 기록의 구조**로 정리해 협업 효율을 높이는 플랫폼입니다.",
-      en: "A platform that maximizes collaboration efficiency by formalizing scattered discussions into Discussion, Approval, and Record structures.",
+      ko: "회의와 메신저에 흩어진 논의를 **논의, 승인, 기록의 구조**로 정리해 같은 논의의 반복을 줄이려는 플랫폼입니다.",
+      en: "A platform that organizes scattered discussions into a discussion, approval and record structure to reduce repeated discussions.",
     },
     brief: {
-      what: { ko: "논의, 승인, 기록 구조의 의사결정 협업 플랫폼, SSAFY 팀 프로젝트(기획, 프론트엔드 리드)", en: "Decision-recording collaboration platform with discussion, approval, and record structure; SSAFY team project (planning, frontend lead)" },
+      what: { ko: "논의, 승인, 기록 구조의 의사결정 협업 플랫폼, SSAFY 팀 프로젝트(본인은 기획, 와이어프레임, 발표, 시연)", en: "Decision-recording collaboration platform with discussion, approval, and record structure; SSAFY team project (I handled planning, wireframes, the pitch and the demo)" },
       pain: { ko: "회의 결정이 기록되지 않거나 메신저 논의가 사라져 같은 논의가 반복됨", en: "Meeting decisions go unrecorded or messenger talk vanishes, so the same discussion repeats" },
       solution: { ko: "GitHub의 PR과 Merge 개념을 옮긴 커밋 기반 논의, 승인 흐름과 결정문 자동 생성", en: "Commit-based discussion and approval borrowing GitHub's PR and Merge, with automatic decision records" },
-      how: { ko: "태그를 단 커밋 메시지만 영구 보존, 서버 상태를 단일 소스로 구독하는 실시간 화면 설계", en: "Only tagged commit messages are kept; real-time UI designed to subscribe to server state as the single source" },
+      how: { ko: "태그를 단 커밋 메시지만 영구 보존하는 흐름을 기획, 구현은 팀이 React와 Spring Boot, FastAPI AI 서버로 진행", en: "Planned the flow that keeps only tagged commit messages; the team implemented it with React, Spring Boot and a FastAPI AI server" },
       effect: { ko: "기대 효과: 결정 근거를 남겨 같은 논의의 반복 감소(측정 결과 없음)", en: "Expected: fewer repeated discussions by keeping decision rationale (no measured result)" },
     },
     context: {
@@ -2585,17 +2585,17 @@ export const portfolioProjects = [
         en: "The problem was not just missing records, but a lack of 'systemic certainty' that a decision had been finalized.",
       },
       solution: {
-        ko: "WebSocket 기반 실시간 검토 흐름과 구조화된 필터링 설계\n논의와 승인이 흐름 안에서 이어지게 구성",
-        en: "Designed a WebSocket-based real-time review flow and structured filtering\nSet up so discussion and approval continue within the flow",
+        ko: "논의, 커밋, 검토, 승인, 결정문으로 이어지는 흐름을 기획안과 와이어프레임으로 정리\n팀이 STOMP 실시간 통신으로 구현",
+        en: "Laid out the flow from discussion and commit to review, approval and decision record in the plan and wireframes\nThe team implemented it with STOMP real-time messaging",
       },
     },
     team: {
-      ko: "팀 프로젝트",
-      en: "Team project",
+      ko: "팀 프로젝트(팀 저장소 커밋 작성자 5명)",
+      en: "Team project (5 commit authors in the team repository)",
     },
     role: {
-      ko: "기획, 프론트엔드 리드 | 서비스 기획, 의사결정 흐름 구조화, 실시간 UI와 상태 관리 구조 설계, 화면 구현 리드",
-      en: "Planning & Frontend Lead | Service planning, decision flow structuring, real-time UI & state architecture, and frontend lead",
+      ko: "기획 | 기획안과 시나리오, Figma 와이어프레임, 기획 발표 자료와 대본, 최종 시연, 개인 UI 프로토타입(화면 25쪽)",
+      en: "Planning | Plan and scenarios, Figma wireframes, pitch deck and script, final demo, personal UI prototype (25 screens)",
     },
     tags: {
       ko: ["협업 플랫폼", "GitHub 워크플로우", "실시간성", "PM"],
@@ -2604,27 +2604,27 @@ export const portfolioProjects = [
     highlights: {
       ko: [
         "GitHub의 **PR/Merge 개념**을 협업 서비스 UX에 옮겨 의사결정 과정을 단계로 정리",
-        "일반 채팅(휘발성)과 핵심 커밋(영구성)의 **데이터 생명 주기를 분리**해 남는 정보의 밀도 향상",
-        "회의의 논의 흐름을 한눈에 파악하는 Git Graph 기반 **Tree View UI** 기획",
-        "커밋 내역을 분석해 Decision Record(결정문)를 자동 생성하는 AI 엔진 구축",
+        "일반 채팅은 회의 종료 때 지우고 **태그를 단 커밋만 남기는** 보존 기준을 기획",
+        "회의의 논의 흐름을 한눈에 파악하는 Git Graph 기반 **Tree View UI**를 와이어프레임으로 기획",
+        "최종 발표에서 **시연자**로 회의 진행부터 결정문 생성까지 시연(결정문 AI 서버는 팀원 구현)",
       ],
       en: [
-        "Successfully ported GitHub's PR/Merge concepts into collaboration UX to structure decision processes.",
-        "Separated data lifecycles between transient chat and permanent commits to increase info density.",
-        "Planned and introduced a Git Graph-based Tree View UI to visualize discussion flows.",
-        "Built an AI engine that automatically generates Decision Records by analyzing commit history.",
+        "Ported GitHub's PR and Merge concepts into the collaboration UX to structure decisions into steps.",
+        "Planned a retention rule: general chat is cleared when the meeting ends and only tagged commits are kept.",
+        "Planned a Git Graph-based Tree View UI in the wireframes to visualize discussion flows.",
+        "Ran the final demo from meeting to decision record (the decision-record AI server was built by a teammate).",
       ],
     },
     proof: {
       ko: [
         "복잡한 협업 문제를 **Git의 구조에 빗대어** 시스템으로 해결",
         "데이터의 비즈니스 가치에 따라 **보존 전략을 다르게** 설계",
-        "사용자가 부담스러워하던 **문서화 비용을 AI 자동화**로 줄이도록 설계",
+        "기획 단계에서 개인 프로토타입(화면 25쪽)을 먼저 만들어 **팀이 화면 흐름을 같이 보게** 함",
       ],
       en: [
-        "Proven ability to translate complex collaboration issues into clear system structures (Git Metaphor).",
-        "Demonstrated data planning skills by designing retention strategies based on business value.",
-        "Shown solution design skills by solving user pain points (documentation costs) via AI automation.",
+        "Framed a collaboration problem through the structure of Git.",
+        "Planned different retention for different kinds of messages.",
+        "Built a personal prototype (25 screens) during planning so the team could look at the screen flow together.",
       ],
     },
     metrics: [
@@ -2636,16 +2636,16 @@ export const portfolioProjects = [
         },
       },
       {
-        value: "Auto",
+        value: "시연자",
         label: {
-          ko: "결정문 자동 생성 구현",
-          en: "Decision Record Automation",
+          ko: "최종 발표 시연 담당",
+          en: "Final demo presenter",
         },
       },
     ],
     artifacts: {
-      ko: ["와이어프레임", "시스템 아키텍처", "발표 자료"],
-      en: ["Wireframes", "System architecture", "Presentation slides"],
+      ko: ["기획안과 시나리오", "와이어프레임", "기획 발표 자료와 대본", "시연 시나리오 문서"],
+      en: ["Plan and scenarios", "Wireframes", "Pitch deck and script", "Demo scenario document"],
     },
     sections: [
       {
@@ -2663,12 +2663,12 @@ export const portfolioProjects = [
       {
         id: "frontend-architecture",
         title: {
-          ko: "프론트엔드 설계: 서버 기준 단일 소스",
-          en: "Frontend Design: Server as the Single Source of Truth",
+          ko: "구현 분담",
+          en: "Who Built What",
         },
         body: {
-          ko: "React 18 + TypeScript, Zustand, TanStack Query, Tailwind CSS\nWebSocket(STOMP)을 더해 실시간 협업 화면 구현\n실시간 이벤트가 동시에 도착하면 클라이언트 간 UI 상태가 어긋나는 문제 발생\n로컬 상태 최소화, 서버 상태를 단일 소스(Single Source of Truth)로 구독하도록 재설계\n다중 사용자 환경에서도 일관된 UI 유지, '결정이 필요한 순간'에 최소 클릭으로 진입하도록 단순화",
-          en: "React 18 + TypeScript, Zustand, TanStack Query, Tailwind CSS\nAdded WebSocket (STOMP) to build the real-time collaboration screen\nProblem: when real-time events arrive at once, UI state diverges between clients\nRedesigned to minimize local state and subscribe to server state as a single source of truth\nKept the UI consistent for multiple users and simplified entry so a 'decision moment' takes minimal clicks",
+          ko: "팀원이 React와 STOMP로 협업 화면을 구현\n본인은 화면 흐름 기획과 시연 시나리오 작성",
+          en: "Teammates built the collaboration screens with React and STOMP\nI planned the screen flow and wrote the demo scenario",
         },
       },
     ],
