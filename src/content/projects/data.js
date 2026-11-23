@@ -459,12 +459,12 @@ export const portfolioProjects = [
     },
     summary: {
       ko: "가상 저축은행의 고객 이탈 예측 실습에서 예측 성능 지표 **AUC를 0.7722에서 0.8646으로** 올렸습니다(Validation과 Test 평균). Test 점수로는 모델을 고르지 않는다는 기준을 지켰습니다.",
-      en: "In a churn-prediction lab for a fictional savings bank, I raised the prediction-quality score **AUC from 0.7722 to 0.8646** (mean of validation and test), keeping the rule of never selecting a model on test scores.",
+      en: "In a churn-prediction lab for a fictional savings bank, I raised **AUC from 0.7722 to 0.8646** (mean of validation and test) while never selecting a model on test scores.",
     },
     brief: {
       what: { ko: "가상 저축은행 고객 이탈을 예측하는 SKALA 4기 개인 종합실습", en: "SKALA Cohort 4 individual capstone lab predicting customer churn for a fictional savings bank" },
       pain: { ko: "저축은행은 떠날 고객을 미리 알아야 하는데, 학습 데이터가 1,260건뿐이라 Test 점수로 고르면 실력이 아닌 운을 고르게 되는 조건", en: "A savings bank needs to know in advance which customers will leave, but with only 1,260 training rows, choosing by test score selects luck rather than skill" },
-      solution: { ko: "Test는 기록만 하고 교차검증으로만 고른 모델, EDA(데이터 탐색)와 SHAP(예측 이유를 항목별로 보여 주는 방법)에서 설계한 파생변수", en: "A model chosen by cross-validation only (test set recorded, not used) with features designed from EDA (data exploration) and SHAP (a method that shows which factors drove each prediction)" },
+      solution: { ko: "Test는 기록만 하고 교차검증으로만 고른 모델, EDA(데이터 탐색)와 SHAP(예측 이유를 항목별로 보여 주는 방법)에서 설계한 파생변수", en: "A model chosen by cross-validation only (test scores only recorded) with features designed from EDA (data exploration) and SHAP (a method that shows which factors drove each prediction)" },
       how: { ko: "5-Fold 3회 반복 CV 점수 15개 평균으로만 선택, 계열이 다른 세 모델을 순위 평균으로 결합", en: "Selected only by the mean of 15 CV scores (5-Fold x 3); three different model families combined by rank averaging" },
       effect: { ko: "AUC 0.7722에서 0.8646으로 상승(Validation과 Test 평균)", en: "AUC rose from 0.7722 to 0.8646 (mean of validation and test)" },
     },
@@ -478,12 +478,12 @@ export const portfolioProjects = [
         en: "A small dataset of 1,260 training rows\nFold-to-fold standard deviation of 0.025 versus a 0.0005 gap between the top ensembles\n**Selecting on test scores here means selecting luck, not skill**",
       },
       insight: {
-        ko: "파생변수의 효과 약 +0.10, 하이퍼파라미터 튜닝의 효과 약 +0.005\n**좋은 변수 하나가 튜닝 여러 번보다 크다**는 것을 숫자로 확인\n파생변수는 EDA와 SHAP에서 본 패턴에서만 설계",
-        en: "Engineered features added about +0.10, hyperparameter tuning about +0.005\nConfirmed in numbers that **one good feature outweighs many rounds of tuning**\nFeatures were designed only from patterns seen in EDA and SHAP",
+        ko: "파생변수의 효과 약 +0.10, 하이퍼파라미터 튜닝의 효과 약 +0.005\n**좋은 변수 하나가 튜닝 여러 번보다 크다**는 것을 숫자로 확인\n파생변수는 EDA와 SHAP에서 본 패턴에서 설계(나이 구간 경계는 전체 데이터 EDA로 정해 약한 유출 가능성이 있음을 인정)",
+        en: "Engineered features added about +0.10, hyperparameter tuning about +0.005\nConfirmed in numbers that **one good feature outweighs many rounds of tuning**\nFeatures were designed from patterns seen in EDA and SHAP (age-bin cutoffs came from EDA on the full data, so I acknowledge a mild leakage risk)",
       },
       solution: {
-        ko: "Stratified 5-Fold를 3회 반복한 CV 점수 15개의 평균으로만 모델 선택, Test는 기록만\n단일 모델 1위는 로지스틱 회귀(0.8551), 계열이 다른 세 모델 조합이 0.8593으로 1위\nAUC가 순위 지표라 순위 평균으로 앙상블\n추천받은 설정도 CV 점수가 떨어지면 채택하지 않음",
-        en: "Selected models only by the mean of 15 CV scores (Stratified 5-Fold repeated 3 times); the test set was recorded, not used\nBest single model was logistic regression (0.8551); a mix of three different model families ranked first at 0.8593\nEnsembled by rank averaging because AUC is a ranking metric\nRejected any suggested setting whose CV score dropped",
+        ko: "Stratified 5-Fold를 3회 반복한 CV 점수 15개의 평균으로만 모델 선택, Test는 기록만\n후보 8개 중 CV 평균 단일 1위는 로지스틱 회귀(0.8551), 2~5개 조합 중 CV 평균 1위는 계열이 다른 세 모델 조합(0.8593)\nAUC가 순위 지표라 순위 평균으로 앙상블\n추천받은 설정도 CV 점수가 떨어지면 채택하지 않음",
+        en: "Selected models only by the mean of 15 CV scores (Stratified 5-Fold repeated 3 times); test scores were only recorded\nAmong 8 candidates, the best single model by mean CV was logistic regression (0.8551); among 2-5 model combinations, a mix of three model families was best by mean CV (0.8593)\nEnsembled by rank averaging because AUC is a ranking metric\nRejected any suggested setting whose CV score dropped",
       },
     },
     team: {
@@ -519,7 +519,7 @@ export const portfolioProjects = [
       ],
       en: [
         "Measured the gap between features (about +0.10) and tuning (about +0.005), and concluded that with small data, validation design and features come first",
-        "Worked by the rule that choosing while looking at test scores raises the score, not the skill",
+        "Never chose by test scores: picking while looking at the test set raises the score, not the skill",
       ],
     },
     metrics: [
@@ -551,8 +551,18 @@ export const portfolioProjects = [
       en: ["Submitted notebook", "Experiment log"],
     },
     interviewQuestions: {
-      ko: [],
-      en: [],
+      ko: [
+        "Test를 보지 않고 CV로만 모델을 고른 이유는 무엇인가요?",
+        "Valid 0.8716과 Test 0.8575의 차이는 과적합인가요?",
+        "파생변수 +0.10, 튜닝 +0.005라는 차이를 보고 무엇을 결정했나요?",
+        "전체 데이터로 EDA를 한 것은 유출 위험이 없었나요?",
+      ],
+      en: [
+        "Why did you select models only by CV without looking at the test set?",
+        "Is the gap between Valid 0.8716 and Test 0.8575 overfitting?",
+        "What did you decide after seeing features add +0.10 and tuning add +0.005?",
+        "Wasn't running EDA on the full data a leakage risk?",
+      ],
     },
     heroImage: "/projects/skala-churn-modeling/baseline_vs_final_auc.webp",
     screenshots: [
