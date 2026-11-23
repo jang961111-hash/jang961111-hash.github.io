@@ -2737,31 +2737,31 @@ export const portfolioProjects = [
     status: "completed",
     sortDate: "2026-02-04",
     period: {
-      ko: "2026.02",
-      en: "Feb 2026",
+      ko: "2025.11 예선 접수 - 2026.02.04 결선",
+      en: "Nov 2025 qualifier entry - Feb 4, 2026 finals",
     },
     category: {
-      ko: "제주 AWS Global Space Challenge 해커톤",
-      en: "Jeju AWS Global Space Challenge hackathon",
+      ko: "2026 JEJU AWS Global Space Challenge 해커톤",
+      en: "2026 JEJU AWS Global Space Challenge hackathon",
     },
     title: {
       ko: "Tamna-AI | 제주 재생에너지 출력 제한에 대응하는 분산 데이터센터 입지 분석 기획",
       en: "Tamna-AI | Distributed Data Center Location Analysis",
     },
     summary: {
-      ko: "제주 재생에너지 출력 제한 문제를 **계통 혼잡과 수요 불일치 문제**로 재정의하고, 잉여 전력을 흡수할 수 있는 데이터센터 입지를 분석하는 서비스입니다.",
-      en: "A service that reframes Jeju's energy curtailment as a grid mismatch issue and analyzes optimal locations for data centers to absorb surplus power.",
+      ko: "제주 재생에너지 출력 제한 문제를 **계통 혼잡과 수요 불일치 문제**로 다시 보고, 재해 위험을 피하면서 풍력 잠재력이 높은 곳에 데이터센터를 나눠 두는 입지 조합을 찾는 해커톤 결선 기획입니다.",
+      en: "A hackathon finals plan that reframes Jeju's renewable curtailment as grid congestion and demand mismatch, and searches for data-center site combinations with high wind potential while avoiding disaster risk.",
     },
     brief: {
       what: { ko: "제주 재생에너지 출력 제한에 대응하는 데이터센터 입지 분석 서비스 기획, 제주 AWS Global Space Challenge 해커톤 팀(기획 담당)", en: "Plan for a data-center siting service on Jeju's renewable curtailment; Jeju AWS Global Space Challenge hackathon team (planning)" },
       pain: { ko: "제주는 재생에너지 과잉으로 출력 제한이 잦은데 전력을 흡수할 수요처가 부족", en: "Jeju often curtails renewable output from oversupply and lacks demand to absorb it" },
-      solution: { ko: "출력 제한이 잦은 지역에 데이터센터를 분산 배치하는 입지 분석 서비스", en: "A siting-analysis service distributing data centers to areas with frequent curtailment" },
-      how: { ko: "지역별 전력 수급 데이터와 지리 정보를 연동해 입지 효율을 시각화하는 구조 기획", en: "Planned a structure linking regional power data and geographic information to visualize siting efficiency" },
-      effect: { ko: "팀이 해커톤 결선 진출(본인은 기획서 작성 담당)", en: "Team reached the hackathon finals (I was responsible for writing the proposal)" },
+      solution: { ko: "재해 위험을 피하면서 풍력 잠재력이 높은 노드에 데이터센터를 나눠 두는 입지 조합 추천", en: "Recommending site combinations that place data centers on high wind-potential nodes while avoiding disaster risk" },
+      how: { ko: "바람(ERA5), 태풍 경로(IBTrACS), 침수(Sentinel-2), 지형(DEM) 데이터를 1km 격자 1,868개 노드로 합쳐 위험 지역을 거르고 입지 조합을 비교(팀 구현)", en: "Combined wind (ERA5), typhoon tracks (IBTrACS), flooding (Sentinel-2) and terrain (DEM) on 1,868 nodes of a 1 km grid to filter risky areas and compare site combinations (team implementation)" },
+      effect: { ko: "42개 지원 팀 중 11개 팀 41명이 오른 결선에 진출(본인은 기획서 작성 담당), 수상은 없음", en: "Reached the finals, where 11 of 42 applicant teams (41 people) competed (I wrote the proposal); no award" },
     },
     context: {
-      ko: "기술적 난제를 사업 기회로 전환한 기획 중심 프로젝트\n복합적인 의사결정 문제를 풀어 정리한 사례",
-      en: "Planning-centered project that turned a technical challenge into a business opportunity\nA case of solving and organizing a complex decision problem",
+      ko: "예선의 재해 위험 아이디어로 결선에 오른 뒤, 결선 준비 기간에 에너지 입지 문제로 주제를 바꾼 기획 중심 프로젝트",
+      en: "A planning-centered project that reached the finals with a disaster-risk idea, then switched to an energy siting problem while preparing for the finals",
     },
     story: {
       problem: {
@@ -2769,17 +2769,17 @@ export const portfolioProjects = [
         en: "Jeju has frequent output curtailment from renewable generation oversupply\nLacks a clear demand source to absorb it",
       },
       insight: {
-        ko: "에너지 저장보다 대량 소비처인 데이터센터를 분산 배치해 계통 부담을 더는 방식이 경제적이라고 판단",
-        en: "I determined it was more economical to distribute energy-intensive data centers rather than just focusing on storage, easing grid pressure.",
+        ko: "남는 전력을 저장하는 대신, 전력을 많이 쓰는 데이터센터를 출력 제한이 잦은 곳에 두는 방향으로 문제를 다시 봄",
+        en: "Instead of storing surplus power, looked at placing power-hungry data centers where curtailment is frequent.",
       },
       solution: {
-        ko: "지역별 전력 수급 데이터와 지리 정보 연동\n데이터센터 건립 시의 기대 효율을 시각화하는 입지 분석 서비스 구조 기획",
-        en: "Linked regional power supply-demand data with geographic information\nPlanned a siting-analysis service structure that visualizes the expected efficiency of building a data center",
+        ko: "위성과 기상 데이터를 1km 격자 1,868개 노드로 합침\n재해 패턴 분석, 환경 위험 걸러 내기, 풍력 잠재력 매핑, 조합 안정성 분석의 4단계\n정책 가중치와 노드 수를 넣으면 상위 3개 조합을 추천",
+        en: "Combined satellite and weather data on 1,868 nodes of a 1 km grid\nFour steps: disaster pattern analysis, environmental risk filtering, wind potential mapping, combination stability analysis\nGiven policy weights and the number of nodes, recommends the top three combinations",
       },
     },
     team: {
-      ko: "해커톤 팀 프로젝트",
-      en: "Hackathon team project",
+      ko: "팀 탐나아이(Tamna-Eye) 5인",
+      en: "Team Tamna-Eye (5 members)",
     },
     role: {
       ko: "기획 담당 | 문제 재정의, 비즈니스 모델 기획, 서비스 구조 설계",
@@ -2792,42 +2792,42 @@ export const portfolioProjects = [
     highlights: {
       ko: [
         "제주 재생에너지 출력 제한 문제를 '에너지-IT 분산 데이터센터 입지 분석' 모델로 재정의",
-        "기존 재해 분석 기술을 비즈니스 모델 기획에 활용, 팀은 **결선 진출**",
-        "출력 제한이 잦은 지역에 **데이터센터를 분산 배치**해 계통 부담을 줄이는 구조 기획",
-        "지역별 전력 수급 데이터와 지리 정보를 연동한 입지 효율 시각화 모델 제안",
+        "예선 제출안(위성 기반 침수, 산사태 의사결정)에서 결선 때 **풍력과 데이터센터 입지**로 주제를 전환, 팀은 **결선 진출**",
+        "입지 한 곳이 아니라 **노드 조합**을 추천하고, 정책 가중치와 노드 수를 바꾸면 상위 3개 조합이 달라지는 설명 가능한 추천으로 기획",
+        "제주를 **1km 격자 1,868개 노드**로 나눠 입지 후보를 비교하는 결선 발표(프로젝트명: 풍력 잠재력을 고려한 데이터 센터 최적 입지 노드 조합 탐색)",
       ],
       en: [
-        "Reframed Jeju's energy curtailment as a 'Distributed AI Data Center Siting' business model.",
-        "Applied existing disaster-analysis tech to business-model planning; the team reached the finals of the Jeju AWS Global Space Challenge.",
-        "Proposed an inverse approach of distributing AI data centers in high-curtailment areas to ease grid pressure.",
-        "Designed a visualization model for siting efficiency by linking regional power data and GIS.",
+        "Reframed Jeju's renewable curtailment as a distributed data-center siting problem.",
+        "Switched from the qualifier entry (satellite-based flood and landslide decisions) to wind power and data-center siting for the finals; the team reached the finals.",
+        "Planned recommendations of node combinations, not a single site, where the top three change with policy weights and node count.",
+        "Finals presentation comparing site candidates across 1,868 grid nodes of 1 km (project: finding optimal data-center node combinations considering wind potential).",
       ],
     },
     proof: {
       ko: [
-        "출력 제한이라는 기술 문제를 **비즈니스 기회로 바꿔** 기획",
+        "출력 제한이라는 에너지 문제를 **데이터센터 입지 문제**로 바꿔 기획",
         "공공과 에너지가 얽힌 도메인의 문제를 **실행 가능한 서비스 구조**로 정리",
-        "**기획서 작성 주도**, 팀은 해커톤 예선과 본선을 통과해 결선 진출",
+        "**예선 기획서 작성 담당**, 팀은 42개 지원 팀 중 11개 팀이 오른 결선에 진출(수상 없음)",
       ],
       en: [
-        "Proven strategic thinking in transforming technical challenges into business opportunities.",
-        "Demonstrated ability to translate complex public/energy domain issues into actionable structures.",
-        "Proven planning lead skills by spearheading documentation that cleared all hackathon stages.",
+        "Turned an energy problem (curtailment) into a data-center siting problem.",
+        "Organized a problem spanning public policy and energy into a service structure.",
+        "Wrote the qualifier proposal; the team was one of 11 finalists out of 42 (no award).",
       ],
     },
     metrics: [
       {
         value: "Finalist",
         label: {
-          ko: "해커톤 결선 진출(기획 리드)",
-          en: "Hackathon Finalist",
+          ko: "42개 팀 중 결선 11개 팀",
+          en: "One of 11 finalist teams out of 42",
         },
       },
       {
-        value: "Pivot",
+        value: "1,868",
         label: {
-          ko: "에너지 비즈니스 모델 전환",
-          en: "Business Model Pivot",
+          ko: "입지 비교 격자 노드 수",
+          en: "Grid nodes compared for siting",
         },
       },
       {
@@ -2840,16 +2840,16 @@ export const portfolioProjects = [
     ],
     caseStudy: {
       title: {
-        ko: "기술적 난제를 사업적 기회로 바꾸는 '기획의 관점 전환'",
-        en: "Pivoting Technical Assets into Business Opportunities",
+        ko: "재해 위험 아이디어를 에너지 입지 문제로 다시 짠 과정",
+        en: "Reframing a Disaster-Risk Idea into an Energy Siting Problem",
       },
       summary: {
-        ko: "재해 분석 시스템의 기술력을 '에너지 최적화 BM'으로 피벗하여 해커톤 결선에 진출한 사례",
-        en: "Reaching hackathon finals by pivoting risk-zone analysis tech into an energy optimization BM",
+        ko: "예선 제출안(위성 기반 침수, 산사태 의사결정)으로 결선에 오른 뒤, 결선 준비 기간에 주제를 풍력과 데이터센터 입지로 바꿔 발표한 사례",
+        en: "Reached the finals with a flood and landslide decision-support proposal, then reframed the topic to wind-powered data-center siting for the finals",
       },
       content: {
-        ko: "제주도의 위험 지역을 분석하던 기술 자산(지도 기반 분석 엔진)에서 출발\n해커톤 현장에서 제주도의 고질적인 문제인 '재생에너지 출력 제한'에 주목\n전력을 대량 소비하는 AI 데이터센터를 출력 제한이 잦은 지역에 분산 배치해 계통 부담을 줄이는 안 제안\n기술 구현(지도 시각화)과 비즈니스 타당성(전력 수급 최적화) 사이의 연결 고리 설계\n'데이터 기반 의사결정 지원 서비스'로 정리, 직접 작성한 기획서의 팀은 결선 진출",
-        en: "Started from a technical asset used to analyze Jeju's risk zones (map-based analysis engine)\nAt the hackathon, noticed Jeju's chronic problem of 'renewable energy curtailment'\nProposed distributing power-hungry AI data centers in areas with frequent curtailment to reduce grid burden\nDesigned the link between technical implementation (map visualization) and business feasibility (power supply optimization)\nFramed as a 'data-based decision support service'; the team advanced to the finals",
+        ko: "예선에서 제안한 재해 위험 분석 아이디어(위성 기반 침수, 산사태)에서 출발\n결선 준비 기간에 제주 재생에너지 출력 제한 문제로 방향을 바꿈\n재해 위험이 큰 곳을 먼저 거르고, 남은 곳에서 풍력 잠재력이 높은 노드 조합을 고르는 순서로 정리\n하나의 정답 입지 대신, 가중치에 따라 바뀌는 상위 3개 조합을 보여 주는 의사결정 지원으로 발표",
+        en: "Started from the disaster-risk idea proposed in the qualifier (satellite-based flooding and landslides)\nSwitched to Jeju's renewable curtailment problem while preparing for the finals\nOrdered the logic as filtering high-risk areas first, then picking node combinations with high wind potential\nPresented decision support showing the top three combinations that change with the weights, instead of one right site",
       },
     },
     media: {
