@@ -643,13 +643,13 @@ export const portfolioProjects = [
       ko: [
         "점수 4.5배 상승을 성과로 적지 않고 **평가 지표의 검사 범위부터 확인**",
         "Hallucination 검사가 20문항 중 5문항에만 적용된다는 것을 코드에서 확인",
-        "max_length 설정으로 학습 데이터 25.4%가 잘린 것을 사후 감사로 발견",
+        "max_length 설정으로 학습 샘플 582건 중 148건(25.4%)의 정답이 잘린 것을 사후 감사로 발견",
         "내 판단 실패 2건을 보고서에 기록(초기 소요 시간 추정을 믿고 중단, 검증 없이 메모리 설정 변경)",
       ],
       en: [
         "Did not report the 4.5× gain as a result before **checking what the metric actually covers**",
         "Confirmed in code that the hallucination check applied to only 5 of 20 questions",
-        "Found in a post-hoc audit that my max_length setting truncated 25.4% of the training data",
+        "Found in a post-hoc audit that my max_length setting cut off the answers in 148 of 582 training samples (25.4%)",
         "Recorded two of my own judgment failures in the report (stopping a run on an early time estimate, changing a memory setting without checking)",
       ],
     },
@@ -659,7 +659,7 @@ export const portfolioProjects = [
         "가정으로 바꾼 설정이 실측으로 반증되자 바로 되돌리고 기록",
       ],
       en: [
-        "In this assignment I re-checked the measurement first because the number looked good",
+        "In this assignment I re-checked the measurement first, precisely because the number looked good",
         "When a setting I changed on an assumption was disproved by measurement, I reverted it at once and logged it",
       ],
     },
@@ -692,8 +692,18 @@ export const portfolioProjects = [
       en: ["Lab report"],
     },
     interviewQuestions: {
-      ko: [],
-      en: [],
+      ko: [
+        "점수가 4.5배 올랐는데 왜 그 결과를 그대로 받아들이지 않았나요?",
+        "평가 코드에서 환각 검사가 빠진 것을 어떻게 찾았나요?",
+        "max_length 384 설정의 영향을 어떻게 측정했나요?",
+        "보고서에 적은 판단 실패 2건 가운데 바로 되돌린 것은 무엇이었나요?",
+      ],
+      en: [
+        "Scores rose 4.5-fold. Why didn't you accept that result as is?",
+        "How did you find that hallucination checks were missing from the evaluation code?",
+        "How did you measure the impact of setting max_length to 384?",
+        "Of the two judgment failures in your report, which one did you reverse right away?",
+      ],
     },
     heroImage: "/projects/skala-lora-eval-audit/base_vs_finetuned_scores.webp",
     screenshots: [
