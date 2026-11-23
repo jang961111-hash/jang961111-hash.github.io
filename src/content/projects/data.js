@@ -3341,128 +3341,126 @@ export const portfolioProjects = [
     },
   },
   {
-    // TODO: [자료 보완 필요] 현재 로컬 자료 부족으로 이력서 기반 추론 작성됨. 
-    // 실제 기획서 발견 시 '고객 여정 5단계' 명칭 및 '정체 구간 알림' 로직 세부 수치 확인 요망.
     slug: "sales-crm",
     status: "completed",
-    sortDate: "2025-12-30",
+    sortDate: "2025-12-26",
     period: {
-      ko: "2025.12",
-      en: "Dec 2025",
+      ko: "2025.11 ~ 2025.12",
+      en: "Nov 2025 ~ Dec 2025",
     },
     category: {
-      ko: "SSAFY 관통 프로젝트",
-      en: "SSAFY integrated project",
+      ko: "SSAFY 1학기 관통 프로젝트",
+      en: "SSAFY 1st-semester integrated project",
     },
     title: {
-      ko: "S.A.L.E.S | 영업 리드를 고객 여정 5단계로 정리한 CRM",
-      en: "S.A.L.E.S | Customer-Centered CRM Project",
+      ko: "S.A.L.E.S | 오프라인 매장 상담을 기록하고 제품을 추천하는 AI CRM",
+      en: "S.A.L.E.S | AI CRM that records in-store consultations and recommends products",
     },
     summary: {
-      ko: "흩어져 있던 영업 리드 관리를 **'고객 여정 5단계'**와 '칸반 스타일 파이프라인'으로 정리한 CRM 프로젝트입니다.",
-      en: "A CRM project that structured fragmented lead management into a '5-stage customer journey' and 'Kanban-style pipeline'.",
+      ko: "가전 매장 직원이 고객의 지난 상담을 기억하지 못해 설명을 처음부터 다시 하는 문제를, **상담 기록 저장과 AI 제품 추천**으로 푼 2인 팀 Django 프로젝트입니다.",
+      en: "A two-person Django project that addresses in-store staff re-explaining everything because no one remembers a customer's last consultation, by **saving consultation records and recommending products with AI**.",
     },
     brief: {
-      what: { ko: "영업 리드를 고객 여정 5단계 칸반 파이프라인으로 정리한 CRM, SSAFY 관통 프로젝트 팀(기획 담당)", en: "CRM organizing sales leads into a 5-stage customer-journey Kanban pipeline; SSAFY integrated project team (planning)" },
-      pain: { ko: "영업 과정이 파편화돼 리드 이탈 지점을 알기 어렵고 영업 사원의 다음 액션 가이드가 없음", en: "A fragmented sales process hides where leads drop off, and reps get no guide for the next action" },
-      solution: { ko: "고객 여정 5단계 칸반 보드와, 단계가 정체되면 경고하도록 기획한 액션 유도형 파이프라인", en: "A 5-stage Kanban board and an action-oriented pipeline planned to warn when a stage stalls" },
-      how: { ko: "본인은 고객 여정 5단계 정의, 파이프라인 UI 설계, 비즈니스 로직의 데이터 모델 매핑 담당", en: "I defined the 5 stages, designed the pipeline UI, and mapped business logic to data models" },
-      effect: { ko: "기대 효과: 영업 운영 효율 향상(목표, 측정 결과 없음)", en: "Expected: better sales operating efficiency (a goal; no measured result)" },
+      what: { ko: "오프라인 가전 매장용 상담 CRM, SSAFY 1학기 관통 프로젝트 2인 팀(요구사항 정의서와 발표 스크립트 작성 담당)", en: "Consultation CRM for offline appliance stores; SSAFY 1st-semester integrated project, two-person team (I wrote the requirements spec and presentation script)" },
+      pain: { ko: "고객도 직원도 지난 상담 내용을 기억하지 못해 매번 처음부터 다시 설명하고, 추천이 직원의 감에 기대는 상황", en: "Neither customer nor staff remembers the last consultation, so explanations restart every visit and recommendations rely on staff intuition" },
+      solution: { ko: "고객 검색, 상담 기록, 상담 내용 기반 제품 추천, 배송 일정 캘린더를 한 흐름으로 묶은 CRM", en: "A CRM that ties customer search, consultation records, consultation-based product recommendation and a delivery calendar into one flow" },
+      how: { ko: "본인은 기능 25개와 비기능 10개 요구사항 정의서, 최종 발표 스크립트와 시연 상황극을 작성. Django 구현은 팀원이 맡음", en: "I wrote the requirements spec (25 functional, 10 non-functional) and the final presentation script and live-demo role play; my teammate led the Django implementation" },
+      effect: { ko: "SSAFY 관통 프로젝트 경진대회의 14분 발표 시간에 맞춰 도입 2분, 상황극 시연 8분, 기술 설명 3분 대본을 짬. 정량 성과는 측정하지 않음", en: "Scripted a 14-minute contest slot as a 2-minute intro, 8-minute role-play demo and 3-minute tech explanation; no quantitative results were measured" },
     },
     context: {
-      ko: "기능 구현을 넘어 영업 담당자와 고객 간의 '운영 흐름'을 시스템으로 연결한 사례",
-      en: "Beyond feature building, a business structuring case that seamlessly connected operational flows between sales and customers.",
+      ko: "1학기에 배운 Django와 DB 설계를 매장 상담이라는 실제 장면에 맞춰 묶은 첫 관통 프로젝트",
+      en: "A first integrated project that fitted first-semester Django and database design to a real in-store consultation scene.",
     },
     story: {
       problem: {
-        ko: "영업 과정이 파편화되어 리드(Lead) 이탈 지점 파악이 어려운 상태\n영업 사원의 '다음 액션'에 대한 가이드 부재",
-        en: "Fragmented sales process made it hard to find where leads drop off\nNo guide for sales reps' 'next action'",
+        ko: "매장 직원은 친절하지만 고객의 지난 상담을 기억하지 못함\n고객이 같은 조건을 다시 설명해야 하고, 추천은 직원 경험에 기댐",
+        en: "Staff are friendly but cannot remember a customer's previous consultation\nCustomers repeat the same conditions, and recommendations depend on staff experience",
       },
       insight: {
-        ko: "CRM의 본질을 데이터 축적이 아닌 '영업 사원의 행동 유도'로 정의\n직관적인 시각화가 핵심이라고 판단",
-        en: "Defined the essence of CRM as 'driving sales reps' actions', not accumulating data\nJudged intuitive visualization to be the key",
+        ko: "상담 내용을 DB에 남기면 다음 방문의 출발점이 됨\n상담 텍스트를 AI로 요약하고 제품 데이터와 맞추면 직원 기억에만 기대지 않고 추천할 수 있음",
+        en: "Saving consultations in a database makes them the starting point of the next visit\nSummarizing consultation text with AI and matching it to product data lets recommendations rely on more than staff memory",
       },
       solution: {
-        ko: "고객 여정을 5단계로 구분한 칸반 보드 도입\n특정 단계 정체 시 시각적 경고를 주는 '액션 유도형 파이프라인' 설계",
-        en: "Introduced a Kanban board that splits the customer journey into 5 stages\nDesigned an 'action-oriented pipeline' that gives a visual warning when a stage stalls",
+        ko: "이름이나 전화번호 중 하나로 찾는 고객 검색과 상담 이력 조회\nOpenAI API로 상담 내용을 요약해 키워드를 뽑고, 그 키워드로 삼성 제품 데이터를 걸러 추천\n배송 일정을 같은 화면 흐름에서 잡는 캘린더",
+        en: "Customer search by name or phone number, with consultation history\nSummarize consultation text with the OpenAI API to extract keywords, then filter Samsung product data with them to recommend\nA calendar that books delivery in the same flow",
       },
     },
     team: {
-      ko: "SSAFY 관통 프로젝트 팀",
-      en: "SSAFY integrated-project team",
+      ko: "SSAFY 관통 프로젝트 2인 팀",
+      en: "SSAFY integrated project, two-person team",
     },
     role: {
-      ko: "기획 담당 | 고객 여정 5단계 정의, 파이프라인 UI 설계, 비즈니스 로직 데이터 매핑",
-      en: "Planning | Defining 5-stage journey, pipeline UI design, mapping business logic to data models",
+      ko: "요구사항 정의와 발표 스크립트 | 기능 25개와 비기능 10개 요구사항 정의서, 최종 발표 스크립트, 시연 상황극 설계",
+      en: "Requirements and presentation script | 25 functional and 10 non-functional requirements, final presentation script, live-demo role play",
     },
     tags: {
-      ko: ["CRM", "고객 여정", "비즈니스 기획", "PM"],
-      en: ["CRM", "Customer Journey", "Business Planning", "PM"],
+      ko: ["CRM", "Django", "요구사항 정의", "OpenAI API"],
+      en: ["CRM", "Django", "Requirements", "OpenAI API"],
     },
     highlights: {
       ko: [
-        "리드부터 계약까지의 영업 과정을 '고객 여정 5단계' 모델로 구분",
-        "영업 사원의 **다음 행동을 제안하는** 칸반 기반 파이프라인 UI 기획(운영 효율 향상이 목표)",
-        "비즈니스 요구사항을 소프트웨어의 **상태 관리와 데이터 모델**에 매핑",
+        "요구사항 정의서에 **기능 25개와 비기능 10개**를 우선순위와 함께 정리(핵심, 부가, 시스템 기능으로 구분)",
+        "발표 스크립트에서 AI 추천을 OpenAI 요약으로 키워드를 뽑고 ORM 필터로 제품을 찾는 **두 단계**로 풀어 설명(구현은 팀원)",
+        "발표를 고객과 직원 상황극으로 짜서 **14분 발표 시간 안에 영상 없이 직접 시연**",
       ],
       en: [
-        "Structured the sales process from Lead to Contract into a '5-stage customer journey' model.",
-        "Planned a Kanban-based pipeline UI that suggests the next sales action (aimed at better operational efficiency).",
-        "Precisely mapped business requirements to software state management and data models.",
-      ],
-    },
-    proof: {
-      ko: [
-        "비즈니스 요구사항을 **기능 명세로 구체화**",
-        "사용자(영업 사원)가 **해야 할 일을 중심으로** 시스템 UI/UX 설계",
-        "복잡한 운영 흐름을 **단순한 데이터 모델**로 정리",
-      ],
-      en: [
-        "Demonstrated PM's structuring ability to translate business needs into feature specs.",
-        "Shown capability to design system UI/UX centered on user (sales rep) tasks.",
-        "Proven ability to translate complex operational flows into simple, clear data models.",
+        "Organized **25 functional and 10 non-functional requirements** with priorities in the spec (core, extra and system features).",
+        "In the presentation script, explained AI recommendation as **two steps**: OpenAI summary for keywords, then an ORM filter to find products (implemented by my teammate).",
+        "Built the presentation as a customer and staff role play, with a **live demo instead of a video within the 14-minute slot**.",
       ],
     },
     metrics: [
       {
-        value: "5-Stage",
+        value: "25 + 10",
         label: {
-          ko: "고객 여정 파이프라인 정의",
-          en: "Customer Journey Pipeline",
+          ko: "기능, 비기능 요구사항 정의",
+          en: "Functional and non-functional requirements",
         },
       },
       {
-        value: "Kanban",
+        value: "2인",
         label: {
-          ko: "영업 파이프라인 뷰 도입",
-          en: "Sales Pipeline View",
+          ko: "팀 구성(요구사항 정의서와 발표 스크립트 담당)",
+          en: "Team size (I wrote the requirements spec and presentation script)",
         },
       },
       {
-        value: "Alert",
+        value: "14분",
         label: {
-          ko: "리드 정체 알림 로직 설계",
-          en: "Lead Stagnation Alerts",
+          ko: "경진대회 직접 시연 발표",
+          en: "Live-demo presentation at the contest",
         },
       },
     ],
     caseStudy: {
       title: {
-        ko: "데이터 축적이 아닌 '행동 유도'를 위한 CRM 설계",
-        en: "Designing CRM for Action, Not Just Data",
+        ko: "매장 상담 CRM의 요구사항 35개를 정의하고 시연 세 장면으로 추린 과정",
+        en: "Defining 35 requirements for a store CRM and narrowing them to three demo scenes",
       },
       summary: {
-        ko: "현장에서 외면받는 CRM의 문제를 '시각적 파이프라인'과 '액션 가이드'로 해결한 사례",
-        en: "Solving CRM adoption issues with visual pipelines and action guides",
+        ko: "핵심, 부가, 시스템 기능으로 나눈 요구사항 정의서에서 고객 검색, AI 추천, 배송 일정 세 장면을 골라 시연 대본으로 옮긴 사례",
+        en: "Picking three scenes (customer search, AI recommendation, delivery scheduling) from a spec split into core, extra and system features, and turning them into a demo script",
       },
       content: {
-        ko: "기존 CRM이 데이터 입력의 번거로움 때문에 현장에서 외면받는 점에 주목\nCRM의 본질을 '관리'가 아닌 영업 사원의 '다음 행동 유도'로 정의\n텍스트 리스트 나열 대신 영업 단계를 시각화한 칸반 보드 도입\n리드가 특정 단계에서 정체되면 시각적 피드백을 주는 로직 기획\nPM으로서 비즈니스 요구사항을 사용자 과업 중심으로 정리",
-        en: "Noted that existing CRMs are ignored in the field because data entry is cumbersome\nDefined the essence of CRM not as 'management' but as 'driving the sales rep's next action'\nIntroduced a Kanban board that visualizes sales stages instead of listing text rows\nPlanned logic that gives visual feedback when a lead stalls at a stage\nAs PM, organized business requirements around user tasks",
+        ko: "고객이 다시 방문했을 때 직원이 지난 상담을 기억하지 못하는 장면에서 출발\n로그인, 고객 관리, 상담 기록, AI 추천과 요약을 핵심 기능(F01~F14)으로, 게시판과 대시보드를 부가 기능으로 나눔\n비기능 요구사항에 AI 추천 3초 이내, AI 서버 장애 시 기본 상담 스크립트로 대체를 목표로 적음(측정 기록은 없음)\n발표는 고객 검색, AI 상담 추천, 배송 일정 등록 세 장면의 상황극으로 짜고 장면마다 쓰인 기술을 한 줄씩 설명",
+        en: "Started from the scene where staff cannot recall a returning customer's last consultation\nSplit login, customer management, consultation records and AI recommendation and summary into core features (F01~F14), and the board and dashboard into extra features\nSet non-functional targets such as AI recommendation within 3 seconds and a fallback script when the AI server fails (no measurement recorded)\nScripted the presentation as a role play of three scenes (customer search, AI recommendation, delivery booking), explaining the technology behind each in one line",
       },
     },
     artifacts: {
-      ko: ["고객 여정 맵", "파이프라인 와이어프레임", "기능 명세서"],
-      en: ["Customer Journey Map", "Pipeline Wireframes", "Feature Specs"],
+      ko: ["요구사항 정의서(기능 25개, 비기능 10개)", "최종 발표 스크립트", "팀 최종 발표 자료"],
+      en: ["Requirements spec (25 functional, 10 non-functional)", "Final presentation script", "Team final deck"],
+    },
+    interviewQuestions: {
+      ko: [
+        "2인 팀에서 구현은 팀원이 맡았는데, 본인이 만든 결과물은 무엇인가요?",
+        "AI 추천을 OpenAI 요약과 ORM 필터 두 단계로 나눈 이유는 무엇인가요?",
+        "비기능 요구사항의 '3초 이내'는 실제로 확인했나요?",
+      ],
+      en: [
+        "Your teammate did the implementation; what did you produce yourself?",
+        "Why split AI recommendation into an OpenAI summary step and an ORM filter step?",
+        "Did you actually verify the 'within 3 seconds' non-functional target?",
+      ],
     },
     heroImage: "/projects/sales-crm/recommended-products.webp",
     screenshots: [
