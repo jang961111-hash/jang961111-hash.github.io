@@ -209,8 +209,8 @@
         "project": "GenWing",
         "title": "AI agents as execution partners",
         "problem": "A hackathon deadline demanded a working product, not just an idea.",
-        "approach": "Organized UX design and requirements and handed them to the Genspark OpenClaw agent\nCarried out **solo planning and development** to the end",
-        "result": "Shipped an AI networking PWA prototype within the event."
+        "approach": "Designed the problem framing and participation flow myself\nLeft implementation to the **Genspark OpenClaw agent**, checking and revising its output",
+        "result": "Submitted a networking PWA prototype at 17:00 on the event day; no award."
       }
     }
   },
