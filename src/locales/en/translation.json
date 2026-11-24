@@ -102,13 +102,13 @@
         "summary": "A platform that organizes scattered discussions into Git's Issue, Branch, PR and Merge structure to reduce repeated discussions.",
         "metrics": {
           "1": "Ported Git's Issue → Branch → PR → Merge flow into everyday team decision-making",
-          "2": "Owned the plan, wireframes and pitch script, and ran the final demo (implementation by teammates)",
+          "2": "Made the base draft for the team's screens with three-stage wireframes and a 25-screen prototype, and ran the final demo",
           "3": "Planned a retention rule: general chat is cleared when a meeting ends; only tagged commits are kept"
         },
         "problem": "Decisions from meetings and messengers were often lost, leading to repetitive discussions and wasted organizational energy.",
         "insight": "The problem was not just missing records, but a lack of 'systemic certainty' that a decision had been finalized.",
         "architecture": "Laid out the flow of discussion, commit, review and approval in wireframes; teammates implemented the real-time messaging (WebSocket).",
-        "role": "Planning | Plan and scenarios, wireframes, pitch script, final demo, personal UI prototype",
+        "role": "Planning and screen draft | Plan, three-stage wireframes, prototype, pitch script, final demo (final screen code completed by the team lead)",
         "learning": "Learned that planners should also leave plan documents and demo scenarios in the repository so their contribution is on record.",
         "proof": {
           "1": "Tried to address a collaboration-record problem with a structure developers know (PR, Merge).",

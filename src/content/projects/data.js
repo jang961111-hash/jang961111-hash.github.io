@@ -2573,7 +2573,7 @@ export const portfolioProjects = [
       en: "A platform that organizes scattered discussions into a discussion, approval and record structure to reduce repeated discussions.",
     },
     brief: {
-      what: { ko: "논의, 승인, 기록 구조의 의사결정 협업 플랫폼, SSAFY 팀 프로젝트(본인은 기획, 와이어프레임, 발표, 시연)", en: "Decision-recording collaboration platform with discussion, approval, and record structure; SSAFY team project (I handled planning, wireframes, the pitch and the demo)" },
+      what: { ko: "논의, 승인, 기록 구조의 의사결정 협업 플랫폼, SSAFY 팀 프로젝트(본인은 기획, 화면 초안인 와이어프레임과 프로토타입, 발표, 시연)", en: "Decision-recording collaboration platform with discussion, approval, and record structure; SSAFY team project (I handled planning, the screen draft as wireframes and a prototype, the pitch and the demo)" },
       pain: { ko: "회의 결정이 기록되지 않거나 메신저 논의가 사라져 같은 논의가 반복됨", en: "Meeting decisions go unrecorded or messenger talk vanishes, so the same discussion repeats" },
       solution: { ko: "GitHub의 PR과 Merge 개념을 옮긴 커밋 기반 논의, 승인 흐름과 결정문 자동 생성", en: "Commit-based discussion and approval borrowing GitHub's PR and Merge, with automatic decision records" },
       how: { ko: "태그를 단 커밋 메시지만 영구 보존하는 흐름을 기획, 구현은 팀이 React와 Spring Boot, FastAPI AI 서버로 진행", en: "Planned the flow that keeps only tagged commit messages; the team implemented it with React, Spring Boot and a FastAPI AI server" },
@@ -2602,8 +2602,8 @@ export const portfolioProjects = [
       en: "Team project (5 commit authors in the team repository)",
     },
     role: {
-      ko: "기획 | 기획안과 시나리오, Figma 와이어프레임, 기획 발표 자료와 대본, 최종 시연, 개인 UI 프로토타입(화면 25쪽)",
-      en: "Planning | Plan and scenarios, Figma wireframes, pitch deck and script, final demo, personal UI prototype (25 screens)",
+      ko: "기획과 화면 초안 | 기획안과 시나리오, 3단계 와이어프레임(로우, 미들, 하이파이), 하이파이를 발전시킨 React 프로토타입(화면 25쪽), 기획 발표 자료와 대본, 최종 시연 | 최종 화면 코드는 팀장이 이 초안을 기준으로 다시 설계해 보완",
+      en: "Planning and screen draft | Plan and scenarios, three-stage wireframes (low, mid, high fidelity), a React prototype (25 screens) developed from the high-fidelity wireframes, pitch deck and script, final demo | The final screen code was redesigned and completed by the team lead based on this draft",
     },
     tags: {
       ko: ["협업 플랫폼", "GitHub 워크플로우", "실시간성", "PM"],
@@ -2627,12 +2627,12 @@ export const portfolioProjects = [
       ko: [
         "복잡한 협업 문제를 **Git의 구조에 빗대어** 시스템으로 해결",
         "데이터의 비즈니스 가치에 따라 **보존 전략을 다르게** 설계",
-        "기획 단계에서 개인 프로토타입(화면 25쪽)을 먼저 만들어 **팀이 화면 흐름을 같이 보게** 함",
+        "와이어프레임을 로우, 미들, 하이파이 3단계로 올린 뒤 **화면 25쪽 프로토타입**으로 발전시켜 팀 화면의 기준 초안으로 씀",
       ],
       en: [
         "Framed a collaboration problem through the structure of Git.",
         "Planned different retention for different kinds of messages.",
-        "Built a personal prototype (25 screens) during planning so the team could look at the screen flow together.",
+        "Took the wireframes through low, mid and high fidelity, then developed them into a **25-screen prototype** that served as the base draft for the team's screens.",
       ],
     },
     metrics: [
@@ -2675,8 +2675,8 @@ export const portfolioProjects = [
           en: "Who Built What",
         },
         body: {
-          ko: "팀원이 React와 STOMP로 협업 화면을 구현\n본인은 화면 흐름 기획과 시연 시나리오 작성",
-          en: "Teammates built the collaboration screens with React and STOMP\nI planned the screen flow and wrote the demo scenario",
+          ko: "화면은 본인의 와이어프레임과 프로토타입 초안을 기준으로 진행\n프론트엔드가 처음이라 구현 역량이 부족했고, 최종 화면 코드는 팀장이 다시 설계해 보완\n실시간 통신(STOMP)과 서버, AI 서버는 팀원 구현",
+          en: "The screens followed my wireframe and prototype draft\nIt was my first frontend work and my implementation fell short, so the team lead redesigned and completed the final screen code\nReal-time messaging (STOMP), the server and the AI server were built by teammates",
         },
       },
     ],
