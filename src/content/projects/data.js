@@ -2186,11 +2186,11 @@ export const portfolioProjects = [
       en: "GenWing Live | Networking Web App for First Conversations at Events",
     },
     summary: {
-      ko: "Genspark Meetup Seoul 해커톤(2026.05.16)에서 Genspark OpenClaw 에이전트로 만들어 당일 17:00에 제출한 네트워킹 웹앱 프로토타입입니다. 참가자 카드, 퀴즈, 관심사 매칭으로 **첫 대화를 유도**합니다. 수상 기록은 없습니다.",
-      en: "A networking web app prototype built with the Genspark OpenClaw agent and submitted at 17:00 on the day of the Genspark Meetup Seoul hackathon (May 16, 2026). It prompts first conversations through participant cards, a quiz and interest matching. No award.",
+      ko: "Genspark Meetup Seoul 해커톤(2026.05.16)에서 Genspark OpenClaw 에이전트로 혼자 만들어 당일 17:00에 제출한 네트워킹 웹앱 프로토타입입니다. 참가자 카드, 퀴즈, 관심사 매칭으로 **첫 대화를 유도**합니다. 수상 기록은 없습니다.",
+      en: "A networking web app prototype I built alone with the Genspark OpenClaw agent and submitted at 17:00 on the day of the Genspark Meetup Seoul hackathon (May 16, 2026). It prompts first conversations through participant cards, a quiz and interest matching. No award.",
     },
     brief: {
-      what: { ko: "행사 참가자 아이스브레이킹을 돕는 네트워킹 웹앱 프로토타입, Genspark 해커톤 출품작", en: "Networking web app prototype for event icebreaking, entry at the Genspark hackathon" },
+      what: { ko: "행사 참가자 아이스브레이킹을 돕는 네트워킹 웹앱 프로토타입, Genspark 해커톤 1인 출품작", en: "Networking web app prototype for event icebreaking, solo entry at the Genspark hackathon" },
       pain: { ko: "밋업과 해커톤에서 참가자가 서로를 알아가고 대화를 시작하기 어려움", en: "At meetups and hackathons, participants find it hard to get to know each other and start talking" },
       solution: { ko: "참가자 카드, '이 사람은 누구일까요' 퀴즈, Wing Match(관심사 겹침 매칭), 공통 관심사를 넣은 아이스브레이커 문장으로 이어지는 흐름", en: "A flow of participant cards, a 'Who is this?' quiz, Wing Match (interest-overlap matching) and icebreaker lines built from shared interests" },
       how: { ko: "Genspark OpenClaw로 Next.js 웹앱을 만들고, 방 상태는 서버 메모리에 두고 SSE로 호스트와 참가자 화면에 실시간 반영", en: "Built a Next.js web app with Genspark OpenClaw; room state lives in server memory and is pushed to host and participant screens over SSE" },
@@ -2215,12 +2215,12 @@ export const portfolioProjects = [
       },
     },
     team: {
-      ko: "해커톤 출품작(제출 메일에 팀원 표기 없음)",
-      en: "Hackathon entry (no teammates listed in the submission email)",
+      ko: "해커톤 1인 참가",
+      en: "Solo hackathon entry",
     },
     role: {
-      ko: "기획과 제작 | 문제 정의, 참가 흐름과 화면 설계, Genspark OpenClaw로 구현과 수정, 임시 배포",
-      en: "Planning and building | Problem framing, participation flow and screens, building and revising with Genspark OpenClaw, temporary deployment",
+      ko: "1인 기획과 제작 | 문제 정의, 참가 흐름과 화면 설계, Genspark OpenClaw로 구현과 수정, 임시 배포",
+      en: "Solo planning and building | Problem framing, participation flow and screens, building and revising with Genspark OpenClaw, temporary deployment",
     },
     tags: {
       ko: ["Genspark OpenClaw", "Next.js", "Prototype", "PWA"],
