@@ -3135,7 +3135,7 @@ export const portfolioProjects = [
       pain: { ko: "안정적인 AI 결과물에는 노하우가 필요한데 흩어져 있고, 기존 프롬프트 마켓은 원문 노출과 복제 위험이 있음", en: "Stable AI outputs need know-how that is scattered, and existing prompt markets risk exposing and copying raw prompts" },
       solution: { ko: "템플릿 구매, 슬롯 입력, 결과 생성으로 노하우가 실행되는 워크플로우 마켓", en: "A workflow market where know-how runs through template purchase, slot input, and result generation" },
       how: { ko: "프롬프트 원문은 비공개, 슬롯 값만 입력하는 실행 구조(팀 설계)\n덱 팀원 소개상 본인 역할은 AI 모델 관련 구축과 마케팅, 기록으로 확인되는 기여는 결제 요건 조사와 시장, 경쟁사 분석", en: "Raw prompts kept private and only slot values entered (team design)\nPer the deck's team page my role was AI model integration and marketing; contributions on record are payment-requirement research and market and competitor analysis" },
-      effect: { ko: "목표는 2개월 내 유료 사용자와 매출이었지만, 유료 결제 없이 최종 발표에서 '모든 기능 무료화'를 1년 차 유입 전략으로 제시", en: "The goal was paying users and revenue within two months, but there were no paid transactions; the final presentation proposed 'all features free' as a year-one acquisition strategy" },
+      effect: { ko: "목표는 2개월 내 유료 사용자와 매출이었지만, 팀은 초기 사용자를 모으는 쪽을 택해 최종 발표에서 '모든 기능 무료화'를 1년 차 유입 전략으로 제시, 유료 결제는 없었음", en: "The goal was paying users and revenue within two months, but the team chose to gather early users first and proposed 'all features free' as a year-one acquisition strategy; there were no paid transactions" },
     },
     context: {
       ko: "F107 유캔두 팀 프로젝트\n프롬프트 단순 판매 대신 프롬프트, 작업 흐름, 수정 노하우를 함께 상품화하는 방향 검토",
@@ -3172,13 +3172,13 @@ export const portfolioProjects = [
         "AI 노하우를 실행 가능한 워크플로우 상품으로 전환하는 서비스 방향 정리",
         "프롬프트 원문 비공개, 슬롯에 값을 넣어 실행하는 흐름으로 **크리에이터 노하우 보호**와 사용자 편의 확보",
         "템플릿 판매 수수료와 실행 기반 크레딧 모델 중심으로 수익 구조 검토",
-        "매출 목표를 세웠지만 **유료 결제 없이 무료로 발표**하게 된 과정을 회고",
+        "매출 목표에서 **초기 사용자 유입을 위한 무료화**로 방향을 바꾼 과정과, 결제 요건을 뒤늦게 안 점을 회고",
       ],
       en: [
         "Defined the service direction of converting AI know-how into executable workflow products.",
         "Balanced creator protection and user convenience through hidden prompts, slot-based execution, and generated outputs.",
         "Reviewed revenue structures around template commission and execution-based credits.",
-        "Reflected on how a project with a revenue goal ended up presenting itself as free, with no paid transactions.",
+        "Reflected on the shift from a revenue goal to going free for early user acquisition, and on learning payment requirements late.",
       ],
     },
     metrics: [
@@ -3282,12 +3282,12 @@ export const portfolioProjects = [
       {
         id: "failure",
         title: {
-          ko: "유료 결제 없이 무료로 발표한 과정",
-          en: "How We Ended Up Presenting It Free, Without Payments",
+          ko: "매출 목표에서 무료화 전략으로 바꾼 과정",
+          en: "From a Revenue Goal to a Free-First Strategy",
         },
         body: {
-          ko: "4월 7일 본인이 정리한 프로젝트 목표는 '2개월 내 실제 유료 사용자 확보와 매출 발생'\n5월 7일 생성형 AI로 결제 연동 요건을 1차 조사해 보니 PG 심사에는 사업자등록, 에스크로, 통신판매업 신고가 먼저 필요\n5월 21일 최종 발표 덱은 '서비스 내의 모든 기능 무료화'를 1년 차 유저 유입 전략으로 제시, 유료 결제는 없었음\n배운 점: 돈을 받는 서비스는 결제 코드보다 사업자와 법적 요건을 첫 주에 확인해야 함",
-          en: "On Apr 7, the project goal I wrote down was 'paying users and revenue within two months'\nOn May 7, a first pass with generative AI on payment integration showed that PG review first requires business registration, escrow and a mail-order sales report\nThe May 21 final deck proposed 'all features free' as a year-one acquisition strategy; there were no paid transactions\nLesson: a paid service must check business and legal requirements in week one, before payment code",
+          ko: "4월 7일 본인이 정리한 프로젝트 목표는 '2개월 내 실제 유료 사용자 확보와 매출 발생'\n5월 7일 생성형 AI로 결제 연동 요건을 1차 조사해 보니 PG 심사에는 사업자등록, 에스크로, 통신판매업 신고가 먼저 필요\n팀은 초기 사용자를 먼저 모으기로 하고, 5월 21일 최종 발표에서 '서비스 내의 모든 기능 무료화'를 1년 차 유입 전략으로 제시(유료 결제는 없었음)\n배운 점: 돈을 받는 서비스는 결제 코드보다 사업자와 법적 요건을 첫 주에 확인해야 함",
+          en: "On Apr 7, the project goal I wrote down was 'paying users and revenue within two months'\nOn May 7, a first pass with generative AI on payment integration showed that PG review first requires business registration, escrow and a mail-order sales report\nThe team decided to gather early users first and, in the May 21 final presentation, proposed 'all features free' as a year-one acquisition strategy (no paid transactions)\nLesson: a paid service must check business and legal requirements in week one, before payment code",
         },
       },
       {
@@ -3332,12 +3332,12 @@ export const portfolioProjects = [
       ko: [
         "Promtree를 단순 프롬프트 마켓이 아니라 실행 가능한 AI 노하우 상품으로 정의한 이유는 무엇인가요?",
         "프롬프트 원문 비공개와 슬롯 기반 실행 구조가 크리에이터 보호와 사용자 편의성을 어떻게 함께 만족시키나요?",
-        "매출 목표가 있었는데 왜 무료로 발표했고, 다시 한다면 무엇을 먼저 하겠나요?",
+        "매출 목표에서 무료화로 바꾼 판단의 근거는 무엇이고, 다시 한다면 무엇을 먼저 하겠나요?",
       ],
       en: [
         "Why did you define Promtree as executable AI know-how rather than a simple prompt marketplace?",
         "How do hidden prompts and slot-based execution balance creator protection with user convenience?",
-        "You had a revenue goal; why did you present it as free, and what would you do first next time?",
+        "What was the reasoning behind moving from a revenue goal to going free, and what would you do first next time?",
       ],
     },
     heroImage: "/projects/promtree/template-purchase-screen.webp",

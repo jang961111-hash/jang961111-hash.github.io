@@ -203,7 +203,7 @@
         "title": "Making prompts a sellable product",
         "problem": "Existing prompt markets expose raw prompts, so they can be copied.",
         "approach": "The team turned prompts into execution templates with variable slots\nI used generative AI for a first pass on **payment-integration requirements** and laid out the order: business registration, escrow, mail-order report, PG review",
-        "result": "The final presentation proposed **every feature free** as an acquisition strategy; I reflected on ending without paid revenue."
+        "result": "The team chose early user acquisition and proposed **every feature free** as its strategy in the final presentation (no paid revenue)."
       },
       "agentPartner": {
         "project": "GenWing",
