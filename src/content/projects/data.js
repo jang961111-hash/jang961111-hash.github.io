@@ -3048,53 +3048,57 @@ export const portfolioProjects = [
   {
     slug: "jeonju-is-coding-challenge",
     status: "completed",
-    sortDate: "2025-09-30",
+    sortDate: "2025-09-19",
     period: {
-      ko: "2025.09",
-      en: "Sep 2025",
+      ko: "2025.09.19",
+      en: "Sep 19, 2025",
     },
     category: {
-      ko: "전주 ICT 코딩 챌린지",
-      en: "Jeonju ICT Coding Challenge",
+      ko: "2025 호남IS 코딩챌린지(전주ICT이노베이션스퀘어)",
+      en: "2025 Honam IS Coding Challenge (Jeonju ICT Innovation Square)",
     },
     title: {
-      ko: "전주 ICT 코딩 챌린지 | 지역 현안 주제 챌린지 팀 참여",
-      en: "Jeonju ICT Coding Challenge | Team Entry on Regional Issues",
+      ko: "호남IS 코딩챌린지 | 지역 문제를 하루 안에 디지털 솔루션으로 푸는 대회 참가",
+      en: "Honam IS Coding Challenge | Entering a One-Day Contest on Regional Problems",
     },
     summary: {
-      ko: "지역의 관광, 사회, 환경 현안을 주제로 한 전주 ICT 코딩 챌린지에 팀으로 참여한 기록입니다.",
-      en: "A record of taking part as a team in the Jeonju ICT Coding Challenge on regional tourism, social, and environmental issues.",
+      ko: "지역사회 문제와 특화산업을 주제로 하루 동안 솔루션을 설계하고 구현하는 대회의 본선에 참가했습니다.",
+      en: "I took part in the finals of a one-day contest to design and build solutions for regional community and industry problems.",
     },
     team: {
-      ko: "팀 프로젝트",
-      en: "Team project",
+      ko: "본선 참가자",
+      en: "Finals participant",
     },
     role: {
-      ko: "팀 참여",
-      en: "Team participant",
+      ko: "본선 참가(개인 결과물 기록 미확보)",
+      en: "Finals participant (no record of my own deliverable kept)",
     },
     tags: {
-      ko: ["지역 현안", "공공 서비스", "팀 참여"],
-      en: ["Regional issues", "Public service", "Team participation"],
+      ko: ["지역 현안", "하루 대회", "대회 참가"],
+      en: ["Regional issues", "One-day contest", "Participation"],
     },
     highlights: {
       ko: [
-        "지역 관광과 사회 현안을 서비스 아이디어로 다루는 챌린지에 팀으로 참여",
+        "대회 개요: 주제는 '지역사회문제, 특화산업 등을 해결하기 위한 창의적 디지털 솔루션 설계 및 구현'",
+        "대회 개요: 진행은 오전 2시간 30분과 오후 1시간 50분, 결과물은 발표 자료와 소스코드로 제출",
+        "대회 개요: 평가 기준은 창의성과 문제 해결력, 기획력, 기술 구현 완성도, AI 도구 활용력, 전달력",
       ],
       en: [
-        "Took part as a team in a challenge that turns regional tourism and social issues into service ideas.",
+        "Contest overview: the theme was designing and building creative digital solutions for regional community and industry problems.",
+        "Contest overview: working time was 2.5 hours in the morning and 1 hour 50 minutes in the afternoon; deliverables were a deck and source code.",
+        "Contest overview: judged on creativity and problem solving, planning, technical completeness, use of AI tools and delivery.",
       ],
     },
     sections: [
       {
         id: "archive",
         title: {
-          ko: "프로젝트 의미",
-          en: "Project significance",
+          ko: "기록으로 남은 것",
+          en: "What Is on Record",
         },
         body: {
-          ko: "지역 사회의 실질적인 불편을 기술로 해결할 방법 고민",
-          en: "Thought about how to solve real inconveniences in a local community with technology",
+          ko: "2025년 9월 5일 참가 신청, 9월 19일 전주 그랜드힐스턴호텔 본선 참가\n대회에서 만든 것의 내용은 보관 자료를 찾지 못해 여기에 적지 않음",
+          en: "Applied on Sep 5, 2025 and took part in the finals at a hotel venue in Jeonju on Sep 19\nWhat I built at the contest is not described here because I could not find a kept copy",
         },
       },
     ],
