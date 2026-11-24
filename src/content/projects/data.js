@@ -3402,10 +3402,10 @@ export const portfolioProjects = [
       en: "A two-person Django project that addresses in-store staff re-explaining everything because no one remembers a customer's last consultation, by **saving consultation records and recommending products with AI**.",
     },
     brief: {
-      what: { ko: "오프라인 가전 매장용 상담 CRM, SSAFY 1학기 관통 프로젝트 2인 팀(요구사항 정의서와 발표 스크립트 작성 담당)", en: "Consultation CRM for offline appliance stores; SSAFY 1st-semester integrated project, two-person team (I wrote the requirements spec and presentation script)" },
+      what: { ko: "오프라인 가전 매장용 상담 CRM, SSAFY 1학기 관통 프로젝트 2인 팀(데이터 수집과 정제, 요구사항 정의서와 발표 스크립트 작성 담당)", en: "Consultation CRM for offline appliance stores; SSAFY 1st-semester integrated project, two-person team (I handled data collection and cleaning, the requirements spec and the presentation script)" },
       pain: { ko: "고객도 직원도 지난 상담 내용을 기억하지 못해 매번 처음부터 다시 설명하고, 추천이 직원의 감에 기대는 상황", en: "Neither customer nor staff remembers the last consultation, so explanations restart every visit and recommendations rely on staff intuition" },
       solution: { ko: "고객 검색, 상담 기록, 상담 내용 기반 제품 추천, 배송 일정 캘린더를 한 흐름으로 묶은 CRM", en: "A CRM that ties customer search, consultation records, consultation-based product recommendation and a delivery calendar into one flow" },
-      how: { ko: "본인은 기능 25개와 비기능 10개 요구사항 정의서, 최종 발표 스크립트와 시연 상황극을 작성. Django 구현은 팀원이 맡음", en: "I wrote the requirements spec (25 functional, 10 non-functional) and the final presentation script and live-demo role play; my teammate led the Django implementation" },
+      how: { ko: "본인은 제품 데이터 수집(크롤링)과 정제, DB 정리, 기능 25개와 비기능 10개 요구사항 정의서, 발표 스크립트를 맡음. Django 구현과 발표는 팀장인 팀원이 맡고 시연은 함께 진행", en: "I handled product data collection (crawling), cleaning and database preparation, the requirements spec (25 functional, 10 non-functional) and the presentation script; my teammate, the team lead, did the Django implementation and the presentation, and we ran the demo together" },
       effect: { ko: "SSAFY 관통 프로젝트 경진대회의 14분 발표 시간에 맞춰 도입 2분, 상황극 시연 8분, 기술 설명 3분 대본을 짬. 정량 성과는 측정하지 않음", en: "Scripted a 14-minute contest slot as a 2-minute intro, 8-minute role-play demo and 3-minute tech explanation; no quantitative results were measured" },
     },
     context: {
@@ -3431,8 +3431,8 @@ export const portfolioProjects = [
       en: "SSAFY integrated project, two-person team",
     },
     role: {
-      ko: "요구사항 정의와 발표 스크립트 | 기능 25개와 비기능 10개 요구사항 정의서, 최종 발표 스크립트, 시연 상황극 설계",
-      en: "Requirements and presentation script | 25 functional and 10 non-functional requirements, final presentation script, live-demo role play",
+      ko: "데이터와 요구사항 정의 | 제품 데이터 수집(크롤링)과 정제, DB 정리, 기능 25개와 비기능 10개 요구사항 정의서, 발표 스크립트 작성, 시연 공동 진행",
+      en: "Data and requirements | Product data collection (crawling) and cleaning, database preparation, 25 functional and 10 non-functional requirements, presentation script, co-running the demo",
     },
     tags: {
       ko: ["CRM", "Django", "요구사항 정의", "OpenAI API"],
@@ -3442,12 +3442,14 @@ export const portfolioProjects = [
       ko: [
         "요구사항 정의서에 **기능 25개와 비기능 10개**를 우선순위와 함께 정리(핵심, 부가, 시스템 기능으로 구분)",
         "발표 스크립트에서 AI 추천을 OpenAI 요약으로 키워드를 뽑고 ORM 필터로 제품을 찾는 **두 단계**로 풀어 설명(구현은 팀원)",
-        "발표를 고객과 직원 상황극으로 짜서 **14분 발표 시간 안에 영상 없이 직접 시연**",
+        "추천의 재료가 되는 **제품 데이터를 직접 모으고 정리**해 DB에 넣을 수 있게 준비",
+        "발표 대본을 고객과 직원 상황극으로 짜고, 14분 발표 시간 안에 팀원과 함께 직접 시연",
       ],
       en: [
         "Organized **25 functional and 10 non-functional requirements** with priorities in the spec (core, extra and system features).",
         "In the presentation script, explained AI recommendation as **two steps**: OpenAI summary for keywords, then an ORM filter to find products (implemented by my teammate).",
-        "Built the presentation as a customer and staff role play, with a **live demo instead of a video within the 14-minute slot**.",
+        "**Collected and cleaned the product data** that feeds the recommendation so it could be loaded into the database.",
+        "Scripted the presentation as a customer and staff role play and co-ran the live demo with my teammate within the 14-minute slot.",
       ],
     },
     metrics: [
@@ -3461,8 +3463,8 @@ export const portfolioProjects = [
       {
         value: "2인",
         label: {
-          ko: "팀 구성(요구사항 정의서와 발표 스크립트 담당)",
-          en: "Team size (I wrote the requirements spec and presentation script)",
+          ko: "팀 구성(데이터와 요구사항 정의 담당)",
+          en: "Team size (I handled data and requirements)",
         },
       },
       {
@@ -3493,12 +3495,12 @@ export const portfolioProjects = [
     },
     interviewQuestions: {
       ko: [
-        "2인 팀에서 구현은 팀원이 맡았는데, 본인이 만든 결과물은 무엇인가요?",
+        "2인 팀에서 구현은 팀원이 맡았는데, 본인이 모으고 정리한 데이터는 무엇이고 어떻게 썼나요?",
         "AI 추천을 OpenAI 요약과 ORM 필터 두 단계로 나눈 이유는 무엇인가요?",
         "비기능 요구사항의 '3초 이내'는 실제로 확인했나요?",
       ],
       en: [
-        "Your teammate did the implementation; what did you produce yourself?",
+        "Your teammate did the implementation; what data did you collect and clean, and how was it used?",
         "Why split AI recommendation into an OpenAI summary step and an ORM filter step?",
         "Did you actually verify the 'within 3 seconds' non-functional target?",
       ],
