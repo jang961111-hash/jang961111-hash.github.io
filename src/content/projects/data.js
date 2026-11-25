@@ -1921,8 +1921,8 @@ export const portfolioProjects = [
       },
     ],
     artifacts: {
-      ko: ["사업 소개 덱(15p)", "수상 사진"],
-      en: ["Business deck (15p)", "Award photo"],
+      ko: ["팀 제출 사업 소개 덱(14p)", "수상 사진"],
+      en: ["Team-submitted business deck (14p)", "Award photo"],
     },
     interviewQuestions: {
       ko: [
@@ -1944,8 +1944,8 @@ export const portfolioProjects = [
         en: "Business Deck",
       },
       presentationLabel: {
-        ko: "소개 덱 보기(PDF, 15쪽, 7.3MB)",
-        en: "View business deck (PDF, 15 pages, 7.3MB)",
+        ko: "팀 제출 덱 보기(PDF, 14쪽, 2.8MB)",
+        en: "View the team-submitted deck (PDF, 14 pages, 2.8MB)",
       },
     },
     screenshots: [
