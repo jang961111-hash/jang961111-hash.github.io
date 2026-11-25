@@ -3062,12 +3062,12 @@ export const portfolioProjects = [
       en: "Honam IS Coding Challenge | Entering a One-Day Contest on Regional Problems",
     },
     summary: {
-      ko: "지역사회 문제와 특화산업을 주제로 하루 동안 솔루션을 설계하고 구현하는 대회의 본선에 참가했습니다.",
-      en: "I took part in the finals of a one-day contest to design and build solutions for regional community and industry problems.",
+      ko: "지역사회 문제와 특화산업을 주제로 하루 동안 솔루션을 설계하고 구현하는 대회의 본선에 개인으로 참가했습니다.",
+      en: "I took part on my own in the finals of a one-day contest to design and build solutions for regional community and industry problems.",
     },
     team: {
-      ko: "본선 참가자",
-      en: "Finals participant",
+      ko: "개인 참가",
+      en: "Solo entry",
     },
     role: {
       ko: "본선 참가(개인 결과물 기록 미확보)",
