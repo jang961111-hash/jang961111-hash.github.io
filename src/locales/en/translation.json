@@ -148,7 +148,7 @@
         "problem": "Students without income or assets struggle to use finance, and activity history is not reflected in evaluation.",
         "insight": "The team judged that quantifying growth data could enable a student credit model.",
         "architecture": "The team built it with FastAPI and React Native (Expo); most code commits were by the team lead.",
-        "role": "Team member | Design and frontend in the role plan; contributions on record are the pitch story and uploading planning documents",
+        "role": "Team member | Helped a little with design and backend support; proposed the pitch story and uploaded planning documents",
         "learning": "Learned that non-code contributions should also be left in the repo as issues and documents.",
         "proof": {
           "1": "Proposed solving the user problem inside the bank's existing apps.",

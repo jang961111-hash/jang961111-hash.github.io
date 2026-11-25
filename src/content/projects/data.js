@@ -2945,8 +2945,8 @@ export const portfolioProjects = [
       en: "Team Underdog (5 members); most code commits by the team lead",
     },
     role: {
-      ko: "팀원 | 계획표상 담당은 디자인(Figma)과 프론트엔드, 기록으로 확인되는 기여는 발표 마무리 서사 제안, 팀 운영 정보 정리, 개발 기획서와 역할분담표 저장소 업로드",
-      en: "Team member | Assigned design (Figma) and frontend in the role plan; contributions on record are the pitch's closing story, team logistics notes, and uploading the proposal and role plan to the repo",
+      ko: "팀원 | 디자인(Figma)과 백엔드 보조를 조금씩 도움, 발표 마무리 서사 제안, 팀 운영 정보 정리, 개발 기획서와 역할분담표 저장소 업로드",
+      en: "Team member | Helped a little with both design (Figma) and backend support; proposed the pitch's closing story, kept team logistics notes, and uploaded the proposal and role plan to the repo",
     },
     tags: {
       ko: ["핀테크", "성장 데이터", "해커톤", "금융 UX"],
