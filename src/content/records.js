@@ -13,6 +13,7 @@ export const labNotes = [
       en: "Separated \"promoted in the log\" from \"serving actually changed\" and redefined the promotion check around the response version",
     },
     stack: ["FastAPI", "MLflow"],
+    slug: "skala-aiops",
   },
   {
     id: "copyright-rag",
@@ -23,6 +24,7 @@ export const labNotes = [
       en: "Designed the evaluation answer key myself, changed one thing at a time, and corrected an error in my own answer key",
     },
     stack: ["RAG", "RAGAS"],
+    slug: "skala-copyright-rag",
   },
   {
     id: "springai-summary-check",

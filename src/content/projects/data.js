@@ -3531,4 +3531,738 @@ export const portfolioProjects = [
     ],
     links: {},
   },
+  {
+    slug: "ops-sentinel",
+    featured: false,
+    status: "completed",
+    sortDate: "2026-08-09",
+    stack: ["Java 21", "Spring Boot", "JPA", "PostgreSQL", "Docker Compose", "JaCoCo"],
+    period: {
+      ko: "2026.08.08 - 2026.08.09 (재측정 2026.09.28)",
+      en: "Aug 8 - 9, 2026 (re-measured Sep 28, 2026)",
+    },
+    category: {
+      ko: "SKALA 4기 백엔드 최종 실습 / 개인 과제",
+      en: "SKALA Cohort 4 Backend Final Lab / Individual assignment",
+    },
+    title: {
+      ko: "Ops Sentinel | 동시 요청에서 쏟아지던 500을 락 안의 외부 AI 호출에서 찾아 구조로 수정",
+      en: "Ops Sentinel | Tracing a Flood of 500s Under Concurrent Requests to an External AI Call Inside a Lock, and Fixing the Structure",
+    },
+    summary: {
+      ko: "가상 인프라 지표를 감시하다 이상을 감지하면 사건을 만들고 조치를 기록하는 API입니다. 판단은 규칙 엔진이 하고 LLM은 사후 설명만 맡깁니다. 같은 리소스에 동시 요청 150건씩 3회를 보냈을 때 500이 360건 나던 구조를 고쳐 **450건 전부 201**로 바꿨습니다.",
+      en: "An API that watches virtual infrastructure metrics, opens an incident when it detects an anomaly, and records the response. A rule engine makes the decisions and the LLM only explains afterwards. Under 3 rounds of 150 concurrent requests on the same resource, 360 requests used to fail with 500; after the fix **all 450 returned 201**.",
+    },
+    brief: {
+      what: { ko: "인프라 지표 이상을 감지해 사건을 만들고 조치를 기록하는 백엔드 API, SKALA 4기 백엔드 최종 실습(개인)", en: "A backend API that detects metric anomalies, opens incidents and records responses; SKALA Cohort 4 backend final lab (individual)" },
+      pain: { ko: "같은 리소스에 동시 요청이 몰리면 500이 대량 발생(150건 x 3회 중 500 360건, p95 30.11초)", en: "Concurrent requests on the same resource produced a flood of 500s (360 of 450 across 3 rounds of 150, p95 30.11 s)" },
+      solution: { ko: "외부 AI 호출을 비관적 락을 쥔 트랜잭션 밖으로 빼 커밋 뒤 비동기로 실행", en: "Moved the external AI call out of the transaction holding a pessimistic lock, running it asynchronously after commit" },
+      how: { ko: "커넥션 풀을 60에서 10으로 되돌린 조건에서 다시 재 \"풀 증설은 증상 완화\"라는 가설을 검증", en: "Re-measured with the connection pool set back from 60 to 10 to test the hypothesis that a bigger pool only eases the symptom" },
+      effect: { ko: "수정 후 450건 전부 201, p95 0.17초, 감사 기록 450/450", en: "After the fix all 450 returned 201, p95 0.17 s, and 450/450 audit records" },
+    },
+    context: {
+      ko: "SKALA 4기 백엔드 최종 실습 개인 과제(2026-08-08 22:38 ~ 08-09 07:20)\n판단은 규칙 엔진, LLM은 사후 설명만 맡긴다는 설계 원칙에서 출발\n2026-09-28에 동시성 결함을 다시 재고 수정 방향을 정함",
+      en: "SKALA Cohort 4 backend final lab, individual (Aug 8, 22:38 to Aug 9, 07:20, 2026)\nStarted from the design principle that a rule engine decides and the LLM only explains afterwards\nRe-measured the concurrency defect on Sep 28, 2026 and set the direction of the fix",
+    },
+    story: {
+      problem: {
+        ko: "같은 리소스에 동시 요청 150건씩 3회를 보내면 201 36건, 409 54건, **500 360건**\np95 응답 시간 30.11초",
+        en: "Sending 3 rounds of 150 concurrent requests to the same resource gave 36 x 201, 54 x 409 and **360 x 500**\np95 response time was 30.11 s",
+      },
+      insight: {
+        ko: "외부 AI 호출이 비관적 락을 쥔 트랜잭션 안에 있어, 호출이 끝날 때까지 락과 커넥션이 묶여 있었음\n풀을 늘리면 증상은 줄어도 구조는 그대로라는 가설",
+        en: "The external AI call sat inside a transaction holding a pessimistic lock, so the lock and the connection stayed held until the call returned\nHypothesis: a bigger pool eases the symptom but leaves the structure unchanged",
+      },
+      solution: {
+        ko: "AI 호출을 트랜잭션 커밋 뒤 비동기로 분리\n풀을 60에서 10으로 되돌린 같은 조건에서 다시 재 **450건 전부 201**, p95 0.17초 확인\n테스트를 46개에서 56개로 늘려 전부 통과",
+        en: "Split the AI call out to run asynchronously after the transaction commits\nRe-measured under the same conditions with the pool set back from 60 to 10: **all 450 returned 201**, p95 0.17 s\nGrew the test suite from 46 to 56, all passing",
+      },
+    },
+    team: {
+      ko: "개인 과제",
+      en: "Individual assignment",
+    },
+    role: {
+      ko: "개인 과제 | 주제 선정, PRD와 설계 원칙, 검증 방식 설계, 제출 판단, 결함 재측정과 수정 방향 결정",
+      en: "Individual | Topic, PRD and design principles, verification design, submission call, defect re-measurement and fix direction",
+    },
+    tags: {
+      ko: ["동시성", "트랜잭션", "재측정", "백엔드"],
+      en: ["Concurrency", "Transactions", "Re-measurement", "Backend"],
+    },
+    highlights: {
+      ko: [
+        "같은 리소스 동시 요청 150건 x 3회에서 500 360건을 **450건 전부 201**로 바꿈(p95 30.11초에서 0.17초)",
+        "원인을 비관적 락을 쥔 트랜잭션 안의 외부 AI 호출로 좁히고 커밋 뒤 비동기 실행으로 분리",
+        "풀을 60에서 10으로 되돌린 조건에서 다시 재 \"풀 증설은 증상 완화\"라는 가설을 검증",
+        "감사 기록 450/450, 테스트 46/46에서 56/56, 라인 커버리지 80.0%와 브랜치 77.3%(JaCoCo)",
+      ],
+      en: [
+        "Turned 360 failures (500) into **all 450 returning 201** across 3 rounds of 150 concurrent requests (p95 from 30.11 s to 0.17 s)",
+        "Narrowed the cause to an external AI call inside a transaction holding a pessimistic lock, and moved it to run asynchronously after commit",
+        "Re-measured with the pool set back from 60 to 10 to test the hypothesis that a bigger pool only eases the symptom",
+        "450/450 audit records; tests from 46/46 to 56/56; line coverage 80.0% and branch coverage 77.3% (JaCoCo)",
+      ],
+    },
+    proof: {
+      ko: [
+        "수정 전후를 같은 동시 요청 조건(150건 x 3회, 풀 10)에서 비교",
+        "공개 저장소의 새 README에서 제출 당시의 감사 기록 주장이 사실이 아니었음을 스스로 정정",
+      ],
+      en: [
+        "Compared before and after under the same load (3 rounds of 150 concurrent requests, pool size 10)",
+        "The new README in the public repository corrects, on its own, an audit-log claim made at submission time that was not true",
+      ],
+    },
+    metrics: [
+      {
+        value: "450/450",
+        label: {
+          ko: "수정 후 동시 요청 201 응답(수정 전 500 360건)",
+          en: "201 responses after the fix (360 x 500 before)",
+        },
+      },
+      {
+        value: { ko: "0.17초", en: "0.17 s" },
+        label: {
+          ko: "수정 후 p95 응답 시간(수정 전 30.11초)",
+          en: "p95 response time after the fix (30.11 s before)",
+        },
+      },
+      {
+        value: "56/56",
+        label: {
+          ko: "테스트 통과, 라인 커버리지 80.0%",
+          en: "Tests passing, line coverage 80.0%",
+        },
+      },
+    ],
+    sections: [],
+    artifacts: {
+      ko: ["공개 저장소 README", "수정 전후 동시 요청 실측 기록"],
+      en: ["Public repository README", "Before-and-after concurrency measurements"],
+    },
+    interviewQuestions: {
+      ko: [
+        "500이 쏟아질 때 풀을 늘리지 않고 트랜잭션 구조를 의심한 이유는 무엇인가요?",
+        "외부 AI 호출을 커밋 뒤 비동기로 빼면 어떤 일관성 문제가 생길 수 있고, 어떻게 다뤘나요?",
+        "풀을 60에서 10으로 되돌려 다시 잰 것은 무엇을 확인하려던 실험인가요?",
+      ],
+      en: [
+        "When 500s flooded in, why did you suspect the transaction structure instead of growing the pool?",
+        "What consistency issues can moving the AI call after commit introduce, and how did you handle them?",
+        "What were you checking by setting the pool back from 60 to 10 and measuring again?",
+      ],
+    },
+    links: {
+      github: "https://github.com/jang961111-hash/ops-sentinel",
+    },
+  },
+  {
+    slug: "rerun",
+    featured: false,
+    status: "completed",
+    sortDate: "2026-09-15",
+    stack: ["Next.js", "TypeScript", "zod", "Playwright", "Vercel"],
+    period: {
+      ko: "2026.09 (재측정 2026.09.28)",
+      en: "Sep 2026 (re-measured Sep 28, 2026)",
+    },
+    category: {
+      ko: "원티드 AI Championship 2026 / 과제 제출작",
+      en: "Wanted AI Championship 2026 / Submitted entry",
+    },
+    title: {
+      ko: "RE:RUN | 깨진 업무 자동화를 진단하고 승인 뒤 실패 단계만 다시 돌리는 데모, 스스로 고치는지 다시 재 본 기록",
+      en: "RE:RUN | A Demo That Diagnoses a Broken Workflow and Reruns Only the Failed Step After Approval, Re-measured for Whether It Really Fixes Itself",
+    },
+    summary: {
+      ko: "자연어로 정의한 업무 자동화가 예외 입력에서 깨지면 AI가 진단과 수정안을 내고, 사람이 승인하면 실패한 단계만 다시 돌리는 데모입니다. 나중에 \"정말 스스로 고치는가\"를 사전에 정한 25회로 다시 재 보니 **힌트가 있으면 18/25(72%), 힌트를 빼면 0/25**였고, 이 한계를 README에 적었습니다.",
+      en: "A demo in which, when a workflow defined in natural language breaks on an unexpected input, AI proposes a diagnosis and a fix, and after a person approves, only the failed step is rerun. Re-measuring \"does it really fix itself\" over 25 pre-registered runs gave **18/25 (72%) with a hint and 0/25 without one**, and I wrote that limit into the README.",
+    },
+    brief: {
+      what: { ko: "업무 자동화가 예외 입력에서 깨질 때 진단, 승인, 부분 재실행으로 복구하는 데모, 원티드 AI Championship 2026 과제 제출작", en: "A demo that recovers a broken workflow through diagnosis, approval and partial rerun; an entry submitted to Wanted AI Championship 2026" },
+      pain: { ko: "비개발 실무자가 만든 자동화가 예외 입력에서 조용히 깨짐", en: "Automations built by non-developer staff break silently on unexpected inputs" },
+      solution: { ko: "계약 검증 실패, 진단, 승인 게이트, 부분 재실행으로 이어지는 복구 흐름", en: "A recovery flow of contract-check failure, diagnosis, approval gate and partial rerun" },
+      how: { ko: "6원칙과 수용 기준을 먼저 정하고, 제출 뒤 n=25를 사전에 정해 힌트 유무로 자가수정을 다시 측정", en: "Set six principles and acceptance criteria first; after submission, pre-registered n=25 and re-measured self-repair with and without a hint" },
+      effect: { ko: "힌트 있음 18/25(72%), 힌트 없음 0/25(0%). 여러 상황에 통하는 자가진단이 아니라 단일 시나리오 데모라는 한계를 README에 기록", en: "18/25 (72%) with a hint, 0/25 (0%) without. Recorded in the README that it is a single-scenario demo, not general self-diagnosis" },
+    },
+    context: {
+      ko: "원티드 AI Championship 2026 출품용으로 만든 데모(대회 최종 제출 과제 1,392개)\n과제 제출자로 확인되어 AI Builder 인증 뱃지 부여 대상(제출자 전원에게 주는 뱃지)\n2026-09-28에 \"정말 스스로 고치는가\"를 다시 측정",
+      en: "A demo built as an entry for Wanted AI Championship 2026 (1,392 final submissions)\nConfirmed as a submitter and eligible for the AI Builder badge (given to every submitter)\nRe-measured \"does it really fix itself\" on Sep 28, 2026",
+    },
+    story: {
+      problem: {
+        ko: "자연어로 만든 업무 자동화가 예외 입력을 만나면 에러 없이 결과가 틀어짐\n비개발 실무자는 어디서 깨졌는지 알기 어려움",
+        en: "A workflow built in natural language goes wrong without an error when it meets an unexpected input\nNon-developer staff can hardly tell where it broke",
+      },
+      insight: {
+        ko: "처음부터 다시 돌리지 말고 깨진 단계만 다시 돌리면 됨\n다만 AI가 고친 안을 바로 적용하지 않고 사람 승인을 거쳐야 함",
+        en: "Rerun only the broken step instead of the whole flow\nBut do not apply the AI's fix directly; route it through human approval",
+      },
+      solution: {
+        ko: "계약 검증 실패를 잡아 진단과 수정안을 내고, 승인 게이트를 통과하면 실패 단계만 재실행\n제출 뒤 n=25를 사전에 정해 다시 재 보니 힌트 있음 18/25, **힌트 없음 0/25**\n여러 상황에 통하는 자가진단이 아니라 힌트에 기대는 단일 시나리오 데모라고 README에 적음",
+        en: "Catch the contract-check failure, propose a diagnosis and fix, and rerun only the failed step once it passes the approval gate\nAfter submission, pre-registered n=25 and re-measured: 18/25 with a hint, **0/25 without**\nWrote in the README that it is a single-scenario demo that leans on the hint, not general self-diagnosis",
+      },
+    },
+    role: {
+      ko: "출품작 결정, 6원칙과 수용 기준 설계, 접수와 배포와 영상, 제출 뒤 재측정(n=25 사전등록)",
+      en: "Choosing the entry, six principles and acceptance criteria, submission, deployment and video, post-submission re-measurement (n=25 pre-registered)",
+    },
+    tags: {
+      ko: ["워크플로 자동화", "사람 승인", "재측정", "한계 기록"],
+      en: ["Workflow automation", "Human approval", "Re-measurement", "Stating limits"],
+    },
+    highlights: {
+      ko: [
+        "계약 검증 실패, 진단, 승인 게이트, 부분 재실행으로 이어지는 복구 흐름을 수용 기준부터 정의",
+        "제출 뒤 \"정말 스스로 고치는가\"를 n=25 사전등록으로 다시 측정: 힌트 있음 **18/25(72%)**, 힌트 없음 **0/25**",
+        "결과를 근거로 여러 상황에 통하는 자가진단이 아니라 단일 시나리오 데모라는 한계를 README에 기록",
+        "원티드 AI Championship 2026 과제 제출(최종 제출 1,392개), 결과는 과제 제출자 인증",
+      ],
+      en: [
+        "Defined the recovery flow (contract-check failure, diagnosis, approval gate, partial rerun) starting from acceptance criteria",
+        "After submission, re-measured \"does it really fix itself\" with n=25 pre-registered: **18/25 (72%)** with a hint, **0/25** without",
+        "Based on that result, recorded in the README that it is a single-scenario demo, not general self-diagnosis",
+        "Submitted to Wanted AI Championship 2026 (1,392 final submissions); recognized as a submitter",
+      ],
+    },
+    proof: {
+      ko: [
+        "72%를 말할 때는 힌트를 빼면 0%라는 결과를 항상 같이 적음",
+        "측정 횟수를 결과를 보기 전에 정해 둠(n=25 사전등록)",
+      ],
+      en: [
+        "Whenever I cite 72%, I state alongside it that the rate drops to 0% without the hint",
+        "Fixed the number of runs before seeing any result (n=25 pre-registered)",
+      ],
+    },
+    metrics: [
+      {
+        value: "18/25",
+        label: {
+          ko: "수정 방향 힌트가 있을 때 자가수정(72%)",
+          en: "Self-repair with a fix-direction hint (72%)",
+        },
+      },
+      {
+        value: "0/25",
+        label: {
+          ko: "힌트를 뺐을 때 자가수정(0%)",
+          en: "Self-repair without the hint (0%)",
+        },
+      },
+      {
+        value: { ko: "1,392개", en: "1,392" },
+        label: {
+          ko: "대회 최종 제출 과제 수(과제 제출자로 확인)",
+          en: "Final submissions in the contest (confirmed as a submitter)",
+        },
+      },
+    ],
+    sections: [],
+    artifacts: {
+      ko: ["공개 저장소 README", "n=25 재측정 기록"],
+      en: ["Public repository README", "n=25 re-measurement record"],
+    },
+    interviewQuestions: {
+      ko: [
+        "힌트를 빼자 0/25가 나왔는데, 이 데모가 실제로 증명하는 것은 무엇인가요?",
+        "AI가 낸 수정안을 바로 적용하지 않고 승인 게이트를 둔 이유는 무엇인가요?",
+        "측정 횟수를 미리 정해 둔 이유는 무엇인가요?",
+      ],
+      en: [
+        "Without the hint the result was 0/25; what does this demo actually prove?",
+        "Why put an approval gate in front of the AI's fix instead of applying it directly?",
+        "Why fix the number of runs in advance?",
+      ],
+    },
+    links: {
+      github: "https://github.com/jang961111-hash/rerun-self-healing-workflow",
+    },
+  },
+  {
+    slug: "ax-first-step",
+    featured: false,
+    status: "completed",
+    sortDate: "2026-09-22",
+    stack: ["Python", "LangChain", "Gradio", "Pydantic", "Render"],
+    period: {
+      ko: "2026.09 (재측정 2026.09.28)",
+      en: "Sep 2026 (re-measured Sep 28, 2026)",
+    },
+    category: {
+      ko: "개인 시제품 / 신입사원 교육 복습 도우미",
+      en: "Personal prototype / Onboarding-training review assistant",
+    },
+    title: {
+      ko: "AX 첫걸음 | 근거가 붙은 복습 문제를 만들고, 정답이 한 자리에 몰리는 편향을 재서 바로잡은 복습 도우미",
+      en: "AX First Step | A Review Assistant That Builds Grounded Quiz Questions, and Measuring and Fixing an Answer-Position Bias",
+    },
+    summary: {
+      ko: "교육 자료를 넣으면 근거가 붙은 복습 문제를 만들고, 근거가 없으면 답을 유보하는 개인 시제품입니다. 생성된 문제의 정답이 **두 번째 보기에 62.5%** 몰린 것을 재서 섞은 뒤 최대 29.2%로 낮췄고, 수치가 좋아졌지만 다른 사례를 악화시킨 수정은 되돌렸습니다.",
+      en: "A personal prototype that turns training material into review questions with cited sources, and withholds an answer when there is no source. I measured that **62.5% of answers landed on the second option**, shuffled them down to at most 29.2%, and reverted a fix whose number improved but which made other cases worse.",
+    },
+    brief: {
+      what: { ko: "교육 자료로 근거가 붙은 복습 문제를 만드는 개인 시제품(SKALA LangChain 과제와 같은 주제, 과제 제출물과는 별개)", en: "A personal prototype that builds grounded review questions from training material (same topic as a SKALA LangChain assignment, separate from the submitted assignment)" },
+      pain: { ko: "생성된 문제의 정답이 한 위치에 몰려 있어 풀지 않고도 맞힐 수 있는 상태", en: "Generated answers clustered in one position, so questions could be guessed without being solved" },
+      solution: { ko: "보기 셔플과 근거 인용, 근거가 없으면 답을 유보하는 검증 게이트", en: "Option shuffling, source citation, and a verification gate that withholds answers without a source" },
+      how: { ko: "셔플 전 원출력 72문항의 정답 위치를 세고 셔플 후 다시 측정, 채점 뒤 답을 바꿀 수 있는 취약점은 공허하게 참이던 회귀 테스트를 찾아 잠금", en: "Counted answer positions across 72 raw questions before shuffling and measured again after; for a flaw that let answers change after grading, found a vacuously true regression test and locked it down" },
+      effect: { ko: "한 위치 최대 62.5%에서 29.2%로, 세 문항이 같은 위치인 세트 13/24에서 0/24로. 단위 테스트 60개 통과, 커버리지 83%", en: "Largest single position from 62.5% to 29.2%; sets with all three answers in the same position from 13/24 to 0/24. 60 unit tests passing, 83% coverage" },
+    },
+    context: {
+      ko: "SKALA LangChain 과제(생성형 AI 사용 금지, 노트북 제출)와는 별개로 같은 주제로 만든 개인 시제품\n2026-09-28에 생성 품질과 편향을 다시 측정",
+      en: "A personal prototype on the same topic as a SKALA LangChain assignment (generative AI banned, notebook submission), kept separate from that assignment\nRe-measured generation quality and bias on Sep 28, 2026",
+    },
+    story: {
+      problem: {
+        ko: "셔플 전 원출력 72문항 중 45문항(62.5%)의 정답이 두 번째 보기\n세 문항 세트 24개 중 13개는 세 정답이 모두 같은 위치",
+        en: "Before shuffling, 45 of 72 raw questions (62.5%) had the answer in the second option\nIn 13 of 24 three-question sets, all three answers were in the same position",
+      },
+      insight: {
+        ko: "문제가 근거를 잘 달아도 정답 위치가 치우치면 복습 효과가 사라짐\n개선 수치가 나와도 다른 사례가 나빠졌는지 같이 봐야 함",
+        en: "Even with good citations, a skewed answer position defeats the purpose of review\nWhen a number improves, also check whether other cases got worse",
+      },
+      solution: {
+        ko: "보기를 섞어 한 위치 최대 **29.2%**, 같은 위치 세트 **0/24**로 낮춤\n모순 사례에서 상충을 알린 비율이 임시 수정으로 4/10에서 10/10이 됐지만 다른 사례를 악화시켜 되돌림\n채점 뒤 답을 바꿀 수 있던 취약점을 찾고, 공허하게 참이던 회귀 테스트를 고쳐 잠금",
+        en: "Shuffled the options: largest single position down to **29.2%**, same-position sets down to **0/24**\nA temporary fix raised the conflict-notice rate on contradictory cases from 4/10 to 10/10, but it made other cases worse, so I reverted it\nFound a flaw that let answers change after grading, and fixed a vacuously true regression test to lock it",
+      },
+    },
+    team: {
+      ko: "개인 시제품",
+      en: "Personal prototype",
+    },
+    role: {
+      ko: "개인 | 요구사항, 검증 게이트 설계 결정, 검수, 배포 판단, 생성 품질 재측정",
+      en: "Individual | Requirements, verification-gate design decisions, review, deployment call, generation-quality re-measurement",
+    },
+    tags: {
+      ko: ["생성 품질 평가", "편향 측정", "근거 인용", "회귀 테스트"],
+      en: ["Generation quality", "Bias measurement", "Source citation", "Regression tests"],
+    },
+    highlights: {
+      ko: [
+        "정답 위치 편향을 재서 셔플로 바로잡음: 한 위치 최대 **62.5%에서 29.2%**, 같은 위치 세트 13/24에서 0/24",
+        "생성 24/24 schema 통과, 근거 인용 존재율 1.0",
+        "상충 고지 4/10에서 10/10이 나온 수정을 다른 사례가 나빠져 되돌림",
+        "채점 뒤 답 변경 취약점을 막고 공허하게 참이던 회귀 테스트를 바로잡음, 단위 테스트 60개 통과와 커버리지 83%",
+      ],
+      en: [
+        "Measured the answer-position bias and fixed it with shuffling: largest position from **62.5% to 29.2%**, same-position sets from 13/24 to 0/24",
+        "24/24 generations passed the schema; citation presence rate 1.0",
+        "Reverted a fix that raised conflict notices from 4/10 to 10/10 because other cases got worse",
+        "Closed a flaw that allowed answers to change after grading and fixed a vacuously true regression test; 60 unit tests passing with 83% coverage",
+      ],
+    },
+    proof: {
+      ko: [
+        "좋아진 숫자 하나보다 다른 사례의 악화를 먼저 보고 수정을 되돌림",
+        "통과하던 테스트가 실제로 무엇을 검사하는지 다시 확인",
+      ],
+      en: [
+        "Reverted a fix after seeing other cases get worse, rather than keeping one better number",
+        "Re-checked what a passing test actually tested",
+      ],
+    },
+    metrics: [
+      {
+        value: "29.2%",
+        label: {
+          ko: "셔플 후 한 위치 최대 정답 비율(셔플 전 62.5%)",
+          en: "Largest single answer position after shuffling (62.5% before)",
+        },
+      },
+      {
+        value: "24/24",
+        label: {
+          ko: "생성 결과 schema 통과",
+          en: "Generations passing the schema",
+        },
+      },
+      {
+        value: { ko: "60개", en: "60" },
+        label: {
+          ko: "단위 테스트 통과, 커버리지 83%",
+          en: "Unit tests passing, 83% coverage",
+        },
+      },
+    ],
+    sections: [],
+    artifacts: {
+      ko: ["공개 저장소 README", "생성 품질과 편향 재측정 기록"],
+      en: ["Public repository README", "Generation-quality and bias re-measurement record"],
+    },
+    interviewQuestions: {
+      ko: [
+        "정답 위치 편향은 어떻게 알아챘고, 셔플 뒤 29.2%는 충분하다고 보나요?",
+        "4/10에서 10/10이 된 수정을 되돌린 기준은 무엇이었나요?",
+        "공허하게 참이던 회귀 테스트는 어떤 모습이었고 어떻게 고쳤나요?",
+      ],
+      en: [
+        "How did you notice the answer-position bias, and is 29.2% after shuffling good enough?",
+        "What was your criterion for reverting the fix that went from 4/10 to 10/10?",
+        "What did the vacuously true regression test look like, and how did you fix it?",
+      ],
+    },
+    links: {
+      github: "https://github.com/jang961111-hash/ax-first-step",
+    },
+  },
+  {
+    slug: "skala-toxicity",
+    featured: false,
+    status: "completed",
+    sortDate: "2026-10-02",
+    stack: ["RandomForest", "Feature engineering", "Threshold tuning", "Seed averaging"],
+    period: {
+      ko: "2026.10.02",
+      en: "Oct 2, 2026",
+    },
+    category: {
+      ko: "SKALA 4기 데이터분석 Mini Project Day2 / 개인 경연",
+      en: "SKALA Cohort 4 Data Analysis Mini Project Day 2 / Individual competition",
+    },
+    title: {
+      ko: "독성 예측 경연 | 하루 5번 제출로 F1을 0.8220에서 0.8456으로, 공개 원본 정답을 찾고도 쓰지 않은 판단",
+      en: "Toxicity Prediction Competition | F1 from 0.8220 to 0.8456 in Five Submissions, and Choosing Not to Use a Public Answer Source",
+    },
+    summary: {
+      ko: "분자 구조로 독성 여부를 예측하는 하루 경연에서 5번 제출로 F1을 0.8220에서 **0.8456**으로 올려 119명 중 17위를 했습니다. 경연 데이터의 84.2%가 공개 원본에 있다는 것을 확인했지만, 공지와 스스로 정한 원칙에 따라 정답 조회는 쓰지 않았습니다.",
+      en: "In a one-day competition predicting toxicity from molecular structure, I raised F1 from 0.8220 to **0.8456** over five submissions and placed 17th of 119. I confirmed that 84.2% of the competition data existed in a public source, but following the notice and my own rule I did not look up answers.",
+    },
+    brief: {
+      what: { ko: "분자 구조 데이터로 독성 여부를 분류하는 하루 개인 경연(SKALA 4기, 119명)", en: "A one-day individual competition classifying toxicity from molecular-structure data (SKALA Cohort 4, 119 participants)" },
+      pain: { ko: "CSV가 분자량 순으로 정렬돼 있어 섞지 않고 나누면 검증 점수가 왜곡됨(F1 0.817에서 0.750)", en: "The CSV was sorted by molecular weight, so splitting without shuffling distorted validation (F1 0.817 vs 0.750)" },
+      solution: { ko: "RandomForest 기준에서 특성 확장과 블렌드, 판정 기준 0.40, 분할 seed 평균, 파생변수로 단계별 개선", en: "Step-by-step improvement from a RandomForest baseline: feature expansion and blending, a 0.40 decision threshold, split-seed averaging, and a derived feature" },
+      how: { ko: "제출마다 바꾼 것을 리더보드로 확인하고, 친유성과 염기성 질소를 곱한 CAD 파생변수 추가", en: "Checked each submission's change on the leaderboard, adding a CAD-derived feature that multiplies lipophilicity by basic nitrogen" },
+      effect: { ko: "최고 F1 0.8456, 119명 중 17위, 2반 5위, 2위 점수와 0.0041 차이", en: "Best F1 0.8456, 17th of 119, 5th in class 2, 0.0041 behind the second-place score" },
+    },
+    context: {
+      ko: "2026-10-02 SKALA 4기 데이터분석 Mini Project Day2 하루 경연, 점수는 개인 제출\n경연 공지와 스스로 정한 원칙에 따라 외부 정답 조회는 쓰지 않기로 함",
+      en: "A one-day competition on Oct 2, 2026 (SKALA Cohort 4 data analysis mini project, day 2); scores were individual submissions\nFollowing the competition notice and my own rule, I did not use external answer lookups",
+    },
+    story: {
+      problem: {
+        ko: "CSV가 분자량 순이라 섞지 않고 나누면 F1이 0.817에서 0.750으로 떨어지는 함정\n검증 점수를 믿으려면 분할부터 다시 봐야 했음",
+        en: "Because the CSV was sorted by molecular weight, splitting without shuffling dropped F1 from 0.817 to 0.750\nTo trust validation scores, the split itself had to be fixed first",
+      },
+      insight: {
+        ko: "경연 데이터의 84.2%가 공개 원본에 있다는 것을 확인\n점수를 쉽게 올릴 길이 있어도 공지와 원칙에 맞지 않으면 쓰지 않는다는 판단",
+        en: "Confirmed that 84.2% of the competition data existed in a public source\nDecided that an easy way to raise the score is off the table if it conflicts with the notice and my rule",
+      },
+      solution: {
+        ko: "RandomForest 기준(0.8220)에서 특성 확장과 블렌드, 판정 기준 0.40, 분할 seed 평균 순으로 개선\n친유성과 염기성 질소를 곱한 CAD 파생변수로 4차 제출 **0.8456**\n제출 5회: 0.8220, 0.8410, 0.8422, 0.8456, 0.8447",
+        en: "Improved from a RandomForest baseline (0.8220) through feature expansion and blending, a 0.40 threshold, and split-seed averaging\nA CAD-derived feature multiplying lipophilicity by basic nitrogen gave **0.8456** on the 4th submission\nFive submissions: 0.8220, 0.8410, 0.8422, 0.8456, 0.8447",
+      },
+    },
+    team: {
+      ko: "개인 제출 경연",
+      en: "Individual-submission competition",
+    },
+    role: {
+      ko: "개인 경연 | 분할 검증, 특성 설계, 판정 기준 조정, 제출 판단",
+      en: "Individual | Split validation, feature design, threshold tuning, submission decisions",
+    },
+    tags: {
+      ko: ["분류 모델", "검증 설계", "데이터 윤리", "경연"],
+      en: ["Classification", "Validation design", "Data ethics", "Competition"],
+    },
+    highlights: {
+      ko: [
+        "5번 제출로 F1을 0.8220에서 **0.8456**으로 올려 119명 중 17위, 2반 5위",
+        "CSV가 분자량 순이라 섞지 않으면 F1이 0.817에서 0.750으로 떨어지는 분할 함정을 찾아 검증 방식을 바로잡음",
+        "친유성과 염기성 질소를 곱한 CAD 파생변수로 최고점 갱신",
+        "경연 데이터의 84.2%가 공개 원본에 있음을 확인했지만 공지와 원칙에 따라 정답 조회를 쓰지 않음",
+      ],
+      en: [
+        "Raised F1 from 0.8220 to **0.8456** over five submissions: 17th of 119, 5th in class 2",
+        "Found that the CSV was sorted by molecular weight, so an unshuffled split dropped F1 from 0.817 to 0.750, and fixed validation",
+        "Set the best score with a CAD-derived feature multiplying lipophilicity by basic nitrogen",
+        "Confirmed 84.2% of the data was in a public source but, per the notice and my rule, did not look up answers",
+      ],
+    },
+    metrics: [
+      {
+        value: "0.8456",
+        label: {
+          ko: "최고 F1(첫 제출 0.8220)",
+          en: "Best F1 (first submission 0.8220)",
+        },
+      },
+      {
+        value: "17/119",
+        label: {
+          ko: "전체 순위(2반 5위)",
+          en: "Overall rank (5th in class 2)",
+        },
+      },
+      {
+        value: "84.2%",
+        label: {
+          ko: "공개 원본과 겹친 경연 데이터(정답 조회에 쓰지 않음)",
+          en: "Competition data found in a public source (not used for answers)",
+        },
+      },
+    ],
+    sections: [],
+    artifacts: {
+      ko: ["리더보드 제출 기록 5회", "경연 진행 기록"],
+      en: ["Five leaderboard submissions", "Competition progress log"],
+    },
+    interviewQuestions: {
+      ko: [
+        "분자량 순 정렬이 검증 점수를 어떻게 왜곡했고 어떻게 알아챘나요?",
+        "공개 원본에서 정답을 찾을 수 있었는데 쓰지 않은 이유는 무엇인가요?",
+        "판정 기준을 0.40으로 낮춘 근거는 무엇인가요?",
+      ],
+      en: [
+        "How did the molecular-weight ordering distort validation, and how did you notice?",
+        "You could have found answers in the public source; why didn't you use it?",
+        "What justified lowering the decision threshold to 0.40?",
+      ],
+    },
+    links: {},
+  },
+  {
+    slug: "skala-aiops",
+    featured: false,
+    status: "completed",
+    sortDate: "2026-10-07",
+    stack: ["FastAPI", "MLflow"],
+    period: {
+      ko: "2026.10",
+      en: "Oct 2026",
+    },
+    category: {
+      ko: "SKALA 4기 AIOps 과목 / 개인 서브노트와 조별 과제",
+      en: "SKALA Cohort 4 AIOps course / Individual notebook and team project",
+    },
+    title: {
+      ko: "AIOps 서브노트 | 로그에는 승격, 응답은 그대로였던 조용한 실패를 재현하고 확인 기준을 응답 버전으로 바꿈",
+      en: "AIOps Lab Notebook | Reproducing a Silent Failure (Promoted in the Log, Unchanged in Responses) and Moving the Check to the Response Version",
+    },
+    summary: {
+      ko: "재학습 뒤 로그에는 v2 승격이 찍혔는데 예측 응답은 v1 그대로이고 에러도 없던 조용한 실패를 재현했습니다. 원인인 서빙 캐시를 고친 뒤 **서버 재시작 없이 production-v6에서 v7로** 응답이 바뀌는 것을 확인했고, 승격 확인 기준을 로그가 아니라 예측 응답의 버전으로 바꿨습니다.",
+      en: "I reproduced a silent failure in which, after retraining, the log said v2 was promoted while prediction responses stayed on v1, with no error. After fixing the serving cache behind it, I confirmed responses moved **from production-v6 to v7 without a server restart**, and changed the promotion check from the log to the version in the prediction response.",
+    },
+    brief: {
+      what: { ko: "모델 서빙과 재학습, 승격 흐름을 직접 돌린 AIOps 개인 서브노트(58쪽)와 5명 조별 과제 MotiSense", en: "An individual AIOps lab notebook (58 pages) running serving, retraining and promotion, plus MotiSense, a five-person team project" },
+      pain: { ko: "로그에는 승격이 남는데 /predict 응답은 이전 버전 그대로, 에러 없음", en: "The log recorded a promotion while /predict kept answering with the old version, with no error" },
+      solution: { ko: "승격 때 서빙 캐시를 비우고 응답에 실제 버전을 표시", en: "Clear the serving cache on promotion and show the actual version in responses" },
+      how: { ko: "템플릿 범위 밖 수정이라 수업 지침을 먼저 확인한 뒤 적용하고, 서버 재시작 없이 응답 버전이 바뀌는지 확인", en: "Since the change went beyond the template, checked the course guidance first, then applied it and confirmed the response version changed without a restart" },
+      effect: { ko: "production-v6에서 production-v7로 응답 전환 확인, 승격 확인 기준을 응답 버전으로 재정의", en: "Confirmed responses switched from production-v6 to production-v7, and redefined the promotion check around the response version" },
+    },
+    context: {
+      ko: "SKALA 4기 AIOps 과목의 개인 과제(서브노트 58쪽 제출)와 광주 2반 조별 과제 MotiSense(5명)\n개인 과제는 서빙, 재학습, 승격, 드리프트 판정을 직접 돌리며 기록",
+      en: "An individual assignment (58-page notebook submitted) and MotiSense, a five-person team project, in the SKALA Cohort 4 AIOps course\nThe individual assignment recorded serving, retraining, promotion and drift checks run by hand",
+    },
+    story: {
+      problem: {
+        ko: "재학습으로 v2가 승격됐다고 로그에 남았는데 예측 응답은 v1과 같음\n에러가 없어 로그만 보면 성공처럼 보이는 조용한 실패",
+        en: "The log said v2 was promoted after retraining, but prediction responses matched v1\nWith no error, it looked like success if you only read the log",
+      },
+      insight: {
+        ko: "원인은 승격 때 서빙 캐시를 비우지 않은 것\n\"로그에 승격\"과 \"서빙이 실제로 바뀜\"은 다른 사실",
+        en: "The cause was that the serving cache was not cleared on promotion\n\"Promoted in the log\" and \"serving actually changed\" are different facts",
+      },
+      solution: {
+        ko: "캐시 초기화와 실제 버전 표시를 넣고, 서버 재시작 없이 **production-v6에서 v7로** 응답이 바뀌는 것을 확인(2026-10-07)\n승격 확인 기준을 로그가 아니라 예측 응답의 버전으로 변경\n템플릿 범위 밖 수정이라 수업 지침을 먼저 확인한 뒤 적용",
+        en: "Added a cache reset and an actual-version field, and confirmed responses moved **from production-v6 to v7** without a server restart (Oct 7, 2026)\nChanged the promotion check from the log to the version in the prediction response\nSince the change went beyond the template, checked the course guidance before applying it",
+      },
+    },
+    team: {
+      ko: "개인 과제, 조별 과제 5명",
+      en: "Individual assignment; five-person team project",
+    },
+    role: {
+      ko: "개인 과제 전체 | 조별 과제 MotiSense에서는 기획 초안, 강의 정리, 교수 데모 수집(실험 코드와 결과 분석은 팀원 몫)",
+      en: "All of the individual assignment | In the MotiSense team project: planning draft, lecture notes and collecting the professor's demos (experiment code and analysis were teammates' work)",
+    },
+    tags: {
+      ko: ["모델 서빙", "MLOps", "조용한 실패", "운영 확인 기준"],
+      en: ["Model serving", "MLOps", "Silent failure", "Operational checks"],
+    },
+    highlights: {
+      ko: [
+        "로그에는 승격, 응답은 그대로였던 조용한 실패를 재현하고 원인을 승격 때 비우지 않은 서빙 캐시로 좁힘",
+        "서버 재시작 없이 **production-v6에서 v7로** 응답 전환 확인, 승격 확인 기준을 응답 버전으로 변경",
+        "개인 과제에서 품질 게이트 통과 RMSE 2.03(baseline 3.88) 기록, 서브노트 58쪽 제출",
+        "조별 과제 MotiSense(5명) 팀 결과: Recall A 0에서 재보정만 한 B 0.80, 재학습과 재보정을 한 C 0.84, 오경보 B 1.2건과 C 3.8건",
+      ],
+      en: [
+        "Reproduced a silent failure (promoted in the log, unchanged in responses) and narrowed it to a serving cache not cleared on promotion",
+        "Confirmed responses moved **from production-v6 to v7** without a server restart, and changed the promotion check to the response version",
+        "Recorded a quality-gate pass at RMSE 2.03 (baseline 3.88) in the individual assignment; submitted a 58-page notebook",
+        "MotiSense team result (five people): Recall 0 for A, 0.80 for B (recalibration only), 0.84 for C (retraining and recalibration); false alarms 1.2 for B and 3.8 for C",
+      ],
+    },
+    metrics: [
+      {
+        value: "v6 → v7",
+        label: {
+          ko: "서버 재시작 없이 바뀐 응답 버전",
+          en: "Response version changed without a server restart",
+        },
+      },
+      {
+        value: "2.03",
+        label: {
+          ko: "품질 게이트 통과 RMSE(baseline 3.88)",
+          en: "Quality-gate RMSE (baseline 3.88)",
+        },
+      },
+      {
+        value: { ko: "58쪽", en: "58 pages" },
+        label: {
+          ko: "개인 서브노트 제출 분량",
+          en: "Individual notebook submitted",
+        },
+      },
+    ],
+    sections: [],
+    artifacts: {
+      ko: ["AIOps 개인 서브노트(58쪽)", "MLflow 실행 기록"],
+      en: ["AIOps individual notebook (58 pages)", "MLflow run records"],
+    },
+    interviewQuestions: {
+      ko: [
+        "에러가 없었는데 무엇을 보고 승격이 실제로 반영되지 않았다고 판단했나요?",
+        "승격 확인 기준을 로그에서 응답 버전으로 바꾸면 운영에서 무엇이 달라지나요?",
+        "MotiSense에서 본인이 맡은 몫과 팀원이 맡은 몫은 어떻게 나뉘었나요?",
+      ],
+      en: [
+        "With no error, what told you the promotion had not actually taken effect?",
+        "What changes in operations when the promotion check moves from the log to the response version?",
+        "In MotiSense, how was your share of the work split from your teammates'?",
+      ],
+    },
+    links: {},
+  },
+  {
+    slug: "skala-copyright-rag",
+    featured: false,
+    status: "completed",
+    sortDate: "2026-09-30",
+    stack: ["RAG", "RAGAS", "OpenAI API", "Google Colab"],
+    period: {
+      ko: "2026.09 (2026.09.30 제출)",
+      en: "Sep 2026 (submitted Sep 30, 2026)",
+    },
+    category: {
+      ko: "SKALA 4기 Copyright RAG 종합실습 / 개인 실습",
+      en: "SKALA Cohort 4 Copyright RAG Capstone Lab / Individual lab",
+    },
+    title: {
+      ko: "Copyright RAG 종합실습 | 정답지를 직접 만들어 재고, 원인을 하나씩 바꿔 Hit@3를 0.42에서 0.75로",
+      en: "Copyright RAG Capstone Lab | Building My Own Answer Key and Changing One Cause at a Time, Hit@3 from 0.42 to 0.75",
+    },
+    summary: {
+      ko: "법을 모르는 사람이 평소 말로 물어도 맞는 판례를 찾는지, 정답지를 직접 만들어 재고 원인을 하나씩 바꿔 가며 확인한 개인 RAG 실습입니다. 같은 12문항 기준 **Hit@3 0.42에서 0.75**, Faithfulness 0.784에서 0.909로 올랐고, 같은 문항으로 고치고 다시 잰 값이라는 한계를 함께 적었습니다.",
+      en: "An individual RAG lab checking whether a person with no legal background, asking in everyday words, still gets the right precedent, using an answer key I built and changing one cause at a time. On the same 12 questions, **Hit@3 rose from 0.42 to 0.75** and Faithfulness from 0.784 to 0.909, and I noted that these were re-measured on the same questions I tuned against.",
+    },
+    brief: {
+      what: { ko: "저작권 판례를 평소 말로 묻는 질문에 맞게 찾아 답하는 RAG, SKALA 4기 개인 종합실습(Colab 노트북 71셀)", en: "A RAG that finds copyright precedents for questions asked in everyday words; SKALA Cohort 4 individual capstone lab (71-cell Colab notebook)" },
+      pain: { ko: "법률 용어를 모르는 사람의 질문이 판례 표현과 달라 맞는 문서를 못 찾음", en: "Questions from people without legal vocabulary differ from the wording of precedents, so the right documents are missed" },
+      solution: { ko: "직접 만든 정답지로 검색과 생성을 따로 재고, 한 번에 하나씩 바꾸는 실험 순서", en: "Measure retrieval and generation separately against my own answer key, changing one thing at a time" },
+      how: { ko: "생성과 판정을 분리하고, 프롬프트 예시가 다른 문항을 오염시키는지 확인", en: "Separated generation from judging, and checked whether a prompt example contaminated other questions" },
+      effect: { ko: "같은 12문항 기준 Hit@3 0.42에서 0.75, MRR@3 0.38에서 0.67, 질문당 토큰 2,149에서 6,167(약 2.9배)", en: "On the same 12 questions: Hit@3 0.42 to 0.75, MRR@3 0.38 to 0.67, tokens per question 2,149 to 6,167 (about 2.9x)" },
+    },
+    context: {
+      ko: "SKALA 4기 Copyright RAG 종합실습(개인), 2026-09-30 Colab 노트북 71셀 제출\n정답지를 직접 만들고, 원인을 한 번에 하나씩 바꾸는 순서로 진행",
+      en: "SKALA Cohort 4 Copyright RAG capstone lab (individual); submitted a 71-cell Colab notebook on Sep 30, 2026\nBuilt the answer key myself and changed one cause at a time",
+    },
+    story: {
+      problem: {
+        ko: "평소 말로 한 질문이 판례 표현과 달라 Baseline Hit@3 0.42\n1차에서 검수자가 12문항을 전부 통과시켜 재시도가 0회, 검수 단계가 장식이 됨",
+        en: "Everyday questions differ from precedent wording, so the baseline Hit@3 was 0.42\nIn the first pass the reviewer passed all 12 questions with zero retries, so the review step was only decoration",
+      },
+      insight: {
+        ko: "생성하는 쪽과 판정하는 쪽을 분리해야 검수가 실제로 걸러냄\n프롬프트 예시 하나(\"폰트 → 서체도안\")가 다른 문항의 답까지 끌고 감",
+        en: "Review only filters when generation and judging are separated\nA single prompt example (\"font → typeface design\") pulled other questions' answers along with it",
+      },
+      solution: {
+        ko: "판정을 분리하고 오염을 일으킨 예시를 제거\n모델이 맞고 내 정답지가 틀린 문항은 원문을 다시 읽어 인정하고 정정\n최종 설정에서 Hit@3 **0.75**, MRR@3 0.67, Faithfulness 0.909, 재시도 2회",
+        en: "Separated judging and removed the contaminating example\nWhere the model was right and my answer key was wrong, re-read the source, admitted it and corrected the key\nFinal setup: Hit@3 **0.75**, MRR@3 0.67, Faithfulness 0.909, 2 retries",
+      },
+    },
+    team: {
+      ko: "개인 실습",
+      en: "Individual lab",
+    },
+    role: {
+      ko: "개인 실습 | 정답지 작성, 한 번에 하나씩 바꾸는 실험 순서, 생성과 판정 분리, 결과 검증",
+      en: "Individual | Answer key, one-change-at-a-time experiment order, separating generation from judging, result verification",
+    },
+    tags: {
+      ko: ["RAG 평가", "정답지 설계", "실험 설계", "검증"],
+      en: ["RAG evaluation", "Answer-key design", "Experiment design", "Verification"],
+    },
+    highlights: {
+      ko: [
+        "같은 12문항 기준 **Hit@3 0.42에서 0.75**, MRR@3 0.38에서 0.67",
+        "RAGAS Faithfulness 0.784에서 0.909, 근거성 1.58에서 1.83",
+        "검수자가 12문항을 전부 통과시킨 1차 결과를 보고 생성과 판정을 분리",
+        "모델이 맞고 내 정답지가 틀린 문항을 원문으로 다시 확인해 정정",
+        "비용도 함께 기록: 질문당 토큰 2,149에서 6,167(약 2.9배)",
+      ],
+      en: [
+        "On the same 12 questions, **Hit@3 from 0.42 to 0.75** and MRR@3 from 0.38 to 0.67",
+        "RAGAS Faithfulness from 0.784 to 0.909; groundedness from 1.58 to 1.83",
+        "After the reviewer passed all 12 in the first run, separated generation from judging",
+        "Re-checked the source and corrected my own answer key where the model was right",
+        "Recorded the cost as well: tokens per question from 2,149 to 6,167 (about 2.9x)",
+      ],
+    },
+    proof: {
+      ko: [
+        "같은 12문항으로 고치고 다시 잰 값이라, 새 문항으로 확인한 결과가 아니라는 점을 함께 적음",
+        "점수 상승과 함께 토큰 비용 증가를 같이 기록",
+      ],
+      en: [
+        "Noted that these numbers were re-measured on the same 12 questions used for tuning, not on fresh questions",
+        "Recorded the rise in token cost next to the score gains",
+      ],
+    },
+    metrics: [
+      {
+        value: "0.42 → 0.75",
+        label: {
+          ko: "Hit@3(같은 12문항, Baseline 대비)",
+          en: "Hit@3 (same 12 questions, vs baseline)",
+        },
+      },
+      {
+        value: "0.909",
+        label: {
+          ko: "RAGAS Faithfulness(Baseline 0.784)",
+          en: "RAGAS Faithfulness (baseline 0.784)",
+        },
+      },
+      {
+        value: { ko: "약 2.9배", en: "~2.9x" },
+        label: {
+          ko: "질문당 토큰(2,149에서 6,167)",
+          en: "Tokens per question (2,149 to 6,167)",
+        },
+      },
+    ],
+    sections: [],
+    artifacts: {
+      ko: ["개인 Colab 노트북(71셀)", "직접 만든 평가용 정답지"],
+      en: ["Individual Colab notebook (71 cells)", "Self-built evaluation answer key"],
+    },
+    interviewQuestions: {
+      ko: [
+        "같은 12문항으로 고치고 다시 잰 수치를 얼마나 믿을 수 있나요?",
+        "검수자가 12문항을 전부 통과시켰을 때 무엇이 문제라고 판단했나요?",
+        "토큰이 약 2.9배 늘었는데 이 설정을 그대로 쓸 수 있다고 보나요?",
+      ],
+      en: [
+        "How far can you trust numbers re-measured on the same 12 questions you tuned against?",
+        "When the reviewer passed all 12 questions, what did you conclude was wrong?",
+        "Tokens rose about 2.9x; would you keep this setup as is?",
+      ],
+    },
+    links: {},
+  },
 ];

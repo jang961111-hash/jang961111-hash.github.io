@@ -15,7 +15,7 @@ import {
 const pick = (value, lang) =>
   value && typeof value === "object" ? value[lang] ?? value.ko : value;
 
-// Short lab write-ups without a detail page: period, title, one line, stack.
+// Short lab write-ups: period, title, one line, stack. A slug links the title to its detail page.
 export const LabNotes = () => {
   const lang = useLang();
 
@@ -26,7 +26,15 @@ export const LabNotes = () => {
           <li className="history-row" key={lab.id} data-reveal ref={revealRef}>
             <span className="history-period mono">{lab.period}</span>
             <div className="history-role">
-              <h3>{pick(lab.title, lang)}</h3>
+              <h3>
+              {lab.slug ? (
+                <Link to={getProjectPath(lang, lab.slug)} className="record-link">
+                  {pick(lab.title, lang)}
+                </Link>
+              ) : (
+                pick(lab.title, lang)
+              )}
+            </h3>
               <div className="chip-list record-chips">
                 {lab.stack.map((tech) => (
                   <span className="chip" key={tech}>

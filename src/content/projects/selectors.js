@@ -42,6 +42,9 @@ const courseworkSlugs = new Set([
   "skala-p-match",
   "skala-db-sql-lab",
   "sales-crm",
+  "skala-toxicity",
+  "skala-aiops",
+  "skala-copyright-rag",
 ]);
 
 // Entries with no image go to the end of their group.
