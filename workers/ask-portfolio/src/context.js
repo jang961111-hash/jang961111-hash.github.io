@@ -46,7 +46,7 @@ export const PORTFOLIO_CONTEXT = `
 3. SKT Promp.T 최우수상작: 부모님이 사기 문자를 스스로 알아보도록 돕는 훈련 코치 프롬프트 (SKT 「모두의 Promp.T」 공모전 Life AX 부문, 2026.08, 수상 2026.08.20)
    역할: 개인 출품. 문제 정의, 서비스 기획.
    AI가 판별해 주지 않고 질문으로 이끌어, 부모님이 문자에서 이상한 곳을 직접 찾게 합니다. 프롬프트 1,563자, 5단계 진행, 제약 6개.
-   기술: Claude, Prompt design. 상세: /projects/skt-prompt-ansimcall/
+   기술: Claude, Prompt design. 상세: /projects/skt-prompt-contest/
 
 ## 서비스와 대회 프로젝트
 - ARGUS: 반도체 fab 부품 교체 승인을 돕는 온프레미스 AI 에이전트 (SKALA 4기 미니 프로젝트, 2026.09.02 - 2026.09.04, 3일)

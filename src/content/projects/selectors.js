@@ -1,7 +1,12 @@
 import { portfolioProjects } from "./data";
 import { getLocalizedProject } from "./localize";
 
-const coreProjectSlugs = ["ansim-ieum", "dailylog", "skt-prompt-ansimcall"];
+const coreProjectSlugs = ["ansim-ieum", "dailylog", "skt-prompt-contest"];
+
+// 옛 주소에 금지 표현이 있어 주소를 바꿨다. 이미 보낸 링크가 깨지지 않게 옛 주소는 새 주소로 넘긴다(11/30).
+export const slugRedirects = {
+  "skt-prompt-ansimcall": "skt-prompt-contest",
+};
 
 // 결과물 기록이 없어 상세 카드는 목록에 내리고 기록 칸 한 줄로만 남긴다(11/30 병헌 님 결정).
 // 데이터는 지우지 않고 목록에서만 뺀다.

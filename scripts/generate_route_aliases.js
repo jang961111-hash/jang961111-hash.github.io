@@ -32,9 +32,15 @@ const readProjectSlugs = () => {
     hiddenBlock ? Array.from(hiddenBlock[1].matchAll(/"([^"]+)"/g), ([, s]) => s) : []
   );
 
-  return [...new Set(Array.from(slugMatches, ([, slug]) => slug))].filter(
-    (slug) => !hidden.has(slug)
-  );
+  // slugRedirects의 옛 주소도 정적 경로를 만들어 두어야 앱이 새 주소로 넘겨 줄 수 있다.
+  const redirectBlock = selectorsSource.match(/slugRedirects = \{([^}]*)\}/);
+  const oldSlugs = redirectBlock
+    ? Array.from(redirectBlock[1].matchAll(/"([^"]+)":/g), ([, s]) => s)
+    : [];
+
+  return [
+    ...new Set([...Array.from(slugMatches, ([, slug]) => slug), ...oldSlugs]),
+  ].filter((slug) => !hidden.has(slug));
 };
 
 const copyIndexToRoute = (segments) => {

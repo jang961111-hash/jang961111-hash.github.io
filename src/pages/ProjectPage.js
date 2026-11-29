@@ -6,6 +6,7 @@ import {
   getCoreProjects,
   getLocalizedProject,
   getProjectBySlug,
+  slugRedirects,
   getSupportingProjects,
 } from "../content/projects";
 import { rememberProject } from "../utils/scrollTarget";
@@ -60,6 +61,12 @@ const ProjectPage = ({ lang, theme, onToggleTheme, onPrint }) => {
 
     applyPageMetadata(buildProjectMetadata(lang, project));
   }, [lang, project]);
+
+  const redirectSlug = slugRedirects[slug];
+  if (redirectSlug) {
+    const prefix = lang === "en" ? "/en" : "";
+    return <Navigate to={`${prefix}/projects/${redirectSlug}`} replace />;
+  }
 
   if (!project) {
     return <Navigate to={getLocaleRootPath(lang)} replace />;

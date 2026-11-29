@@ -10,4 +10,5 @@ export {
   getLocalizedSupportingProjects,
   getSupportingGroups,
   getLocalizedSupportingGroups,
+  slugRedirects,
 } from "./selectors";

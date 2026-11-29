@@ -1411,7 +1411,7 @@ export const portfolioProjects = [
     },
   },
   {
-    slug: "skt-prompt-ansimcall",
+    slug: "skt-prompt-contest",
     stack: ["Claude", "Prompt design"],
     featured: false,
     status: "completed",
@@ -2166,6 +2166,8 @@ export const portfolioProjects = [
     links: {
       github: "https://github.com/supporty-d4d/supporty-d4d.github.io",
       demo: "https://supporty-d4d.github.io/",
+      // 본문은 참가확인서 정본대로 "특별 트랙 선정"으로 두고, 공식 쇼케이스는 링크로만 보여 준다(11/30 병헌 님 결정).
+      showcase: "https://d4d.tech/showcase?q=SUPPORTY",
     },
   },
   {

@@ -18,6 +18,7 @@ const linkLabelMap = {
   demo: "demo",
   docs: "docs",
   youtube: "video",
+  showcase: "showcase",
 };
 
 // Image paths written as "[...]" are placeholders for assets not made yet.
