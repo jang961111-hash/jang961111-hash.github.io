@@ -22,7 +22,19 @@ const readProjectSlugs = () => {
   const source = fs.readFileSync(projectsSourcePath, "utf8");
   const slugMatches = source.matchAll(/slug:\s*"([^"]+)"/g);
 
-  return [...new Set(Array.from(slugMatches, ([, slug]) => slug))];
+  // selectors.js의 hiddenSlugs(목록에서 내린 카드)는 정적 경로도 만들지 않는다.
+  const selectorsSource = fs.readFileSync(
+    path.join(path.dirname(projectsSourcePath), "selectors.js"),
+    "utf8"
+  );
+  const hiddenBlock = selectorsSource.match(/hiddenSlugs = new Set\(\[([^\]]*)\]/);
+  const hidden = new Set(
+    hiddenBlock ? Array.from(hiddenBlock[1].matchAll(/"([^"]+)"/g), ([, s]) => s) : []
+  );
+
+  return [...new Set(Array.from(slugMatches, ([, slug]) => slug))].filter(
+    (slug) => !hidden.has(slug)
+  );
 };
 
 const copyIndexToRoute = (segments) => {

@@ -3,8 +3,12 @@ import { getLocalizedProject } from "./localize";
 
 const coreProjectSlugs = ["ansim-ieum", "dailylog", "skt-prompt-ansimcall"];
 
+// 결과물 기록이 없어 상세 카드는 목록에 내리고 기록 칸 한 줄로만 남긴다(11/30 병헌 님 결정).
+// 데이터는 지우지 않고 목록에서만 뺀다.
+const hiddenSlugs = new Set(["jeonju-is-coding-challenge"]);
+
 export const getOrderedProjects = () =>
-  [...portfolioProjects].sort((left, right) => {
+  portfolioProjects.filter((project) => !hiddenSlugs.has(project.slug)).sort((left, right) => {
     if (!left.sortDate && !right.sortDate) {
       return 0;
     }
@@ -21,7 +25,9 @@ export const getOrderedProjects = () =>
   });
 
 export const getProjectBySlug = (slug) =>
-  portfolioProjects.find((project) => project.slug === slug) ?? null;
+  hiddenSlugs.has(slug)
+    ? null
+    : portfolioProjects.find((project) => project.slug === slug) ?? null;
 
 export const getCoreProjects = () =>
   coreProjectSlugs

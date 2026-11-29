@@ -137,9 +137,8 @@ export const competitions = [
   },
   {
     period: "2025.09",
-    name: { ko: "전주 ICT 코딩 챌린지", en: "Jeonju ICT Coding Challenge" },
-    result: { ko: "참여", en: "Participant" },
-    slug: "jeonju-is-coding-challenge",
+    name: { ko: "2025 호남IS 코딩챌린지(전주ICT이노베이션스퀘어)", en: "2025 Honam IS Coding Challenge (Jeonju ICT Innovation Square)" },
+    result: { ko: "본선 개인 참가", en: "Finals, solo entry" },
   },
   {
     period: "2025.08",
