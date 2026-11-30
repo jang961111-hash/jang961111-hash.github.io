@@ -501,7 +501,7 @@ export const portfolioProjects = [
     highlights: {
       ko: [
         "**Test는 기록만**, 선택은 Train 안 반복 Cross-validation(5-Fold 3회)으로만",
-        "Baseline(depth 3 의사결정나무) AUC 0.7722 → 최종 앙상블 Validation 0.8716, Test 0.8575",
+        "기준 모델(depth 3 의사결정나무) AUC 0.7722 → 최종 앙상블 Validation 0.8716, Test 0.8575",
         "실험 24번을 기록하고, 방향을 바꾼 지점과 이유를 남김",
         "로지스틱 회귀, ExtraTrees, XGBoost를 순위 평균으로 결합",
       ],
@@ -526,7 +526,7 @@ export const portfolioProjects = [
       {
         value: "0.8646",
         label: {
-          ko: "최종 AUC(Validation과 Test 평균, Baseline 0.7722)",
+          ko: "최종 AUC(Validation과 Test 평균, 기준 모델 0.7722)",
           en: "Final AUC (mean of validation and test; baseline 0.7722)",
         },
       },
@@ -1165,7 +1165,7 @@ export const portfolioProjects = [
         },
         body: {
           ko: "개인 저장소 재측정에서, 요청 번호 발급에 부하를 건 결과를 검토하다 발견(운영 환경 아님)\n증상: 하루 1,001번째 요청부터 등록이 전부 실패(500)\n원인: 일련번호를 **문자열로 비교**해 \"999\"가 \"1000\"보다 크다고 판단, 이미 있는 번호를 다시 만들려다 충돌, 재시도 5회를 모두 소진해 실패\n기존 테스트는 3건만 만들고 번호 형식도 세 자리로 고정해 이 경우가 설계에서 빠져 있었음\n999와 1000을 심고 다음 번호가 1001인지 보는 **회귀 테스트를 먼저** 써서, 수정 브랜치에서 수정 전 실패와 수정 뒤 통과 확인\n수정은 별도 브랜치와 PR로 올렸고 아직 main에는 반영하지 않음\n배운 점: 문자열로 저장한 숫자는 9→10, 99→100, 999→1000 같은 경계값을 먼저 시험해야 함",
-          en: "Found while reviewing an AI-agent-run re-measurement of the personal repository that load-tested request-number generation (not a production environment)\nSymptom: every registration failed (500) from the 1,001st request of the day\nCause: serial numbers were **compared as strings**, so \"999\" ranked above \"1000\"; it tried to create an existing number again, hit a conflict, and failed after using up all five retries\nThe existing tests created only three requests and fixed the number format at three digits, so this case was never covered\nWrote a **regression test first** that seeds 999 and 1000 and expects 1001 next; on the fix branch, confirmed it failed before the fix and passed after\nThe fix is on a separate branch and pull request and has not been merged into main yet\nLesson: numbers stored as strings need boundary tests such as 9→10, 99→100, and 999→1000 first",
+          en: "Found while reviewing a re-measurement of the personal repository that load-tested request-number generation (not a production environment)\nSymptom: every registration failed (500) from the 1,001st request of the day\nCause: serial numbers were **compared as strings**, so \"999\" ranked above \"1000\"; it tried to create an existing number again, hit a conflict, and failed after using up all five retries\nThe existing tests created only three requests and fixed the number format at three digits, so this case was never covered\nWrote a **regression test first** that seeds 999 and 1000 and expects 1001 next; on the fix branch, confirmed it failed before the fix and passed after\nThe fix is on a separate branch and pull request and has not been merged into main yet\nLesson: numbers stored as strings need boundary tests such as 9→10, 99→100, and 999→1000 first",
         },
       },
       {
@@ -1623,7 +1623,7 @@ export const portfolioProjects = [
       en: "Mar 28, 2026 (Qualifier Day 1, 4 hours)",
     },
     category: {
-      ko: "KRAFTON AI R&D Hackathon Round 1 / 개인 참가",
+      ko: "KRAFTON AI R&D 해커톤 예선 / 개인 참가",
       en: "KRAFTON AI R&D Hackathon Round 1 / Individual",
     },
     title: {
@@ -2565,7 +2565,7 @@ export const portfolioProjects = [
       },
     },
     team: {
-      ko: "팀 프로젝트(팀 저장소 커밋 작성자 5명)",
+      ko: "5명 팀 프로젝트",
       en: "Team project (5 commit authors in the team repository)",
     },
     role: {
@@ -3484,7 +3484,7 @@ export const portfolioProjects = [
     slug: "ops-sentinel",
     featured: false,
     status: "completed",
-    sortDate: "2026.08.09",
+    sortDate: "2026-08-09",
     stack: ["Java 21", "Spring Boot", "JPA", "PostgreSQL", "Docker Compose", "JaCoCo"],
     period: {
       ko: "2026.08.08 - 2026.08.09(재측정 2026.09.28)",
@@ -3611,7 +3611,7 @@ export const portfolioProjects = [
     slug: "rerun",
     featured: false,
     status: "completed",
-    sortDate: "2026.09.15",
+    sortDate: "2026-09-15",
     stack: ["Next.js", "TypeScript", "zod", "Playwright", "Vercel"],
     period: {
       ko: "2026.09(재측정 2026.09.28)",
@@ -3623,7 +3623,7 @@ export const portfolioProjects = [
     },
     title: {
       ko: "RE:RUN | 깨진 업무 자동화를 진단하고 승인 뒤 실패 단계만 다시 돌리는 데모",
-      en: "RE:RUN | A Demo That Diagnoses a Broken Workflow and Reruns Only the Failed Step After Approval, Re-measured for Whether It Really Fixes Itself",
+      en: "RE:RUN | A Demo That Diagnoses a Broken Workflow and Reruns Only the Failed Step After Approval",
     },
     summary: {
       ko: "자연어로 정의한 업무 자동화가 예외 입력에서 깨지면 AI가 진단과 수정안을 내고, 사람이 승인하면 실패한 단계만 다시 돌리는 데모입니다. 나중에 \"정말 스스로 고치는가\"를 사전에 정한 25회로 다시 측정해 보니 **힌트가 있으면 18/25(72%), 힌트를 빼면 0/25**였고, 이 한계를 README에 적었습니다.",
@@ -3659,8 +3659,8 @@ export const portfolioProjects = [
       en: "Solo | Choosing the entry, six principles and acceptance criteria, submission, deployment and video, post-submission re-measurement (n=25 pre-registered)",
     },
     team: {
-      ko: "개인 출품(저장소 커밋 작성자 1명)",
-      en: "Solo entry (one commit author in the repository)",
+      ko: "개인 출품",
+      en: "Solo entry",
     },
     tags: {
       ko: ["워크플로 자동화", "사람 승인", "재측정", "한계 기록"],
@@ -3731,7 +3731,7 @@ export const portfolioProjects = [
     slug: "ax-first-step",
     featured: false,
     status: "completed",
-    sortDate: "2026.09.22",
+    sortDate: "2026-09-22",
     stack: ["Python", "LangChain", "Gradio", "Pydantic", "Render"],
     period: {
       ko: "2026.09(재측정 2026.09.28)",
@@ -3753,7 +3753,7 @@ export const portfolioProjects = [
       what: { ko: "교육 자료로 근거가 붙은 복습 문제를 만드는 개인 시제품(SKALA LangChain 과제와 같은 주제, 과제 제출물과는 별개)", en: "A personal prototype that builds grounded review questions from training material (same topic as a SKALA LangChain assignment, separate from the submitted assignment)" },
       pain: { ko: "생성된 문제의 정답이 한 위치에 몰려 있어 풀지 않고도 맞힐 수 있는 상태", en: "Generated answers clustered in one position, so questions could be guessed without being solved" },
       solution: { ko: "보기 셔플과 근거 인용, 근거가 없으면 답을 유보하는 검증 게이트", en: "Option shuffling, source citation, and a verification gate that withholds answers without a source" },
-      how: { ko: "셔플 전 원출력 72문항의 정답 위치를 세고 셔플 후 다시 측정, 채점 뒤 답을 바꿀 수 있는 취약점은 아무것도 검사하지 않아 늘 통과하던 회귀 테스트를 찾아 잠금", en: "Counted answer positions across 72 raw questions before shuffling and measured again after; for a flaw that let answers change after grading, found a vacuously true regression test and locked it down" },
+      how: { ko: "셔플 전 원출력 72문항의 정답 위치를 세고 셔플 후 다시 측정, 채점 뒤 답을 바꿀 수 있는 취약점은 아무것도 검사하지 않아 늘 통과하던 회귀 테스트를 찾아 잠금", en: "Counted answer positions across 72 raw questions before shuffling and measured again after; for a flaw that let answers change after grading, found a regression test that checked nothing and always passed, and locked it down" },
       effect: { ko: "한 위치 최대 62.5%에서 29.2%로, 세 문항이 같은 위치인 세트 13/24에서 0/24로. 단위 테스트 60개 통과, 커버리지 83%", en: "Largest single position from 62.5% to 29.2%; sets with all three answers in the same position from 13/24 to 0/24. 60 unit tests passing, 83% coverage" },
     },
     context: {
@@ -3770,8 +3770,8 @@ export const portfolioProjects = [
         en: "Even with good citations, a skewed answer position defeats the purpose of review\nWhen a number improves, also check whether other cases got worse",
       },
       solution: {
-        ko: "보기를 섞어 한 위치 최대 **29.2%**, 같은 위치 세트 **0/24**로 낮춤\n모순 사례에서 상충을 알린 비율이 임시 수정으로 4/10에서 10/10이 됐지만 다른 사례를 악화시켜 되돌림\n채점 뒤 답을 바꿀 수 있던 취약점을 찾고, 공허하게 참이던 회귀 테스트를 고쳐 잠금",
-        en: "Shuffled the options: largest single position down to **29.2%**, same-position sets down to **0/24**\nA temporary fix raised the conflict-notice rate on contradictory cases from 4/10 to 10/10, but it made other cases worse, so I reverted it\nFound a flaw that let answers change after grading, and fixed a vacuously true regression test to lock it",
+        ko: "보기를 섞어 한 위치 최대 **29.2%**, 같은 위치 세트 **0/24**로 낮춤\n모순 사례에서 상충을 알린 비율이 임시 수정으로 4/10에서 10/10이 됐지만 다른 사례를 악화시켜 되돌림\n채점 뒤 답을 바꿀 수 있던 취약점을 찾고, 아무것도 검사하지 않아 늘 통과하던 회귀 테스트를 고쳐 잠금",
+        en: "Shuffled the options: largest single position down to **29.2%**, same-position sets down to **0/24**\nA temporary fix raised the conflict-notice rate on contradictory cases from 4/10 to 10/10, but it made other cases worse, so I reverted it\nFound a flaw that let answers change after grading, and fixed a regression test that checked nothing and always passed to lock it",
       },
     },
     team: {
@@ -3797,7 +3797,7 @@ export const portfolioProjects = [
         "Measured the answer-position bias and fixed it with shuffling: largest position from **62.5% to 29.2%**, same-position sets from 13/24 to 0/24",
         "24/24 generations passed the schema; citation presence rate 1.0",
         "Reverted a fix that raised conflict notices from 4/10 to 10/10 because other cases got worse",
-        "Closed a flaw that allowed answers to change after grading and fixed a vacuously true regression test; 60 unit tests passing with 83% coverage",
+        "Closed a flaw that allowed answers to change after grading and fixed a regression test that checked nothing and always passed; 60 unit tests passing with 83% coverage",
       ],
     },
     proof: {
@@ -3847,7 +3847,7 @@ export const portfolioProjects = [
       en: [
         "How did you notice the answer-position bias, and is 29.2% after shuffling good enough?",
         "What was your criterion for reverting the fix that went from 4/10 to 10/10?",
-        "What did the vacuously true regression test look like, and how did you fix it?",
+        "What did the always-passing regression test look like, and how did you fix it?",
       ],
     },
     links: {
@@ -3858,7 +3858,7 @@ export const portfolioProjects = [
     slug: "skala-toxicity",
     featured: false,
     status: "completed",
-    sortDate: "2026.10.02",
+    sortDate: "2026-10-02",
     stack: ["RandomForest", "scikit-learn"],
     period: {
       ko: "2026.10.02",
@@ -3878,9 +3878,9 @@ export const portfolioProjects = [
     },
     brief: {
       what: { ko: "분자 구조 데이터로 독성 여부를 분류하는 하루 개인 경연(SKALA 4기, 119명)", en: "A one-day individual competition classifying toxicity from molecular-structure data (SKALA Cohort 4, 119 participants)" },
-      pain: { ko: "CSV가 분자량 순으로 정렬돼 있어 섞지 않고 나누면 검증 점수가 왜곡됨(F1 0.817에서 0.750)", en: "The CSV was sorted by molecular weight, so splitting without shuffling distorted validation (F1 0.817 vs 0.750)" },
+      pain: { ko: "CSV가 분자량 순으로 정렬돼 있어 섞지 않고 나누면 검증 점수가 왜곡됨(F1 0.817에서 0.750, 앞선 1조 팀 분석에서 확인)", en: "The CSV was sorted by molecular weight, so splitting without shuffling distorted validation (F1 0.817 vs 0.750)" },
       solution: { ko: "RandomForest 기준에서 특성 확장과 여러 모델 섞기, 판정 기준 0.40, 분할 seed 평균, 파생변수로 단계별 개선", en: "Step-by-step improvement from a RandomForest baseline: feature expansion and blending, a 0.40 decision threshold, split-seed averaging, and a derived feature" },
-      how: { ko: "제출마다 바꾼 것을 리더보드로 확인하고, 친유성과 염기성 질소를 곱한 파생변수 추가", en: "Checked each submission's change on the leaderboard, adding a CAD-derived feature that multiplies lipophilicity by basic nitrogen" },
+      how: { ko: "제출마다 바꾼 것을 리더보드로 확인하고, 친유성과 염기성 질소를 곱한 파생변수 추가", en: "Checked each submission's change on the leaderboard, adding a derived feature that multiplies lipophilicity by basic nitrogen" },
       effect: { ko: "최고 F1 0.8456, 119명 중 17위, 2반 5위, 2위 점수와 0.0041 차이", en: "Best F1 0.8456, 17th of 119, 5th in class 2, 0.0041 behind the second-place score" },
     },
     context: {
@@ -3897,8 +3897,8 @@ export const portfolioProjects = [
         en: "Confirmed that 84.2% of the competition data existed in a public source\nDecided that an easy way to raise the score is off the table if it conflicts with the notice and my rule",
       },
       solution: {
-        ko: "RandomForest 기준(0.8220)에서 특성 확장과 블렌드, 판정 기준 0.40, 분할 seed 평균 순으로 개선\n친유성과 염기성 질소를 곱한 파생변수로 4차 제출 **0.8456**\n제출 5회: 0.8220, 0.8410, 0.8422, 0.8456, 0.8447",
-        en: "Improved from a RandomForest baseline (0.8220) through feature expansion and blending, a 0.40 threshold, and split-seed averaging\nA CAD-derived feature multiplying lipophilicity by basic nitrogen gave **0.8456** on the 4th submission\nFive submissions: 0.8220, 0.8410, 0.8422, 0.8456, 0.8447",
+        ko: "RandomForest 기준(0.8220)에서 특성 확장과 여러 모델 섞기, 판정 기준 0.40, 분할 seed 평균 순으로 개선\n친유성과 염기성 질소를 곱한 파생변수로 4차 제출 **0.8456**\n제출 5회: 0.8220, 0.8410, 0.8422, 0.8456, 0.8447",
+        en: "Improved from a RandomForest baseline (0.8220) through feature expansion and blending, a 0.40 threshold, and split-seed averaging\nA derived feature multiplying lipophilicity by basic nitrogen gave **0.8456** on the 4th submission\nFive submissions: 0.8220, 0.8410, 0.8422, 0.8456, 0.8447",
       },
     },
     team: {
@@ -3923,7 +3923,7 @@ export const portfolioProjects = [
       en: [
         "Raised F1 from 0.8220 to **0.8456** over five submissions: 17th of 119, 5th in class 2",
         "Found that the CSV was sorted by molecular weight, so an unshuffled split dropped F1 from 0.817 to 0.750, and fixed validation",
-        "Set the best score with a CAD-derived feature multiplying lipophilicity by basic nitrogen",
+        "Set the best score with a derived feature multiplying lipophilicity by basic nitrogen",
         "Confirmed 84.2% of the data was in a public source but, per the notice and my rule, did not look up answers",
       ],
     },
@@ -3973,7 +3973,7 @@ export const portfolioProjects = [
     slug: "skala-aiops",
     featured: false,
     status: "completed",
-    sortDate: "2026.10.07",
+    sortDate: "2026-10-07",
     stack: ["FastAPI", "MLflow"],
     period: {
       ko: "2026.10",
@@ -4032,7 +4032,7 @@ export const portfolioProjects = [
       ko: [
         "로그에는 승격, 응답은 그대로였던 조용한 실패를 재현하고 원인을 승격 때 비우지 않은 서빙 캐시로 좁힘",
         "서버 재시작 없이 **production-v6에서 v7로** 응답 전환 확인, 승격 확인 기준을 응답 버전으로 변경",
-        "개인 과제에서 품질 게이트 통과 RMSE 2.03(baseline 3.88) 기록, 서브노트 58쪽 제출",
+        "개인 과제에서 품질 게이트 통과 RMSE 2.03(기준 모델 3.88) 기록, 서브노트 58쪽 제출",
         "조별 과제 MotiSense(5명) 팀 결과: 고장 탐지율(Recall)이 기본 모델 A 0에서 재보정만 한 B 0.80, 재학습과 재보정을 함께 한 C 0.84, 오경보는 B 1.2건과 C 3.8건",
       ],
       en: [
@@ -4053,7 +4053,7 @@ export const portfolioProjects = [
       {
         value: "2.03",
         label: {
-          ko: "품질 게이트 통과 RMSE(baseline 3.88)",
+          ko: "품질 게이트 통과 RMSE(기준 모델 3.88)",
           en: "Quality-gate RMSE (baseline 3.88)",
         },
       },
@@ -4088,7 +4088,7 @@ export const portfolioProjects = [
     slug: "skala-copyright-rag",
     featured: false,
     status: "completed",
-    sortDate: "2026.09.30",
+    sortDate: "2026-09-30",
     stack: ["RAG", "RAGAS", "OpenAI API", "Google Colab"],
     period: {
       ko: "2026.09(2026.09.30 제출)",
@@ -4099,17 +4099,17 @@ export const portfolioProjects = [
       en: "SKALA Cohort 4 Copyright RAG Capstone Lab / Individual lab",
     },
     title: {
-      ko: "Copyright RAG 종합실습 | 정답지를 직접 만들어 재고, 원인을 하나씩 바꿔 Hit@3를 0.42에서 0.75로",
+      ko: "Copyright RAG 종합실습 | 정답지를 직접 만들어 측정하고, 원인을 하나씩 바꿔 Hit@3를 0.42에서 0.75로",
       en: "Copyright RAG Capstone Lab | Building My Own Answer Key and Changing One Cause at a Time, Hit@3 from 0.42 to 0.75",
     },
     summary: {
-      ko: "법을 모르는 사람이 평소 말로 물어도 맞는 판례를 찾는지, 정답지를 직접 만들어 재고 원인을 하나씩 바꿔 가며 확인한 개인 RAG 실습입니다. 같은 12문항 기준 **Hit@3 0.42에서 0.75**, Faithfulness 0.784에서 0.909로 올랐고, 같은 문항으로 고치고 다시 잰 값이라는 한계를 함께 적었습니다.",
+      ko: "법을 모르는 사람이 평소 말로 물어도 맞는 판례를 찾는지, 정답지를 직접 만들어 측정하고 원인을 하나씩 바꿔 가며 확인한 개인 RAG 실습입니다. 같은 12문항 기준 **Hit@3 0.42에서 0.75**, Faithfulness 0.784에서 0.909로 올랐고, 같은 문항으로 고치고 다시 잰 값이라는 한계를 함께 적었습니다.",
       en: "An individual RAG lab checking whether a person with no legal background, asking in everyday words, still gets the right precedent, using an answer key I built and changing one cause at a time. On the same 12 questions, **Hit@3 rose from 0.42 to 0.75** and Faithfulness from 0.784 to 0.909, and I noted that these were re-measured on the same questions I tuned against.",
     },
     brief: {
       what: { ko: "저작권 판례를 평소 말로 묻는 질문에 맞게 찾아 답하는 RAG, SKALA 4기 개인 종합실습(Colab 노트북 71셀)", en: "A RAG that finds copyright precedents for questions asked in everyday words; SKALA Cohort 4 individual capstone lab (71-cell Colab notebook)" },
       pain: { ko: "법률 용어를 모르는 사람의 질문이 판례 표현과 달라 맞는 문서를 못 찾음", en: "Questions from people without legal vocabulary differ from the wording of precedents, so the right documents are missed" },
-      solution: { ko: "직접 만든 정답지로 검색과 생성을 따로 재고, 한 번에 하나씩 바꾸는 실험 순서", en: "Measure retrieval and generation separately against my own answer key, changing one thing at a time" },
+      solution: { ko: "직접 만든 정답지로 검색과 생성을 따로 측정하고, 한 번에 하나씩 바꾸는 실험 순서", en: "Measure retrieval and generation separately against my own answer key, changing one thing at a time" },
       how: { ko: "생성과 판정을 분리하고, 프롬프트 예시가 다른 문항을 오염시키는지 확인", en: "Separated generation from judging, and checked whether a prompt example contaminated other questions" },
       effect: { ko: "같은 12문항 기준 Hit@3 0.42에서 0.75, MRR@3 0.38에서 0.67, 질문당 토큰 2,149에서 6,167(약 2.9배)", en: "On the same 12 questions: Hit@3 0.42 to 0.75, MRR@3 0.38 to 0.67, tokens per question 2,149 to 6,167 (about 2.9x)" },
     },
@@ -4119,7 +4119,7 @@ export const portfolioProjects = [
     },
     story: {
       problem: {
-        ko: "평소 말로 한 질문이 판례 표현과 달라 Baseline Hit@3 0.42\n1차에서 검수자가 12문항을 전부 통과시켜 재시도가 0회, 검수 단계가 장식이 됨",
+        ko: "평소 말로 한 질문이 판례 표현과 달라 기준 모델 Hit@3 0.42\n1차에서 검수자가 12문항을 전부 통과시켜 재시도가 0회, 검수 단계가 장식이 됨",
         en: "Everyday questions differ from precedent wording, so the baseline Hit@3 was 0.42\nIn the first pass the reviewer passed all 12 questions with zero retries, so the review step was only decoration",
       },
       insight: {
@@ -4153,7 +4153,7 @@ export const portfolioProjects = [
       ],
       en: [
         "On the same 12 questions, **Hit@3 from 0.42 to 0.75** and MRR@3 from 0.38 to 0.67",
-        "RAGAS Faithfulness from 0.784 to 0.909; groundedness from 1.58 to 1.83",
+        "RAGAS Faithfulness (how far answers rest on the retrieved documents) from 0.784 to 0.909",
         "After the reviewer passed all 12 in the first run, separated generation from judging",
         "Re-checked the source and corrected my own answer key where the model was right",
         "Recorded the cost as well: tokens per question from 2,149 to 6,167 (about 2.9x)",
@@ -4173,14 +4173,14 @@ export const portfolioProjects = [
       {
         value: "0.42 → 0.75",
         label: {
-          ko: "Hit@3(같은 12문항, Baseline 대비)",
+          ko: "Hit@3(같은 12문항, 기준 모델 대비)",
           en: "Hit@3 (same 12 questions, vs baseline)",
         },
       },
       {
         value: "0.909",
         label: {
-          ko: "RAGAS Faithfulness(Baseline 0.784)",
+          ko: "RAGAS Faithfulness(기준 모델 0.784)",
           en: "RAGAS Faithfulness (baseline 0.784)",
         },
       },
