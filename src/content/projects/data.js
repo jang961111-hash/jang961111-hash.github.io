@@ -3783,6 +3783,17 @@ export const portfolioProjects = [
     status: "completed",
     sortDate: "2026-09-22",
     stack: ["Python", "LangChain", "Gradio", "Pydantic", "Render"],
+    // 공개 데모(ax-first-step.onrender.com) 첫 화면, 2026.11.30 캡처. 병헌 님 결정으로 화면 그대로 사용.
+    heroImage: "/projects/ax-first-step/landing.webp",
+    screenshots: [
+      {
+        src: "/projects/ax-first-step/landing.webp",
+        alt: {
+          ko: "데모 첫 화면(2026.11.30 캡처). 화면에 적힌 대로 SKALA 교육생이 학습 목적으로 만든 교육용 가상 데모이며 SK AX의 공식 서비스나 내부 교육자료가 아님",
+          en: "Demo landing screen (captured Nov 30, 2026). As stated on the screen, this is a mock demo built by a SKALA trainee for learning, not an official SK AX service or internal training material",
+        },
+      },
+    ],
     period: {
       ko: "2026.09(재측정 2026.09.28)",
       en: "Sep 2026 (re-measured Sep 28, 2026)",
