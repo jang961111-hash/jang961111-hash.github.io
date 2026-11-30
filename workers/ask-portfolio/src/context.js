@@ -125,7 +125,7 @@ export const PORTFOLIO_CONTEXT = `
 - AIOps 서브노트: 로그에는 승격, 응답은 그대로였던 조용한 실패를 재현하고 확인 기준을 응답 버전으로 바꿈 (SKALA 4기 AIOps 과목, 2026.10, 개인 서브노트 58쪽과 5명 조별 과제)
   재학습 뒤 로그에는 v2 승격이 찍혔는데 예측 응답은 이전 버전 그대로이고 에러도 없던 문제를 재현했습니다. 서빙 캐시를 고친 뒤 서버 재시작 없이 production-v6에서 v7로 응답이 바뀌는 것을 확인했습니다. 품질 게이트 통과 RMSE 2.03(baseline 3.88). 조별 과제 MotiSense에서는 기획 초안, 강의 정리, 교수 데모 수집을 맡았습니다. 기술: FastAPI, MLflow. 상세: /projects/skala-aiops/
 - Copyright RAG 종합실습: 정답지를 직접 만들어 측정하고 원인을 하나씩 바꿔 Hit@3를 0.42에서 0.75로 (SKALA 4기, 2026.09.30 제출, 개인 실습)
-  법을 모르는 사람이 평소 말로 물어도 맞는 저작권 판례를 찾는지 확인한 RAG 실습입니다. 같은 12문항 기준 Hit@3 0.42에서 0.75, Faithfulness 0.784에서 0.909로 올랐지만 질문당 토큰은 약 2.9배가 됐습니다. 같은 문항으로 고치고 다시 잰 값이라는 한계가 있습니다. 기술: RAG, RAGAS, OpenAI API, Google Colab. 상세: /projects/skala-copyright-rag/
+  법을 모르는 사람이 평소 말로 물어도 맞는 저작권 판례를 찾는지 확인한 RAG 실습입니다. 같은 12문항 기준 Hit@3 0.42에서 0.75, Faithfulness 0.784에서 0.909, 근거성(0~2점) 1.58에서 1.83으로 올랐지만 질문당 토큰은 약 2.9배가 됐습니다. 같은 문항으로 고치고 다시 잰 값이라는 한계가 있습니다. 기술: RAG, RAGAS, OpenAI API, Google Colab. 상세: /projects/skala-copyright-rag/
 `;
 
 export const SYSTEM_PROMPT = `You are "Ask my portfolio", a friendly assistant embedded in Jang Byeong Heon's portfolio site. Answer questions about his projects, skills, and experience using ONLY the context below.

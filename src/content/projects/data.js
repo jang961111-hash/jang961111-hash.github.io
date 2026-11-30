@@ -3910,6 +3910,17 @@ export const portfolioProjects = [
     status: "completed",
     sortDate: "2026-10-02",
     stack: ["RandomForest", "scikit-learn"],
+    // 앞선 1조 팀 분석 단계에서 본인이 만든 EDA 그림(작업 폴더 outputs/eda, 11/30).
+    heroImage: "/projects/skala-toxicity/row-order.webp",
+    screenshots: [
+      {
+        src: "/projects/skala-toxicity/row-order.webp",
+        alt: {
+          ko: "분할 함정의 근거: CSV 행 순서가 분자량 순(왼쪽)이라 섞지 않고 나누면 구간마다 분포가 달라짐(앞선 팀 분석 단계의 그림)",
+          en: "Evidence for the split trap: CSV rows are ordered by molecular weight (left), so an unshuffled split gives each block a different distribution (from the earlier team analysis)",
+        },
+      },
+    ],
     period: {
       ko: "2026.10.02",
       en: "Oct 2, 2026",
@@ -4025,6 +4036,24 @@ export const portfolioProjects = [
     status: "completed",
     sortDate: "2026-10-07",
     stack: ["FastAPI", "MLflow"],
+    // 개인 서브노트의 실제 캡처와 그림(AIOps_1006/evidence, 11/30). 그림은 같은 날 14:26의 v7에서 v8 전환 장면.
+    heroImage: "/projects/skala-aiops/version-switch.webp",
+    screenshots: [
+      {
+        src: "/projects/skala-aiops/version-switch.webp",
+        alt: {
+          ko: "수정 뒤 확인: 재학습 승격 직후 캐시를 비우고, 서버 재시작 없이 예측 응답의 버전이 바뀜. 로그 13:57 줄이 본문의 v6에서 v7 전환이고, 캡처는 이어진 14:26의 v7에서 v8 전환",
+          en: "After the fix: the cache is cleared right after promotion and the response version changes without a restart. The 13:57 log line is the v6-to-v7 switch in the text; the capture shows the following v7-to-v8 switch at 14:26",
+        },
+      },
+      {
+        src: "/projects/skala-aiops/t3-cache-sequence.webp",
+        alt: {
+          ko: "원인과 수정: 수정 전에는 승격 뒤에도 서빙 캐시가 이전 모델로 응답, 수정 후에는 승격 때 캐시를 비워 다음 요청에서 새 버전 로드",
+          en: "Cause and fix: before, the serving cache kept answering with the old model after promotion; after, the cache is cleared on promotion so the next request loads the new version",
+        },
+      },
+    ],
     period: {
       ko: "2026.10",
       en: "Oct 2026",
@@ -4196,14 +4225,14 @@ export const portfolioProjects = [
     highlights: {
       ko: [
         "같은 12문항 기준 **Hit@3 0.42에서 0.75**, MRR@3 0.38에서 0.67",
-        "RAGAS Faithfulness(답이 찾은 문서에 근거하는 정도) 0.784에서 0.909",
+        "RAGAS Faithfulness(답이 찾은 문서에 근거하는 정도) 0.784에서 0.909, 근거성(0~2점) 1.58에서 1.83",
         "검수자가 12문항을 전부 통과시킨 1차 결과를 보고 생성과 판정을 분리",
         "모델이 맞고 내 정답지가 틀린 문항을 원문으로 다시 확인해 정정",
         "비용도 함께 기록: 질문당 토큰 2,149에서 6,167(약 2.9배)",
       ],
       en: [
         "On the same 12 questions, **Hit@3 from 0.42 to 0.75** and MRR@3 from 0.38 to 0.67",
-        "RAGAS Faithfulness (how far answers rest on the retrieved documents) from 0.784 to 0.909",
+        "RAGAS Faithfulness (how far answers rest on the retrieved documents) from 0.784 to 0.909; groundedness (0 to 2) from 1.58 to 1.83",
         "After the reviewer passed all 12 in the first run, separated generation from judging",
         "Re-checked the source and corrected my own answer key where the model was right",
         "Recorded the cost as well: tokens per question from 2,149 to 6,167 (about 2.9x)",
@@ -4242,7 +4271,41 @@ export const portfolioProjects = [
         },
       },
     ],
-    sections: [],
+    sections: [
+      {
+        id: "before-after",
+        title: {
+          ko: "기준 모델과 최종 설정 비교",
+          en: "Baseline vs. Final Setup",
+        },
+        body: {
+          ko: "같은 12문항으로 고치고 다시 잰 값이라 처음 보는 문항에서의 성능은 아님\n좋아진 지표와 함께 늘어난 비용(토큰)도 같이 적음",
+          en: "Re-measured on the same 12 questions I tuned against, so this is not performance on unseen questions\nThe added cost (tokens) is listed next to the gains",
+        },
+        table: {
+          ko: {
+            columns: ["지표", "기준 모델", "최종 설정"],
+            rows: [
+              ["Hit@3(꼭 나와야 할 판례가 상위 3개 안에)", "0.42", "0.75"],
+              ["MRR@3(정답 판례의 순위)", "0.38", "0.67"],
+              ["RAGAS Faithfulness", "0.784", "0.909"],
+              ["근거성(0~2점)", "1.58", "1.83"],
+              ["질문당 토큰", "2,149", "6,167(약 2.9배)"],
+            ],
+          },
+          en: {
+            columns: ["Metric", "Baseline", "Final setup"],
+            rows: [
+              ["Hit@3 (a must-have precedent in the top 3)", "0.42", "0.75"],
+              ["MRR@3 (rank of the right precedent)", "0.38", "0.67"],
+              ["RAGAS Faithfulness", "0.784", "0.909"],
+              ["Groundedness (0 to 2)", "1.58", "1.83"],
+              ["Tokens per question", "2,149", "6,167 (about 2.9x)"],
+            ],
+          },
+        },
+      },
+    ],
     artifacts: {
       ko: ["개인 Colab 노트북(71셀)", "직접 만든 평가용 정답지"],
       en: ["Individual Colab notebook (71 cells)", "Self-built evaluation answer key"],
