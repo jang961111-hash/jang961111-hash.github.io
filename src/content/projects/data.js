@@ -3784,7 +3784,7 @@ export const portfolioProjects = [
     sortDate: "2026-09-22",
     stack: ["Python", "LangChain", "Gradio", "Pydantic", "Render"],
     // 공개 데모(ax-first-step.onrender.com) 첫 화면, 2026.11.30 캡처. 병헌 님 결정으로 화면 그대로 사용.
-    heroImage: "/projects/ax-first-step/landing.webp",
+    cardImage: "/projects/ax-first-step/landing.webp",
     screenshots: [
       {
         src: "/projects/ax-first-step/landing.webp",
@@ -3922,7 +3922,7 @@ export const portfolioProjects = [
     sortDate: "2026-10-02",
     stack: ["RandomForest", "scikit-learn"],
     // 앞선 1조 팀 분석 단계에서 본인이 만든 EDA 그림(작업 폴더 outputs/eda, 11/30).
-    heroImage: "/projects/skala-toxicity/row-order.webp",
+    cardImage: "/projects/skala-toxicity/row-order.webp",
     screenshots: [
       {
         src: "/projects/skala-toxicity/row-order.webp",
