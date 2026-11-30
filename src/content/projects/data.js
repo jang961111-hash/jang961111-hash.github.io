@@ -1499,13 +1499,6 @@ export const portfolioProjects = [
     },
     metrics: [
       {
-        value: { ko: "최우수상", en: "Top Excellence Award" },
-        label: {
-          ko: "Life AX 부문(개인 수상)",
-          en: "Top Excellence Award, Life AX (individual)",
-        },
-      },
-      {
         value: { ko: "제약 6개", en: "6 constraints" },
         label: {
           ko: "프롬프트 1,563자, 5단계 진행",
@@ -1649,8 +1642,8 @@ export const portfolioProjects = [
       effect: { ko: "4,096쌍 전수 검증 정확도 100%\n한계: 고정 프로토콜 200에폭이 아닌 20에폭 실측, 결과는 본선 미진출", en: "100% accuracy on exhaustive 4,096-pair check\nLimit: measured at 20 epochs, not the fixed 200-epoch protocol; did not advance to the finals" },
     },
     context: {
-      ko: "검증된 것과 안 된 것을 나눠 적은 제출 패키지(코드, 체크포인트, 리포트, 재현 명령)\n구현과 교차 검토에는 생성형 AI를 함께 씀",
-      en: "A submission package (code, checkpoints, report, reproduction commands) that separates verified from unverified items\nGenerative AI was used alongside for implementation and cross-review",
+      ko: "검증된 것과 안 된 것을 나눠 적은 제출 패키지(코드, 체크포인트, 리포트, 재현 명령)",
+      en: "A submission package (code, checkpoints, report, reproduction commands) that separates verified from unverified items",
     },
     story: {
       problem: {
@@ -1671,8 +1664,8 @@ export const portfolioProjects = [
       en: "Solo entry (recruitment-linked hackathon qualifier)",
     },
     role: {
-      ko: "개인 참가 | 문제 분석, 해법 방향 결정, 검증 범위 판단, 리포트 검토와 제출. 구현과 교차 검토에는 생성형 AI를 함께 씀",
-      en: "Solo | Problem analysis, solution direction, deciding the verification scope, reviewing and submitting the report; generative AI used alongside for implementation and cross-review",
+      ko: "개인 참가 | 문제 분석, 해법 방향 결정, 검증 범위 판단, 리포트 검토와 제출",
+      en: "Solo | Problem analysis, solution direction, deciding the verification scope, reviewing and submitting the report",
     },
     tags: {
       ko: ["Transformer", "파라미터 최소화", "검증 설계", "AI R&D"],
@@ -2052,27 +2045,6 @@ export const portfolioProjects = [
       ],
     },
     metrics: [
-      {
-        value: "Selected",
-        label: {
-          ko: "Oregon UAS Accelerator 특별 트랙 선정",
-          en: "Oregon UAS Accelerator special track",
-        },
-      },
-      {
-        value: "1 : N",
-        label: {
-          ko: "1인 오퍼레이터 다중 자산 통제 설계",
-          en: "Single-operator multi-asset control",
-        },
-      },
-      {
-        value: "Live",
-        label: {
-          ko: "실물 UGV, VTOL 연동 시연",
-          en: "Demo with real UGV & VTOL",
-        },
-      },
     ],
     caseStudy: {
       title: {
@@ -2221,8 +2193,8 @@ export const portfolioProjects = [
       en: "Solo hackathon entry",
     },
     role: {
-      ko: "1인 기획과 제작 | 문제 정의, 참가 흐름과 화면 설계, Genspark OpenClaw로 구현과 수정, 임시 배포",
-      en: "Solo planning and building | Problem framing, participation flow and screens, building and revising with Genspark OpenClaw, temporary deployment",
+      ko: "1인 기획과 제작 | 문제 정의, 참가 흐름과 화면 설계, 수정 방향 결정과 검수, 임시 배포",
+      en: "Solo planning and building | Problem framing, participation flow and screens, deciding revisions and reviewing the result, temporary deployment",
     },
     tags: {
       ko: ["Genspark OpenClaw", "Next.js", "Prototype", "PWA"],
@@ -2260,13 +2232,6 @@ export const portfolioProjects = [
         label: {
           ko: "행사 당일 제출(13:30 시작)",
           en: "Submitted on the event day (started 13:30)",
-        },
-      },
-      {
-        value: "SSE",
-        label: {
-          ko: "호스트와 참가자 화면 실시간 갱신",
-          en: "Real-time host and participant screens",
         },
       },
       {
@@ -2638,20 +2603,6 @@ export const portfolioProjects = [
       ],
     },
     metrics: [
-      {
-        value: "Git-Flow",
-        label: {
-          ko: "협업 프로세스 구조화",
-          en: "Structured Workflow",
-        },
-      },
-      {
-        value: "시연자",
-        label: {
-          ko: "최종 발표 시연 담당",
-          en: "Final demo presenter",
-        },
-      },
     ],
     artifacts: {
       ko: ["기획안과 시나리오", "와이어프레임", "기획 발표 자료와 대본", "시연 시나리오 문서"],
@@ -3371,10 +3322,6 @@ export const portfolioProjects = [
       docs: "/projects/promtree/promtree-final-presentation.pptx",
     },
     seo: {
-      title: {
-        ko: "Promtree | AI 노하우를 만들고 판매하는 플랫폼",
-        en: "Promtree | Marketplace for Executable AI Know-how",
-      },
       description: {
         ko: "SSAFY 14기 자율 프로젝트로 진행한 AI 노하우 기반 워크플로우 마켓플레이스 Promtree의 개발 및 최종발표 회고",
         en: "A final presentation retrospective for Promtree, an AI know-how based workflow marketplace built during SSAFY 14th autonomous project.",
@@ -3549,7 +3496,7 @@ export const portfolioProjects = [
     },
     title: {
       ko: "Ops Sentinel | 동시 요청에서 쏟아지던 500을 락 안의 외부 AI 호출에서 찾아 구조로 수정",
-      en: "Ops Sentinel | Tracing a Flood of 500s Under Concurrent Requests to an External AI Call Inside a Lock, and Fixing the Structure",
+      en: "Ops Sentinel | Fixing 500s Caused by an AI Call Inside a Lock",
     },
     summary: {
       ko: "가상 인프라 지표를 감시하다 이상을 감지하면 사건을 만들고 조치를 기록하는 API입니다. 판단은 규칙 엔진이 하고 LLM은 사후 설명만 맡깁니다. 같은 리소스에 동시 요청 150건씩 3회를 보냈을 때 500이 360건 나던 구조를 고쳐 **450건 전부 201**로 바꿨습니다.",
@@ -3569,7 +3516,7 @@ export const portfolioProjects = [
     story: {
       problem: {
         ko: "같은 리소스에 동시 요청 150건씩 3회를 보내면 201 36건, 409 54건, **500 360건**\np95 응답 시간 30.11초",
-        en: "Sending 3 rounds of 150 concurrent requests to the same resource gave 36 x 201, 54 x 409 and **360 x 500**\np95 response time was 30.11 s",
+        en: "Sending 3 rounds of 150 concurrent requests to the same resource returned 201 for 36, 409 for 54 and **500 for 360**\np95 response time was 30.11 s",
       },
       insight: {
         ko: "외부 AI 호출이 비관적 락을 쥔 트랜잭션 안에 있어, 호출이 끝날 때까지 락과 커넥션이 묶여 있었음\n풀을 늘리면 증상은 줄어도 구조는 그대로라는 가설",
@@ -3621,7 +3568,7 @@ export const portfolioProjects = [
         value: "450/450",
         label: {
           ko: "수정 후 동시 요청 201 응답(수정 전 500 360건)",
-          en: "201 responses after the fix (360 x 500 before)",
+          en: "201 responses after the fix (360 returned 500 before)",
         },
       },
       {

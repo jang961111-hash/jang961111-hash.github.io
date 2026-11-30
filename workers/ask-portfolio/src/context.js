@@ -74,7 +74,7 @@ export const PORTFOLIO_CONTEXT = `
   프롬프트 원문은 비공개로 두고 슬롯 값만 입력해 실행하는 구조(팀 설계). 팀은 초기 사용자를 모으기 위해 최종 발표에서 '모든 기능 무료화'를 1년 차 유입 전략으로 제시했고, 유료 결제는 없었습니다.
   기술: Next.js, FastAPI, PostgreSQL. GitHub: https://github.com/jang961111-hash/0407 상세: /projects/ssafy-startup-track/
 - GenWing Live: 행사 참가자의 첫 대화를 돕는 네트워킹 웹앱 (Genspark Meetup Seoul 해커톤, 2026.05.16, 13:30 시작 17:00 제출, 1인 참가)
-  역할: 1인 기획과 제작. 문제 정의, 참가 흐름과 화면 설계, Genspark OpenClaw로 구현과 수정, 임시 배포.
+  역할: 1인 기획과 제작. 문제 정의, 참가 흐름과 화면 설계, 수정 방향 결정과 검수, 임시 배포.
   참가자 카드, '이 사람은 누구일까요' 퀴즈, Wing Match(관심사 겹침 매칭), 공통 관심사를 넣은 아이스브레이커 문장으로 첫 대화를 유도합니다. 매칭은 관심사 겹침 점수로 계산하는 규칙 방식입니다. SSE로 호스트와 참가자 화면을 실시간 갱신하고 30초 자동 데모가 있습니다. 수상 기록은 없고, 대화 부담이 줄었는지는 측정하지 않았습니다.
   GitHub: https://github.com/jang961111-hash/genwing-live 상세: /projects/genwing-live/
 - MultiplierBoard: 6비트 이진 곱셈을 하는 작은 트랜스포머 설계 (KRAFTON AI R&D 해커톤 예선, 2026.03.28, 예선 4시간, 개인 참가)

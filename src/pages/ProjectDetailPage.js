@@ -230,7 +230,7 @@ const ProjectDetailPage = ({ project, lang, pager }) => {
 
         {keyMetrics.length > 0 && (
           <Block label={copy.keyMetrics}>
-            <dl className="detail-metrics">
+            <dl className={`detail-metrics detail-metrics--n${keyMetrics.length}`}>
               {keyMetrics.map((metric) => (
                 <div className="detail-metric" key={metric.label} data-reveal ref={revealRef}>
                   <dt className="mono">{metric.value}</dt>
@@ -326,7 +326,7 @@ const ProjectDetailPage = ({ project, lang, pager }) => {
 
         {project.screenshots?.length > 0 && (
           <Block label={copy.screens}>
-            <div className="detail-gallery">
+            <div className={`detail-gallery${project.screenshots.length % 3 !== 0 && project.screenshots.length <= 4 ? " detail-gallery--two" : ""}`}>
               {project.screenshots.map((shot) => (
                 <div key={shot.src} data-reveal ref={revealRef}>
                   <ImageFrame src={shot.src} alt={shot.alt ?? ""} caption={shot.alt} />

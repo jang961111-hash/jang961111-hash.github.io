@@ -89,7 +89,7 @@ describe("App routing flows", () => {
     });
     await waitFor(() => {
       expect(document.title).toBe(
-        "DailyLog | AI-Driven Reflection & Decision Support | Jang Byeong Heon"
+        "DailyLog | Jang Byeong Heon"
       );
     });
 

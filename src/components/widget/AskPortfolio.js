@@ -34,6 +34,22 @@ const AskPortfolio = () => {
   const [loading, setLoading] = useState(false);
   const bodyRef = useRef(null);
   const inputRef = useRef(null);
+  // 휴대폰에서 버튼이 본문 줄 끝과 칩을 계속 가려서, 스크롤하는 동안만 잠깐 숨긴다(꼬투리 1회차 V09).
+  const [scrolling, setScrolling] = useState(false);
+
+  useEffect(() => {
+    let timer;
+    const onScroll = () => {
+      setScrolling(true);
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => setScrolling(false), 700);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.clearTimeout(timer);
+    };
+  }, []);
 
   useEffect(() => {
     if (bodyRef.current) {
@@ -90,7 +106,7 @@ const AskPortfolio = () => {
   const suggestions = [t("ask.suggestion1"), t("ask.suggestion2")];
 
   return (
-    <div className="ask-widget">
+    <div className={`ask-widget${scrolling && !open ? " is-scrolling" : ""}`}>
       {open && (
         <div className="ask-panel structural-card" role="dialog" aria-label={t("ask.title")}>
           <div className="ask-panel-head">

@@ -172,6 +172,15 @@
   border-left: 1px solid var(--line-strong);
 }
 
+/* 카드가 1, 2개면 빈 칸이 남지 않게 그 수만큼 나눈다(꼬투리 1회차 V04). */
+.detail-metrics--n1 {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.detail-metrics--n2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .detail-metric {
   display: flex;
   flex-direction: column;
@@ -463,6 +472,11 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px 10px;
+}
+
+/* 2장, 4장이면 3열에서 마지막 줄이 한 장만 남거나 비어서 2열로 둔다(꼬투리 1회차 V14). */
+.detail-gallery--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 /* Media and links */

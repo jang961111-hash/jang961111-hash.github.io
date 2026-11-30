@@ -57,11 +57,12 @@ export const buildProjectMetadata = (lang, project) => {
     htmlLang: baseMetadata.htmlLang,
     locale: baseMetadata.locale,
     path: getProjectPath(lang, project.slug),
+    // 탭과 메신저 미리보기에서 잘리지 않게 부제는 빼고 이름만 둔다(꼬투리 1회차 V07).
     title:
       project.seo?.title ??
-      (lang === "en"
-        ? `${project.title} | Jang Byeong Heon`
-        : `${project.title} | Portfolio`),
+      `${stripEmphasis(project.title).split(" | ")[0]} | ${
+        lang === "en" ? "Jang Byeong Heon" : "장병헌 포트폴리오"
+      }`,
     description: project.seo?.description ?? stripEmphasis(project.summary),
     keywords: project.seo?.keywords ?? baseMetadata.keywords,
   };

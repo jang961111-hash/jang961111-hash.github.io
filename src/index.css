@@ -559,3 +559,14 @@ main:focus {
 :lang(ko) .hero-meta {
   color: var(--w2);
 }
+
+/* 휴대폰에서 가장 작은 글자가 11px대로 떨어지던 라벨을 12.5px 이상으로(꼬투리 1회차 V15). */
+:lang(ko) .card-fact dt {
+  font-size: 0.8rem;
+  letter-spacing: 0.01em;
+}
+
+:lang(en) .card-meta,
+:lang(en) .card-fact dt {
+  font-size: 0.78rem;
+}

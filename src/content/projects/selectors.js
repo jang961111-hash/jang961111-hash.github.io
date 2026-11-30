@@ -61,10 +61,16 @@ export const getSupportingGroups = () => {
   const supporting = getOrderedProjects().filter(
     (project) => !coreSlugSet.has(project.slug)
   );
-  const byTrailing = (list) => [
-    ...list.filter((project) => !trailingSlugs.has(project.slug)),
-    ...list.filter((project) => trailingSlugs.has(project.slug)),
-  ];
+  // 이미지 없는 카드가 묶음 첫 줄에 몰리면 이미지가 안 뜬 것처럼 보여 묶음 뒤로 보낸다(꼬투리 1회차 V01).
+  const hasImage = (project) => Boolean(project.cardImage ?? project.heroImage);
+  const byTrailing = (list) => {
+    const lead = list.filter((project) => !trailingSlugs.has(project.slug));
+    return [
+      ...lead.filter(hasImage),
+      ...lead.filter((project) => !hasImage(project)),
+      ...list.filter((project) => trailingSlugs.has(project.slug)),
+    ];
+  };
 
   return [
     {

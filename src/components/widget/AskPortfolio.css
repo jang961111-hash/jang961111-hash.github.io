@@ -235,6 +235,19 @@
     right: 16px;
     bottom: 76px;
   }
+
+  .ask-widget.is-scrolling .ask-fab {
+    opacity: 0;
+    transform: translateY(12px);
+    pointer-events: none;
+  }
+
+  .ask-fab {
+    transition:
+      transform 180ms ease,
+      opacity 180ms ease,
+      background-color 180ms ease;
+  }
 }
 
 @media print {
