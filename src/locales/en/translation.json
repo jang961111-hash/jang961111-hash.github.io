@@ -39,7 +39,7 @@
     },
     "viewProjects": "See Flagship Work",
     "getInTouch": "Contact Me",
-    "downloadResume": "Portfolio PDF",
+    "downloadResume": "Portfolio PDF (6.9MB)",
     "downloadResumeAria": "Download portfolio PDF",
     "visualCaption": "A live service: Ansim-Ieum",
     "visualAlt": "Three screens of the Ansim-Ieum service",
@@ -482,7 +482,7 @@
     "github": "View GitHub",
     "linkedin": "LinkedIn",
     "email": "Send Email",
-    "resume": "View Portfolio PDF",
+    "resume": "View Portfolio PDF (6.9MB)",
     "footerBuilt": "AI service development and planning portfolio",
     "footerDesigned": "Built with React."
   },

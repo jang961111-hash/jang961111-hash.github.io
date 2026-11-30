@@ -31,6 +31,7 @@ const mimeTypes = {
   '.woff2': 'font/woff2',
 };
 
+// PDF를 다시 뽑으면 용량이 바뀐다. 버튼 문구의 용량 표기(locales ko, en의 hero.downloadResume, contact.resume)도 같이 고칠 것.
 const pdfTargets = [
   { route: '/', output: 'portfolio_ko.pdf' },
   { route: '/en', output: 'portfolio_en.pdf' },

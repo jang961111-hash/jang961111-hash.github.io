@@ -39,7 +39,7 @@
     },
     "viewProjects": "대표 프로젝트 보기",
     "getInTouch": "연락하기",
-    "downloadResume": "포트폴리오 PDF",
+    "downloadResume": "포트폴리오 PDF(8.0MB)",
     "downloadResumeAria": "포트폴리오 PDF 다운로드",
     "visualCaption": "운영 중인 서비스, 안심이음",
     "visualAlt": "안심이음 서비스 화면 세 장",
@@ -482,7 +482,7 @@
     "github": "GitHub 보기",
     "linkedin": "LinkedIn",
     "email": "이메일 보내기",
-    "resume": "포트폴리오 PDF 보기",
+    "resume": "포트폴리오 PDF 보기(8.0MB)",
     "footerBuilt": "AI 서비스 개발과 기획 포트폴리오",
     "footerDesigned": "React로 만들었습니다."
   },

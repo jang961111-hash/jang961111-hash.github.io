@@ -2101,8 +2101,8 @@ export const portfolioProjects = [
         en: "Proposal Deck",
       },
       presentationLabel: {
-        ko: "기획서 PDF 보기",
-        en: "View proposal (PDF)",
+        ko: "기획서 보기(PDF, 16MB)",
+        en: "View proposal (PDF, 16MB)",
       },
     },
     screenshots: [
