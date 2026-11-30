@@ -697,3 +697,21 @@ a.detail-pager-cell:hover {
     overflow-wrap: anywhere;
   }
 }
+
+/* 휴대폰에서 분류 칩이 꺾일 때 둘째 줄에 낱말 하나만 남지 않게 두 줄 길이를 고르게(꼬투리 2회차 V2-05). */
+.detail-category span {
+  text-wrap: balance;
+  word-break: keep-all;
+}
+
+/* 2열 사진 묶음은 비율이 다른 사진이 나란히 놓여 빈칸과 캡션 높이가 엇갈려서, 같은 틀(16:10)에 담는다(꼬투리 2회차 V2-07). */
+.detail-gallery--two .detail-figure-frame {
+  aspect-ratio: 16 / 10 !important;
+  background: var(--surface-2, var(--bg));
+}
+
+.detail-gallery--two .detail-figure-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}

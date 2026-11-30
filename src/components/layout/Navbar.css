@@ -71,6 +71,15 @@
    phones it would push the theme and menu buttons out of the bar, so the
    monogram stands alone there. */
 @media (max-width: 420px) {
+  /* 영어판 상세로 바로 들어온 사람도 누구 페이지인지 알게 글자를 줄여 남긴다(꼬투리 2회차 V2-03). */
+  :lang(en) .nav-brand-name {
+    font-size: 0.8rem;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 360px) {
   :lang(en) .nav-brand-name {
     display: none;
   }

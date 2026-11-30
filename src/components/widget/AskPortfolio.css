@@ -236,6 +236,7 @@
     bottom: 76px;
   }
 
+  .ask-widget.is-above-fold .ask-fab,
   .ask-widget.is-scrolling .ask-fab {
     opacity: 0;
     transform: translateY(12px);

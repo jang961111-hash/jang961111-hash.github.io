@@ -209,13 +209,8 @@ const Projects = () => {
               data-reveal
               ref={revealRef}
             >
-              {image ? (
-                <CardImage src={image} />
-              ) : (
-                <div className="card-hatch hatch" aria-hidden="true">
-                  <span className="mono">{number}</span>
-                </div>
-              )}
+              {/* 이미지 없는 카드는 빗금 칸을 두지 않고 글자만 있는 낮은 카드로(꼬투리 2회차 V2-02). */}
+              {image ? <CardImage src={image} /> : null}
               <CardText project={project} copy={copy} index={number} />
             </article>
           );

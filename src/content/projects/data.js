@@ -1094,8 +1094,8 @@ export const portfolioProjects = [
     highlights: {
       ko: [
         "팀원이 진행한 현직자 통화 인터뷰에서 처음 세운 **가설 두 개가 틀린 것** 확인",
-        "'증명은 에이전트가, 판단은 사람이' 원칙, **AI 결과는 근거로만**, 승인과 거절은 안전관리자로 설계",
-        "외부 전송 차단 기본값, 외부 AI 공급자는 명시 허용 시에만 기동, **온프레미스 전제를 코드로 강제**",
+        "'증명은 에이전트가, 판단은 사람이' 원칙, **AI 결과는 근거로만**, 승인과 거절은 안전관리자가",
+        "외부 전송 차단 기본값, 외부 AI는 명시 허용 시에만 기동, **온프레미스 전제를 코드로 강제**",
         "OpenAPI 명세, DBML ERD, 41장 발표자료로 **설계부터 발표까지 3일 안에** 정리",
         "기각된 가설은 발표자료에 일부러 남기고, 승인 시간 단축 같은 효과 수치는 **실측이 없어 미기재**",
       ],
@@ -1152,7 +1152,7 @@ export const portfolioProjects = [
         en: "For accountable decisions like safety approval, AI gathers evidence and the judgment stays with people",
       },
       content: {
-        ko: "부품 교체 승인은 사고가 나면 **책임이 따르는 결정**\nAI는 규격, 법령, 안전서류 검토 근거 정리까지, 승인과 거절(사유 기재)은 안전관리자\n현직자 통화 인터뷰(팀원 진행)에서 처음 세운 가설 두 개가 틀린 것으로 확인, 발표자료에 유지\n외부 클라우드 LLM을 못 쓰는 협력사라 외부 전송 차단 기본값, 외부 AI 공급자는 명시 허용 시만 기동\n승인 시간 단축 같은 효과 수치는 실측이 없어 미기재",
+        ko: "부품 교체 승인은 사고 때 **책임이 따르는 결정**\nAI는 규격, 법령, 안전서류 검토 근거 정리까지, 승인과 거절(사유 기재)은 안전관리자\n현직자 통화 인터뷰(팀원 진행)에서 처음 세운 가설 두 개가 틀린 것으로 확인, 발표자료에 유지\n외부 클라우드 LLM을 못 쓰는 협력사라 외부 전송 차단 기본값, 외부 AI 공급자는 명시 허용 시만 기동\n승인 시간 단축 같은 효과 수치는 실측이 없어 미기재",
         en: "Approving a part replacement is a **decision someone is accountable for** if something goes wrong\nAI packages spec, regulatory, and safety-document review as evidence; the safety manager approves, or rejects with a reason\nPractitioner phone interview (conducted by a teammate) showed two initial hypotheses were wrong; kept in the deck\nPartner companies cannot use external cloud LLMs, so egress is blocked by default and an external AI provider starts only when explicitly allowed\nEffect numbers such as approval-time reduction not reported, since never measured",
       },
     },
@@ -1453,7 +1453,7 @@ export const portfolioProjects = [
     },
     story: {
       problem: {
-        ko: "어머니가 경고 문자 사진을 보내며 무시해도 되는지 질문\n제가 답하기까지 47분의 공백, 그동안 어머니는 그 화면을 혼자 보고 계셨던 상황\n저는 어머니를 지켜드린 것이 아니라 어머니의 판단을 대신하던 상태\n대신하는 동안 어머니에게는 **아무것도 남지 않은** 결과",
+        ko: "어머니가 경고 문자 사진을 보내며 무시해도 되는지 질문\n제가 답하기까지 47분의 공백, 그동안 어머니는 그 화면을 혼자 보고 계셨던 상황\n저는 어머니를 지켜드린 것이 아니라 어머니의 판단을 대신하던 상태\n대신하는 동안 어머니에게는 **아무것도 남지 않음**",
         en: "My mother sent a photo of a warning text and asked whether she could ignore it\n47 minutes passed before I replied; she looked at that screen alone the whole time\nI had not been protecting her; I had been making her judgments for her\nAs a result, while I did that, **nothing was left** for her",
       },
       insight: {
@@ -2019,7 +2019,7 @@ export const portfolioProjects = [
     highlights: {
       ko: [
         "자산 1대당 조종사 1명의 선형 인력 구조를 **'1인 오퍼레이터 + AI 코파일럿'** 통제 구조로 재설계",
-        "긴급 요청을 생명 직결도 → 시간 민감도 → 임무 파급효과 순으로 정렬하는 **AI 트리아지 큐** 기획",
+        "긴급 요청을 생명 직결도 → 시간 민감도 → 임무 파급효과 순으로 세우는 **AI 트리아지 큐** 기획",
         "'전진 5초' 같은 자연어 명령을 **실제 제어 시퀀스로 변환**하는 지휘 UX 설계",
         "24시간 개발에서 실물 UGV, VTOL 연동 시연을 위해 **콘솔 프론트엔드**, 공개 랜딩 페이지, 시연 시나리오를 맡아 완성",
         "Oregon UAS Accelerator 특별 트랙 선정",
@@ -2202,7 +2202,7 @@ export const portfolioProjects = [
     },
     highlights: {
       ko: [
-        "13:30에 시작한 행사에서 **17:00에 프로토타입 제출**",
+        "13:30 시작 행사에서 **17:00에 프로토타입 제출**",
         "참가자 카드, 퀴즈, Wing Match로 이어지는 행사 진행 흐름 설계",
         "랜딩, 튜토리얼, **30초 자동 데모(본인 포함 8명, 7명은 가상 참가자)**를 넣음",
         "2026년 11월 저장소를 정리하며 README에 한계를 적음: 서버 메모리 저장, 아이스브레이커는 문장 틀, 공개 데모 없음",
@@ -4031,7 +4031,7 @@ export const portfolioProjects = [
     highlights: {
       ko: [
         "로그에는 승격, 응답은 그대로였던 조용한 실패를 재현하고 원인을 승격 때 비우지 않은 서빙 캐시로 좁힘",
-        "서버 재시작 없이 **production-v6에서 v7로** 응답 전환 확인, 승격 확인 기준을 응답 버전으로 변경",
+        "서버 재시작 없이 **production-v6에서 v7로** 응답 전환 확인, 승격 확인 기준은 응답 버전으로",
         "개인 과제에서 품질 게이트 통과 RMSE 2.03(기준 모델 3.88) 기록, 서브노트 58쪽 제출",
         "조별 과제 MotiSense(5명) 팀 결과: 고장 탐지율(Recall)이 기본 모델 A 0에서 재보정만 한 B 0.80, 재학습과 재보정을 함께 한 C 0.84, 오경보는 B 1.2건과 C 3.8건",
       ],

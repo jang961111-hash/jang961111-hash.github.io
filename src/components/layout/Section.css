@@ -296,16 +296,16 @@
 }
 
 /* Staggered three-column archive */
+/* 열 단위로 채우면 가로로 읽을 때 번호가 건너뛰고 한 열만 길게 비어서, 행 단위 격자로 바꿈(꼬투리 2회차 V2-01). */
 .work-grid {
-  column-count: 3;
-  column-gap: 10px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 10px;
 }
 
 .work-card {
   display: block;
-  margin-bottom: 10px;
-  break-inside: avoid;
-  -webkit-column-break-inside: avoid;
 }
 
 .work-card.has-image .card-tile {
@@ -341,7 +341,7 @@
 
 @media (max-width: 1100px) {
   .work-grid {
-    column-count: 2;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -363,7 +363,7 @@
 
 @media (max-width: 640px) {
   .work-grid {
-    column-count: 1;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .card-title-main {

@@ -36,10 +36,13 @@ const AskPortfolio = () => {
   const inputRef = useRef(null);
   // 휴대폰에서 버튼이 본문 줄 끝과 칩을 계속 가려서, 스크롤하는 동안만 잠깐 숨긴다(꼬투리 1회차 V09).
   const [scrolling, setScrolling] = useState(false);
+  // 첫 화면의 기간, 수상 칸 글자를 덮지 않게 한 화면 내린 뒤부터 보인다(꼬투리 2회차 V2-04).
+  const [pastFold, setPastFold] = useState(false);
 
   useEffect(() => {
     let timer;
     const onScroll = () => {
+      setPastFold(window.scrollY > window.innerHeight * 0.6);
       setScrolling(true);
       window.clearTimeout(timer);
       timer = window.setTimeout(() => setScrolling(false), 700);
@@ -106,7 +109,7 @@ const AskPortfolio = () => {
   const suggestions = [t("ask.suggestion1"), t("ask.suggestion2")];
 
   return (
-    <div className={`ask-widget${scrolling && !open ? " is-scrolling" : ""}`}>
+    <div className={`ask-widget${scrolling && !open ? " is-scrolling" : ""}${!pastFold && !open ? " is-above-fold" : ""}`}>
       {open && (
         <div className="ask-panel structural-card" role="dialog" aria-label={t("ask.title")}>
           <div className="ask-panel-head">
