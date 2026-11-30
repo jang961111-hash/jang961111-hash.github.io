@@ -474,7 +474,7 @@ export const portfolioProjects = [
     },
     story: {
       problem: {
-        ko: "Train 1,260건의 작은 데이터\nfold별 표준편차 0.025, 상위 앙상블 조합 사이 차이는 0.0005\n**Test 점수로 고르면 실력이 아니라 운을 고르는 조건**",
+        ko: "Train 1,260건의 작은 데이터\nfold별 표준편차 0.025, 상위 앙상블 조합 사이 차이는 0.0005\n**Test 점수로 고르면 실력 대신 운을 고르게 됨**",
         en: "A small dataset of 1,260 training rows\nFold-to-fold standard deviation of 0.025 versus a 0.0005 gap between the top ensembles\n**Selecting on test scores here means selecting luck, not skill**",
       },
       insight: {
@@ -1094,7 +1094,7 @@ export const portfolioProjects = [
     highlights: {
       ko: [
         "팀원이 진행한 현직자 통화 인터뷰에서 처음 세운 **가설 두 개가 틀린 것** 확인",
-        "'증명은 에이전트가, 판단은 사람이' 원칙, **AI 결과는 근거로만**, 승인과 거절은 안전관리자가",
+        "'증명은 에이전트가, 판단은 사람이' 원칙, **AI 결과는 근거로만**, 승인과 거절은 안전관리자 몫",
         "외부 전송 차단 기본값, 외부 AI는 명시 허용 시에만 기동, **온프레미스 전제를 코드로 강제**",
         "OpenAPI 명세, DBML ERD, 41장 발표자료로 **설계부터 발표까지 3일 안에** 정리",
         "기각된 가설은 발표자료에 일부러 남기고, 승인 시간 단축 같은 효과 수치는 **실측이 없어 미기재**",
@@ -2019,7 +2019,7 @@ export const portfolioProjects = [
     highlights: {
       ko: [
         "자산 1대당 조종사 1명의 선형 인력 구조를 **'1인 오퍼레이터 + AI 코파일럿'** 통제 구조로 재설계",
-        "긴급 요청을 생명 직결도 → 시간 민감도 → 임무 파급효과 순으로 세우는 **AI 트리아지 큐** 기획",
+        "**AI 트리아지 큐** 기획: 긴급 요청을 생명 직결도 → 시간 민감도 → 임무 파급효과 순으로 정렬",
         "'전진 5초' 같은 자연어 명령을 **실제 제어 시퀀스로 변환**하는 지휘 UX 설계",
         "24시간 개발에서 실물 UGV, VTOL 연동 시연을 위해 **콘솔 프론트엔드**, 공개 랜딩 페이지, 시연 시나리오를 맡아 완성",
         "Oregon UAS Accelerator 특별 트랙 선정",
@@ -2450,7 +2450,7 @@ export const portfolioProjects = [
       },      {
         id: "takeover",
         title: {
-          ko: "이어받아 결함을 고치고 출시 조건을 점검 (2026.11)",
+          ko: "이어받아 결함을 고치고 출시 조건을 점검(2026.11)",
           en: "Taking It Over: Fixing Defects and Checking Release Readiness (Nov 2026)",
         },
         body: {
@@ -2566,7 +2566,7 @@ export const portfolioProjects = [
     },
     team: {
       ko: "5명 팀 프로젝트",
-      en: "Team project (5 commit authors in the team repository)",
+      en: "Five-person team project",
     },
     role: {
       ko: "기획과 화면 초안 | 기획안과 시나리오, 3단계 와이어프레임(로우, 미들, 하이파이), 하이파이를 발전시킨 React 프로토타입(화면 25쪽), 기획 발표 자료와 대본, 최종 시연 | 최종 화면 코드는 팀장이 이 초안을 기준으로 다시 설계해 보완",
@@ -2939,7 +2939,7 @@ export const portfolioProjects = [
       },
       {
         label: {
-          ko: "팀 5인, 온라인 개발 3주와 오프라인 본선 3일",
+          ko: "5명 팀, 온라인 개발 3주와 오프라인 본선 3일",
           en: "Team of 5; 3 weeks online, 3-day offline finals",
         },
       },
@@ -3795,7 +3795,7 @@ export const portfolioProjects = [
       ],
       en: [
         "Measured the answer-position bias and fixed it with shuffling: largest position from **62.5% to 29.2%**, same-position sets from 13/24 to 0/24",
-        "24/24 generations passed the schema; citation presence rate 1.0",
+        "24/24 generations passed the schema; all 24 included a source citation",
         "Reverted a fix that raised conflict notices from 4/10 to 10/10 because other cases got worse",
         "Closed a flaw that allowed answers to change after grading and fixed a regression test that checked nothing and always passed; 60 unit tests passing with 83% coverage",
       ],
@@ -3878,7 +3878,7 @@ export const portfolioProjects = [
     },
     brief: {
       what: { ko: "분자 구조 데이터로 독성 여부를 분류하는 하루 개인 경연(SKALA 4기, 119명)", en: "A one-day individual competition classifying toxicity from molecular-structure data (SKALA Cohort 4, 119 participants)" },
-      pain: { ko: "CSV가 분자량 순으로 정렬돼 있어 섞지 않고 나누면 검증 점수가 왜곡됨(F1 0.817에서 0.750, 앞선 1조 팀 분석에서 확인)", en: "The CSV was sorted by molecular weight, so splitting without shuffling distorted validation (F1 0.817 vs 0.750)" },
+      pain: { ko: "CSV가 분자량 순으로 정렬돼 있어 섞지 않고 나누면 검증 점수가 왜곡됨(F1 0.817에서 0.750, 앞선 1조 팀 분석에서 확인)", en: "The CSV was sorted by molecular weight, so splitting without shuffling distorted validation (F1 0.817 vs 0.750); found earlier in my team's analysis" },
       solution: { ko: "RandomForest 기준에서 특성 확장과 여러 모델 섞기, 판정 기준 0.40, 분할 seed 평균, 파생변수로 단계별 개선", en: "Step-by-step improvement from a RandomForest baseline: feature expansion and blending, a 0.40 decision threshold, split-seed averaging, and a derived feature" },
       how: { ko: "제출마다 바꾼 것을 리더보드로 확인하고, 친유성과 염기성 질소를 곱한 파생변수 추가", en: "Checked each submission's change on the leaderboard, adding a derived feature that multiplies lipophilicity by basic nitrogen" },
       effect: { ko: "최고 F1 0.8456, 119명 중 17위, 2반 5위, 2위 점수와 0.0041 차이", en: "Best F1 0.8456, 17th of 119, 5th in class 2, 0.0041 behind the second-place score" },
@@ -3889,8 +3889,8 @@ export const portfolioProjects = [
     },
     story: {
       problem: {
-        ko: "CSV가 분자량 순이라 섞지 않고 나누면 F1이 0.817에서 0.750으로 떨어지는 함정\n검증 점수를 믿으려면 분할부터 다시 봐야 했음",
-        en: "Because the CSV was sorted by molecular weight, splitting without shuffling dropped F1 from 0.817 to 0.750\nTo trust validation scores, the split itself had to be fixed first",
+        ko: "CSV가 분자량 순이라 섞지 않고 나누면 F1이 0.817에서 0.750으로 떨어지는 함정(앞선 1조 팀 분석에서 확인)\n검증 점수를 믿으려면 분할부터 다시 봐야 했음",
+        en: "Because the CSV was sorted by molecular weight, splitting without shuffling dropped F1 from 0.817 to 0.750 (found earlier in my team's analysis)\nTo trust validation scores, the split itself had to be fixed first",
       },
       insight: {
         ko: "경연 데이터의 84.2%가 공개 원본에 있다는 것을 확인\n점수를 쉽게 올릴 길이 있어도 공지와 원칙에 맞지 않으면 쓰지 않는다는 판단",
@@ -3921,8 +3921,8 @@ export const portfolioProjects = [
         "경연 데이터의 84.2%가 공개 원본에 있음을 확인했지만 공지와 원칙에 따라 정답 조회를 쓰지 않음",
       ],
       en: [
-        "Raised F1 from 0.8220 to **0.8456** over five submissions: 17th of 119, 5th in class 2",
-        "Found that the CSV was sorted by molecular weight, so an unshuffled split dropped F1 from 0.817 to 0.750, and fixed validation",
+        "Raised F1 from 0.8220 to **0.8456** over five submissions: 17th of 119 (5th in class\u00a02)",
+        "Applied a split trap found earlier in my team's analysis (the CSV was sorted by molecular weight, so an unshuffled split dropped F1 from 0.817 to 0.750) to this competition's validation",
         "Set the best score with a derived feature multiplying lipophilicity by basic nitrogen",
         "Confirmed 84.2% of the data was in a public source but, per the notice and my rule, did not look up answers",
       ],
@@ -4031,7 +4031,7 @@ export const portfolioProjects = [
     highlights: {
       ko: [
         "로그에는 승격, 응답은 그대로였던 조용한 실패를 재현하고 원인을 승격 때 비우지 않은 서빙 캐시로 좁힘",
-        "서버 재시작 없이 **production-v6에서 v7로** 응답 전환 확인, 승격 확인 기준은 응답 버전으로",
+        "서버 재시작 없이 **production-v6에서 v7로** 응답 전환 확인, 승격 판단은 응답 버전 기준",
         "개인 과제에서 품질 게이트 통과 RMSE 2.03(기준 모델 3.88) 기록, 서브노트 58쪽 제출",
         "조별 과제 MotiSense(5명) 팀 결과: 고장 탐지율(Recall)이 기본 모델 A 0에서 재보정만 한 B 0.80, 재학습과 재보정을 함께 한 C 0.84, 오경보는 B 1.2건과 C 3.8건",
       ],

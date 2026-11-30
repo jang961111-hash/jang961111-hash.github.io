@@ -37,9 +37,10 @@ const clampRatio = (ratio) => Math.min(21 / 9, Math.max(3 / 4, ratio));
 
 const ImageFrame = ({ src, alt, eager = false, caption }) => {
   const [ratio, setRatio] = useState(16 / 10);
+  const [portrait, setPortrait] = useState(false);
 
   return (
-    <figure className="detail-figure">
+    <figure className="detail-figure" data-portrait={portrait ? "true" : undefined}>
       <div className="detail-figure-frame" style={{ aspectRatio: ratio }}>
         <img
           src={src}
@@ -50,6 +51,7 @@ const ImageFrame = ({ src, alt, eager = false, caption }) => {
           onLoad={(event) => {
             const { naturalWidth, naturalHeight } = event.currentTarget;
             if (naturalWidth && naturalHeight) {
+              setPortrait(naturalHeight > naturalWidth);
               setRatio(clampRatio(naturalWidth / naturalHeight));
             }
           }}
