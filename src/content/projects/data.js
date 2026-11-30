@@ -3655,8 +3655,12 @@ export const portfolioProjects = [
       },
     },
     role: {
-      ko: "출품작 결정, 6원칙과 수용 기준 설계, 접수와 배포와 영상, 제출 뒤 재측정(결과를 보기 전에 25회로 정해 둠)",
-      en: "Choosing the entry, six principles and acceptance criteria, submission, deployment and video, post-submission re-measurement (n=25 pre-registered)",
+      ko: "개인 | 출품작 결정, 6원칙과 수용 기준 설계, 접수와 배포와 영상, 제출 뒤 재측정(결과를 보기 전에 25회로 정해 둠)",
+      en: "Solo | Choosing the entry, six principles and acceptance criteria, submission, deployment and video, post-submission re-measurement (n=25 pre-registered)",
+    },
+    team: {
+      ko: "개인 출품(저장소 커밋 작성자 1명)",
+      en: "Solo entry (one commit author in the repository)",
     },
     tags: {
       ko: ["워크플로 자동화", "사람 승인", "재측정", "한계 기록"],
