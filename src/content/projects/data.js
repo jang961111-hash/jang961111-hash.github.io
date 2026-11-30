@@ -3486,6 +3486,31 @@ export const portfolioProjects = [
     status: "completed",
     sortDate: "2026-08-09",
     stack: ["Java 21", "Spring Boot", "JPA", "PostgreSQL", "Docker Compose", "JaCoCo"],
+    // 공개 저장소 docs/images의 실제 그림(꼬투리 루프 뒤 진행판 7번, 11/30).
+    heroImage: "/projects/ops-sentinel/architecture.webp",
+    screenshots: [
+      {
+        src: "/projects/ops-sentinel/architecture.webp",
+        alt: {
+          ko: "시스템 구조: 판단은 규칙 엔진, LLM은 사후 설명만 맡는 단계별 흐름과 감사 기록",
+          en: "System architecture: a rule engine makes the decision, the LLM only explains it afterwards, with an audit log",
+        },
+      },
+      {
+        src: "/projects/ops-sentinel/decision-flow.webp",
+        alt: {
+          ko: "판단 흐름: 지표 이상 감지에서 사건 생성, 심각도 판정, 조치 기록까지",
+          en: "Decision flow: from detecting a metric anomaly to creating an incident, grading severity and recording the action",
+        },
+      },
+      {
+        src: "/projects/ops-sentinel/concurrency-check.webp",
+        alt: {
+          ko: "초기 중복 생성 방지 확인(동시 요청 10건). 450건 재측정 결과는 위 지표 칸",
+          en: "Early duplicate-prevention check (10 concurrent requests); the 450-request re-measurement is in the metrics above",
+        },
+      },
+    ],
     period: {
       ko: "2026.08.08 - 2026.08.09(재측정 2026.09.28)",
       en: "Aug 8 - 9, 2026 (re-measured Sep 28, 2026)",
@@ -3613,6 +3638,31 @@ export const portfolioProjects = [
     status: "completed",
     sortDate: "2026-09-15",
     stack: ["Next.js", "TypeScript", "zod", "Playwright", "Vercel"],
+    // 공개 저장소 docs/evidence/screens의 실제 화면, 아래쪽 꼬리말 줄은 잘라 냄(11/30).
+    heroImage: "/projects/rerun/pipeline.webp",
+    screenshots: [
+      {
+        src: "/projects/rerun/pipeline.webp",
+        alt: {
+          ko: "업무를 한 문장으로 정의하면 4단계 워크플로우와 감사 로그가 만들어지는 첫 화면",
+          en: "Defining a task in one sentence produces a four-step workflow and an audit log",
+        },
+      },
+      {
+        src: "/projects/rerun/failure-diagnosis.webp",
+        alt: {
+          ko: "추출 단계 실패와 AI 진단, 수정안 제안(데모의 지원자 정보는 모두 가상)",
+          en: "A failed extraction step with AI diagnosis and a proposed fix (all applicant data in the demo is fictional)",
+        },
+      },
+      {
+        src: "/projects/rerun/approval-gate.webp",
+        alt: {
+          ko: "사람 승인 게이트: 승인해야만 수정안이 적용되고 실패 단계만 다시 실행(데모 데이터는 가상)",
+          en: "Human approval gate: the fix applies only after approval, and only the failed step reruns (demo data is fictional)",
+        },
+      },
+    ],
     period: {
       ko: "2026.09(재측정 2026.09.28)",
       en: "Sep 2026 (re-measured Sep 28, 2026)",
