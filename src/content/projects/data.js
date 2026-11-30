@@ -25,7 +25,7 @@ export const portfolioProjects = [
       en: "Ansim-Ieum | A Scam-Prevention Training Service Where Seniors Rehearse Scam Texts and Calls",
     },
     summary: {
-      ko: "어르신이 문자와 전화 사기를 실제로 겪기 전에 미리 연습하는 웹 서비스입니다. 의심 문자를 확인하는 기능이 함께 있고, 성능을 재는 시험용 문장 모음인 검증셋 200건(사기 100, 정상 100)에서 규칙과 AI를 함께 썼을 때 **사기 문자 100건을 모두 잡았습니다**(유효 2회 측정, 정답 표시 1인). 그 대신 정상 문자의 8.0%에 '조심' 경고가 붙었습니다.",
+      ko: "어르신이 문자와 전화 사기를 실제로 겪기 전에 미리 연습하는 웹 서비스입니다. 의심 문자를 확인하는 기능이 함께 있고, 성능을 재는 시험용 문장 모음인 검증셋 200건(사기 100, 정상 100)에서 규칙과 AI를 함께 썼을 때 **사기 문자 100건을 모두 잡았습니다**(유효 2회 측정, 정답 표시 1명). 그 대신 정상 문자의 8.0%에 '조심' 경고가 붙었습니다.",
       en: "A web service where seniors practice handling scam texts and calls before they meet a real one, with a companion feature for checking suspicious texts. On a 200-item validation set, a set of test texts used to measure performance (100 scam, 100 normal), rules plus AI **caught all 100 scam texts** (two valid runs, labels by one person). In exchange, 8.0% of normal texts received a 'caution' warning.",
     },
     brief: {
@@ -33,7 +33,7 @@ export const portfolioProjects = [
       pain: { ko: "낯선 문자와 전화 앞에서 어르신이 혼자 판단해야 하는 시간", en: "Seniors having to judge alone when an unfamiliar text or call arrives" },
       solution: { ko: "사기 상황을 미리 겪는 3단계 훈련(사례 20개)과 의심 문자 확인 기능", en: "Three-step rehearsal of scam situations (20 cases) plus a suspicious-text check" },
       how: { ko: "규칙이 먼저 판별하고 AI는 위험 등급 상향만 가능, 3초 안에 답 없으면 규칙 결과로 응답", en: "Rules judge first; AI can only raise the risk level, and the rule result is returned if the AI does not answer within 3 seconds" },
-      effect: { ko: "검증셋 200건(2026.11.16 내부 측정)에서 사기 문자 100건 중 놓친 것 0건(유효 2회, 정답 표시 1인, 일부 문장은 규칙 수정 때 본 적 있음), 정상 문자 8.0%에 조심 경고\n어르신 20명 1회 실증(목표 50명 2회에는 미달), 만족도 미측정", en: "0 of 100 scam texts missed on a 200-item validation set (internal measurement, Nov 16, 2026; two valid runs, labels by one person; some sentences seen while editing the rules); 8.0% of normal texts got a caution warning\nOne field session with 20 seniors (below the goal of 50 seniors over 2 sessions); satisfaction not measured" },
+      effect: { ko: "검증셋 200건(2026.11.16 내부 측정)에서 사기 문자 100건 중 놓친 것 0건(유효 2회, 정답 표시 1명, 일부 문장은 규칙 수정 때 본 적 있음), 정상 문자 8.0%에 조심 경고\n어르신 20명 1회 실증(목표 50명 2회에는 미달), 만족도 미측정", en: "0 of 100 scam texts missed on a 200-item validation set (internal measurement, Nov 16, 2026; two valid runs, labels by one person; some sentences seen while editing the rules); 8.0% of normal texts got a caution warning\nOne field session with 20 seniors (below the goal of 50 seniors over 2 sessions); satisfaction not measured" },
     },
     context: {
       ko: "SKT 「모두의 Promp.T」 수상작에서 이어진 과제\n국립광주과학관 2026 마이AI랩 「AI-이음 프로젝트」 개인 응모 선정\n2026년 9월 29일 수행협약 체결\n11월 13일 광주 북구 임동의 한 기관에서 현장 실증\n11월 16일 최종결과보고 제출, 성과발표 평가는 11월 25일",
@@ -1047,7 +1047,7 @@ export const portfolioProjects = [
       en: "An on-premise approval workflow for semiconductor fab part replacements: AI agents review spec compatibility, applicable regulations, and safety documents and attach the evidence, while the safety manager makes the approval decision.",
     },
     notice: {
-      ko: "아래 화면, 기술 스택, 수치는 팀 작업과 병행해 만든 **개인 저장소 기준**입니다. 5인 팀 공식 저장소는 Java와 Spring Boot로 구현했습니다.",
+      ko: "아래 화면, 기술 스택, 수치는 팀 작업과 병행해 만든 **개인 저장소 기준**입니다. 5명 팀 공식 저장소는 Java와 Spring Boot로 구현했습니다.",
       en: "The screens, stack, and numbers below come from **my personal repository**, built alongside the team work. The five-person team's official repository uses Java and Spring Boot.",
     },
     cardResult: {
@@ -1055,14 +1055,14 @@ export const portfolioProjects = [
       en: "Design to presentation in three days; 72 live E2E checks passed in my personal repository",
     },
     brief: {
-      what: { ko: "반도체 fab 부품 교체 승인을 돕는 온프레미스 AI 에이전트, SKALA 4기 5인 팀 3일 미니 프로젝트", en: "On-premise AI agent for semiconductor fab part-replacement approval; SKALA Cohort 4 five-person, three-day mini-project" },
+      what: { ko: "반도체 fab 부품 교체 승인을 돕는 온프레미스 AI 에이전트, SKALA 4기 5명 팀 3일 미니 프로젝트", en: "On-premise AI agent for semiconductor fab part-replacement approval; SKALA Cohort 4 five-person, three-day mini-project" },
       pain: { ko: "규격, 법령, 안전 승인 정보가 흩어져 있고 협력사는 외부 클라우드 LLM 사용 불가", en: "Spec, regulation, and safety information is scattered, and partner sites cannot use external cloud LLMs" },
       solution: { ko: "AI 에이전트가 근거를 모으고 승인과 거절은 안전관리자가 정하는 승인 워크플로우", en: "Approval workflow where AI agents gather evidence and the safety manager approves or rejects" },
       how: { ko: "개인 저장소에서 외부 전송 차단을 기본값으로 두고 외부 AI 공급자는 명시 허용 시에만 기동하도록 설계", en: "In my personal repository, designed egress to be blocked by default, with an external AI provider starting only when explicitly allowed" },
       effect: { ko: "기대 효과: 흩어진 근거를 한 흐름에서 검토(승인 시간 단축은 실측이 없어 미기재)", en: "Expected: evidence reviewed in one flow (approval-time reduction not reported, as never measured)" },
     },
     context: {
-      ko: "SKALA(SK AI Leader Academy) 4기 AI 웹 서비스 설계 미니 프로젝트\n5인 팀이 3일 동안 기획, 설계, 구현, 발표까지 진행\n**외부 클라우드 LLM을 쓸 수 없는** 협력사 환경을 전제로 설계",
+      ko: "SKALA(SK AI Leader Academy) 4기 AI 웹 서비스 설계 미니 프로젝트\n5명 팀이 3일 동안 기획, 설계, 구현, 발표까지 진행\n**외부 클라우드 LLM을 쓸 수 없는** 협력사 환경을 전제로 설계",
       en: "SKALA (SK AI Leader Academy) Cohort 4 mini-project in AI web service design\nFive-person team took planning, design, implementation, and presentation through in three days\nDesigned for partner-company sites that **cannot use external cloud LLMs**",
     },
     story: {
@@ -1080,7 +1080,7 @@ export const portfolioProjects = [
       },
     },
     team: {
-      ko: "5인 팀(SKALA 4기)",
+      ko: "5명 팀(SKALA 4기)",
       en: "Five-person team (SKALA Cohort 4)",
     },
     role: {
@@ -1164,7 +1164,7 @@ export const portfolioProjects = [
           en: "A Defect Found Under Load",
         },
         body: {
-          ko: "AI 에이전트로 돌린 개인 저장소 재측정에서, 요청 번호 발급에 부하를 건 결과를 검토하다 발견(운영 환경 아님)\n증상: 하루 1,001번째 요청부터 등록이 전부 실패(500)\n원인: 일련번호를 **문자열로 비교**해 \"999\"가 \"1000\"보다 크다고 판단, 이미 있는 번호를 다시 만들려다 충돌, 재시도 5회를 모두 소진해 실패\n기존 테스트는 3건만 만들고 번호 형식도 세 자리로 고정해 이 경우가 설계에서 빠져 있었음\n999와 1000을 심고 다음 번호가 1001인지 보는 **회귀 테스트를 먼저** 써서, 수정 브랜치에서 수정 전 실패와 수정 뒤 통과 확인\n수정은 별도 브랜치와 PR로 올렸고 아직 main에는 반영하지 않음\n배운 점: 문자열로 저장한 숫자는 9→10, 99→100, 999→1000 같은 경계값을 먼저 시험해야 함",
+          ko: "개인 저장소 재측정에서, 요청 번호 발급에 부하를 건 결과를 검토하다 발견(운영 환경 아님)\n증상: 하루 1,001번째 요청부터 등록이 전부 실패(500)\n원인: 일련번호를 **문자열로 비교**해 \"999\"가 \"1000\"보다 크다고 판단, 이미 있는 번호를 다시 만들려다 충돌, 재시도 5회를 모두 소진해 실패\n기존 테스트는 3건만 만들고 번호 형식도 세 자리로 고정해 이 경우가 설계에서 빠져 있었음\n999와 1000을 심고 다음 번호가 1001인지 보는 **회귀 테스트를 먼저** 써서, 수정 브랜치에서 수정 전 실패와 수정 뒤 통과 확인\n수정은 별도 브랜치와 PR로 올렸고 아직 main에는 반영하지 않음\n배운 점: 문자열로 저장한 숫자는 9→10, 99→100, 999→1000 같은 경계값을 먼저 시험해야 함",
           en: "Found while reviewing an AI-agent-run re-measurement of the personal repository that load-tested request-number generation (not a production environment)\nSymptom: every registration failed (500) from the 1,001st request of the day\nCause: serial numbers were **compared as strings**, so \"999\" ranked above \"1000\"; it tried to create an existing number again, hit a conflict, and failed after using up all five retries\nThe existing tests created only three requests and fixed the number format at three digits, so this case was never covered\nWrote a **regression test first** that seeds 999 and 1000 and expects 1001 next; on the fix branch, confirmed it failed before the fix and passed after\nThe fix is on a separate branch and pull request and has not been merged into main yet\nLesson: numbers stored as strings need boundary tests such as 9→10, 99→100, and 999→1000 first",
         },
       },
@@ -1226,7 +1226,7 @@ export const portfolioProjects = [
       {
         src: "/projects/argus/team-system-architecture.webp",
         alt: {
-          ko: "5인 팀 공식 구조도",
+          ko: "5명 팀 공식 구조도",
           en: "Official five-person team architecture",
         },
       },
@@ -1258,14 +1258,14 @@ export const portfolioProjects = [
       en: "An agent-commerce gateway: a buyer agent compares merchant quotes and pays on-chain, while a deterministic merchant-side policy engine verifies mandate signature, expiry, scope, cart, budget, and on-chain payment in six steps.",
     },
     brief: {
-      what: { ko: "에이전트 결제를 가맹점 쪽에서 검증하는 커머스 게이트웨이, Google x Solana 해커톤 팀 사공이(등록 2인)", en: "Commerce gateway where the merchant verifies agent payments; Team Sagong-i (two registered members), Google x Solana hackathon" },
+      what: { ko: "에이전트 결제를 가맹점 쪽에서 검증하는 커머스 게이트웨이, Google x Solana 해커톤 팀 사공이(등록 2명)", en: "Commerce gateway where the merchant verifies agent payments; Team Sagong-i (two registered members), Google x Solana hackathon" },
       pain: { ko: "에이전트가 자율 구매해도 가맹점은 이 주문을 믿어도 되는지 알 수 없음", en: "Even when agents buy on their own, merchants cannot tell whether an order can be trusted" },
       solution: { ko: "LLM 대신 결정론 정책 엔진이 6단계로 검증하는 가맹점 쪽 게이트웨이", en: "Merchant-side gateway where a deterministic policy engine, not the LLM, verifies in six steps" },
       how: { ko: "위임장 서명, 유효기간, 범위, 카트, 예산, 온체인 지불 순으로 검증, Solana devnet에서 x402 방식 결제", en: "Checks mandate signature, expiry, scope, cart, budget, then on-chain payment; x402-style payment on Solana devnet" },
       effect: { ko: "단위 11 + 통합 20 테스트 31/31 통과, 예산 초과 등 5종 차단을 테스트로 확인(devnet 데모 범위, 실제 결제 없음)", en: "11 unit + 20 integration tests passed (31/31), five attack and error types blocked in tests (devnet demo scope, no real payments)" },
     },
     context: {
-      ko: "Google x Solana AI Agentic Hackathon에 팀 사공이(402, 등록 2인)로 제출\n결제 승인을 모델 밖 결정론 코드에 두는 구조를 해커톤 범위(devnet)에서 시험",
+      ko: "Google x Solana AI Agentic Hackathon에 팀 사공이(402, 등록 2명)로 제출\n결제 승인을 모델 밖 결정론 코드에 두는 구조를 해커톤 범위(devnet)에서 시험",
       en: "Submitted to the Google x Solana AI Agentic Hackathon as Team Sagong-i (402, two registered members)\nTested, within hackathon scope (devnet), a structure that keeps payment approval in deterministic code outside the model",
     },
     story: {
@@ -1283,7 +1283,7 @@ export const portfolioProjects = [
       },
     },
     team: {
-      ko: "팀 사공이(402), 등록 2인",
+      ko: "팀 사공이(402), 등록 2명",
       en: "Team Sagong-i (402), two registered members",
     },
     role: {
@@ -1626,12 +1626,12 @@ export const portfolioProjects = [
     status: "completed",
     sortDate: "2026-03-28",
     period: {
-      ko: "2026.03.28 (예선 Day 1, 4시간)",
+      ko: "2026.03.28(예선 1일차, 4시간)",
       en: "Mar 28, 2026 (Qualifier Day 1, 4 hours)",
     },
     category: {
-      ko: "AI R&D / Hackathon",
-      en: "AI R&D / Hackathon",
+      ko: "KRAFTON AI R&D Hackathon Round 1 / 개인 참가",
+      en: "KRAFTON AI R&D Hackathon Round 1 / Individual",
     },
     title: {
       ko: "MultiplierBoard | 6비트 이진 곱셈을 하는 작은 트랜스포머 설계 (KRAFTON AI R&D 해커톤 예선)",
@@ -1817,7 +1817,7 @@ export const portfolioProjects = [
       en: "Jun 24 - 26, 2026 (3 days)",
     },
     category: {
-      ko: "SSAFY 창업캠프 / Startup",
+      ko: "SSAFY 창업캠프 / 사업 피칭",
       en: "SSAFY Startup Camp",
     },
     title: {
@@ -1829,14 +1829,14 @@ export const portfolioProjects = [
       en: "An AI question-bank, exam-builder, and auto-grading SaaS for academy instructors, pitched by Team No Problem at the SSAFY Startup Camp (Samsung and JA Korea). Selected as Best Team among startup-interest teams.",
     },
     brief: {
-      what: { ko: "학원 강사용 AI 문제은행, 시험지 생성, 자동 채점 SaaS, SSAFY 창업캠프 팀 No Problem(5인) 피칭", en: "AI question bank, exam builder, and auto-grading SaaS for academy instructors; pitched by Team No Problem (5) at SSAFY Startup Camp" },
+      what: { ko: "학원 강사용 AI 문제은행, 시험지 생성, 자동 채점 SaaS, SSAFY 창업캠프 팀 No Problem(5명) 피칭", en: "AI question bank, exam builder, and auto-grading SaaS for academy instructors; pitched by Team No Problem (5) at SSAFY Startup Camp" },
       pain: { ko: "사업 소개 덱 가정으로 강사가 주 10시간 이상을 채점과 출제에 씀", en: "By the business deck's assumption, instructors spend 10+ hours a week on grading and exam creation" },
       solution: { ko: "팀이 설계한, 등록, AI 분류, 시험지 생성, 자동 채점, 약점 분석이 이어지는 데이터 선순환 루프", en: "A team-designed data loop of registration, AI classification, exam generation, auto-grading, and weakness analytics" },
       how: { ko: "팀이 문제 촬영 후 OCR과 자동 태깅, 자연어 시험지 조립, 루브릭 채점으로 설계, 본인은 마케팅과 SEO 담당(발표 당일 SEO Q&A 맵 초안 공유)", en: "The team designed photo-to-OCR tagging, natural-language exam assembly, and rubric grading; I owned marketing and SEO (shared a draft SEO Q&A map on pitch day)" },
       effect: { ko: "창업관심팀 최우수팀 선정", en: "Selected as Best Team among startup-interest teams" },
     },
     context: {
-      ko: "팀 No Problem(5인)으로 참가, 학원 강사 팀원의 현장 페인 포인트에서 출발\n사업 소개 덱 발표로 창업관심팀 최우수팀 선정\n저는 마케팅, SEO 담당",
+      ko: "팀 No Problem(5명)으로 참가, 학원 강사 팀원의 현장 페인 포인트에서 출발\n사업 소개 덱 발표로 창업관심팀 최우수팀 선정\n저는 마케팅, SEO 담당",
       en: "Joined as Team No Problem (5 members), starting from the field pain points of an academy instructor on the team\nSelected Best Team among the startup-interest teams after pitching a business deck\nOwned marketing and SEO",
     },
     story: {
@@ -1854,7 +1854,7 @@ export const portfolioProjects = [
       },
     },
     team: {
-      ko: "팀 No Problem(5인: CEO, CTO, 학원 강사, 마케팅, 인프라)",
+      ko: "팀 No Problem(5명: CEO, CTO, 학원 강사, 마케팅, 인프라)",
       en: "Team No Problem (5: CEO, CTO, instructor, marketing, infra)",
     },
     role: {
@@ -1975,8 +1975,8 @@ export const portfolioProjects = [
       en: "Jul 3 - 5, 2026 (24-hour build)",
     },
     category: {
-      ko: "디펜스테크 해커톤(D4D APAC 서울)",
-      en: "Defense Tech / Hackathon",
+      ko: "D4D Hackathon APAC Seoul 2026 / 디펜스테크 해커톤",
+      en: "D4D Hackathon APAC Seoul 2026 / Defense tech hackathon",
     },
     title: {
       ko: "SUPPORTY | AI 코파일럿이 돕는 무인자산 작전지속지원 통제 시스템",
@@ -1987,14 +1987,14 @@ export const portfolioProjects = [
       en: "A contested-logistics control system built in the 24-hour build window of the D4D (Deploy for Defense) APAC Seoul hackathon, where a single operator commands ground (UGV) and aerial (VTOL) unmanned assets alongside an AI copilot.",
     },
     brief: {
-      what: { ko: "무인자산 작전지속지원 통제 시스템, D4D APAC 서울 해커톤 24시간 개발, 2인 팀", en: "Control system for unmanned-asset operational sustainment, built in 24 hours at D4D APAC Seoul hackathon; two-person team" },
+      what: { ko: "무인자산 작전지속지원 통제 시스템, D4D APAC 서울 해커톤 24시간 개발, 2명 팀", en: "Control system for unmanned-asset operational sustainment, built in 24 hours at D4D APAC Seoul hackathon; two-person team" },
       pain: { ko: "무인체계 운용이 자산 1대당 조종사 1명이 붙는 선형 인력 구조", en: "Unmanned operations need one pilot per asset, so staffing grows with equipment" },
       solution: { ko: "오퍼레이터 1명이 AI 코파일럿과 지상, 공중 무인자산을 함께 지휘하는 콘솔", en: "A console where one operator commands ground and aerial assets together with an AI copilot" },
       how: { ko: "자연어 명령을 제어 시퀀스로 바꾸고 AI 트리아지로 요청을 정렬, 본인은 콘솔 기획과 프론트엔드 담당", en: "Natural-language commands become control sequences and AI triage sorts requests; I handled console planning and frontend" },
       effect: { ko: "실물 UGV와 VTOL 연동 시연, Oregon UAS Accelerator 특별 트랙 선정", en: "Demo wired to a real UGV and VTOL; selected for the Oregon UAS Accelerator special track" },
     },
     context: {
-      ko: "하드웨어, 운용 리드와 2인 팀\n실물 UGV, VTOL과 라이브 오퍼레이터 콘솔을 연동해 시연\nOregon UAS Accelerator 특별 트랙 선정\nD4D 공식 쇼케이스 등재",
+      ko: "하드웨어, 운용 리드와 2명 팀\n실물 UGV, VTOL과 라이브 오퍼레이터 콘솔을 연동해 시연\nOregon UAS Accelerator 특별 트랙 선정\nD4D 공식 쇼케이스 등재",
       en: "Two-person team with a hardware and operations lead\nDemoed a live operator console wired to a real UGV and VTOL\nSelected for the Oregon UAS Accelerator special track\nListed in the official D4D showcase",
     },
     story: {
@@ -2012,7 +2012,7 @@ export const portfolioProjects = [
       },
     },
     team: {
-      ko: "SUPPORTY 2인 팀(팀장: 하드웨어, 운용 리드 / 본인: 기획, 소프트웨어)",
+      ko: "SUPPORTY 2명 팀(팀장: 하드웨어, 운용 리드 / 본인: 기획, 소프트웨어)",
       en: "SUPPORTY, two-person team (team lead: hardware & operations / me: planning & software)",
     },
     role: {
@@ -2110,7 +2110,7 @@ export const portfolioProjects = [
         "왜 전투 자동화가 아니라 작전지속지원을 서비스 범위로 선택했나요?",
         "1인 다중 자산 통제에서 오퍼레이터의 인지 과부하를 어떤 설계로 줄였나요?",
         "민간 서비스가 작전 판단을 하지 않도록 경계를 어떻게 설계했나요?",
-        "2인 팀에서 본인 몫과 팀장 몫은 각각 무엇이었나요?",
+        "2명 팀에서 본인 몫과 팀장 몫은 각각 무엇이었나요?",
         "통신 두절에 대비한 LLM 이중화에서 본인이 한 일은 무엇인가요?",
       ],
       en: [
@@ -2176,12 +2176,12 @@ export const portfolioProjects = [
     status: "completed",
     sortDate: "2026-05-16",
     period: {
-      ko: "2026.05.16 (13:30 시작, 17:00 제출)",
+      ko: "2026.05.16(13:30 시작, 17:00 제출)",
       en: "May 16, 2026 (started 13:30, submitted 17:00)",
     },
     category: {
-      ko: "Hackathon / Prototype",
-      en: "Hackathon / Prototype",
+      ko: "Genspark Meetup Seoul 해커톤 / 1인 출품",
+      en: "Genspark Meetup Seoul Hackathon / Solo entry",
     },
     title: {
       ko: "GenWing Live | 행사 참가자의 첫 대화를 돕는 네트워킹 웹앱",
@@ -2354,7 +2354,7 @@ export const portfolioProjects = [
       en: "A service that solves user retention issues by defining the problem as 'input friction' and 'broken reflection flows', using AI-driven questioning.",
     },
     brief: {
-      what: { ko: "AI 질문으로 회고와 다음 행동 추천을 돕는 서비스, SSAFY 특화 프로젝트 6인 팀(PM, 프론트엔드)", en: "Service using AI questions for reflection and next-action recommendation; SSAFY specialized project, six-person team (PM, frontend)" },
+      what: { ko: "AI 질문으로 회고와 다음 행동 추천을 돕는 서비스, SSAFY 특화 프로젝트 6명 팀(PM, 프론트엔드)", en: "Service using AI questions for reflection and next-action recommendation; SSAFY specialized project, six-person team (PM, frontend)" },
       pain: { ko: "빈 화면부터 내미는 회고 방식이라 입력 부담이 크고 기록이 한 번으로 끝남", en: "Journaling starts from a blank screen, so entry is a burden and records end after one use" },
       solution: { ko: "알맞은 때 AI가 질문하고 내일 실행할 행동 1개를 추천하는 회고 서비스", en: "A reflection service where AI asks at the right moment and recommends one action for tomorrow" },
       how: { ko: "본인은 사건, 감정, 원인 슬롯 중 빈 것만 묻는 질문 흐름과 사용자 여정 설계\n팀 서비스는 음성 입력, 벡터 검색, 추천을 결합", en: "I designed the slot-based question flow (event, emotion, cause) and user journey\nThe team service combines voice input, vector search, and recommendation" },
@@ -2383,7 +2383,7 @@ export const portfolioProjects = [
       },
     },
     team: {
-      ko: "SSAFY 특화 프로젝트 팀(6인)",
+      ko: "SSAFY 특화 프로젝트 6명 팀",
       en: "SSAFY specialized-project team (6 members)",
     },
     role: {
@@ -2788,7 +2788,7 @@ export const portfolioProjects = [
       },
     },
     team: {
-      ko: "팀 탐나아이(Tamna-Eye) 5인",
+      ko: "팀 탐나아이(Tamna-Eye) 5명",
       en: "Team Tamna-Eye (5 members)",
     },
     role: {
@@ -2918,7 +2918,7 @@ export const portfolioProjects = [
       en: "A platform where students link learning and activity data to financial value, building trust through their growth process.",
     },
     brief: {
-      what: { ko: "대학생 성장 데이터를 금융 가치와 잇는 앱, 2025 신한 해커톤 with SSAFY 팀 언더독(5인), 본선 진출, 수상 없음", en: "App linking student growth data to financial value; Team Underdog (5) at the 2025 Shinhan Hackathon with SSAFY; reached the finals, no award" },
+      what: { ko: "대학생 성장 데이터를 금융 가치와 잇는 앱, 2025 신한 해커톤 with SSAFY 팀 언더독(5명), 본선 진출, 수상 없음", en: "App linking student growth data to financial value; Team Underdog (5) at the 2025 Shinhan Hackathon with SSAFY; reached the finals, no award" },
       pain: { ko: "소득과 자산이 없는 대학생은 금융 이용이 어렵고 활동 이력은 평가에 반영되지 않음", en: "Students without income or assets struggle to use finance, and activity history is not reflected in evaluation" },
       solution: { ko: "출결, 도서관 이용, 소비 같은 비금융 데이터를 대안신용점수로 환산하는 서비스", en: "A service converting non-financial data such as attendance, library use, and spending into an alternative credit score" },
       how: { ko: "팀이 FastAPI와 React Native(Expo)로 구현(코드 커밋은 팀장이 대부분), 본인은 발표 마무리 서사를 제안하고 개발 기획서와 역할분담표를 팀 저장소에 올림", en: "The team built it with FastAPI and React Native (Expo), with most code commits by the team lead; I proposed the closing story of the pitch and uploaded the proposal and role plan to the team repo" },
@@ -2943,7 +2943,7 @@ export const portfolioProjects = [
       },
     },
     team: {
-      ko: "팀 언더독(5인), 코드 커밋은 팀장이 대부분",
+      ko: "팀 언더독(5명), 코드 커밋은 팀장이 대부분",
       en: "Team Underdog (5 members); most code commits by the team lead",
     },
     role: {
@@ -3133,7 +3133,7 @@ export const portfolioProjects = [
       en: "A marketplace that packages expert AI know-how as executable workflow products users can run immediately.",
     },
     brief: {
-      what: { ko: "AI 노하우를 실행 가능한 워크플로우 상품으로 파는 마켓플레이스, SSAFY 14기 자율 프로젝트 F107 6인 팀", en: "Marketplace selling AI know-how as executable workflow products; SSAFY Cohort 14 autonomous project, six-person team F107" },
+      what: { ko: "AI 노하우를 실행 가능한 워크플로우 상품으로 파는 마켓플레이스, SSAFY 14기 자율 프로젝트 F107 6명 팀", en: "Marketplace selling AI know-how as executable workflow products; SSAFY Cohort 14 autonomous project, six-person team F107" },
       pain: { ko: "안정적인 AI 결과물에는 노하우가 필요한데 흩어져 있고, 기존 프롬프트 마켓은 원문 노출과 복제 위험이 있음", en: "Stable AI outputs need know-how that is scattered, and existing prompt markets risk exposing and copying raw prompts" },
       solution: { ko: "템플릿 구매, 슬롯 입력, 결과 생성으로 노하우가 실행되는 워크플로우 마켓", en: "A workflow market where know-how runs through template purchase, slot input, and result generation" },
       how: { ko: "프롬프트 원문은 비공개, 슬롯 값만 입력하는 실행 구조(팀 설계)\n덱 팀원 소개상 본인 역할은 AI 모델 관련 구축과 마케팅, 기록으로 확인되는 기여는 결제 요건 조사와 시장, 경쟁사 분석", en: "Raw prompts kept private and only slot values entered (team design)\nPer the deck's team page my role was AI model integration and marketing; contributions on record are payment-requirement research and market and competitor analysis" },
@@ -3388,7 +3388,7 @@ export const portfolioProjects = [
     status: "completed",
     sortDate: "2025-12-26",
     period: {
-      ko: "2025.11 ~ 2025.12",
+      ko: "2025.11 - 2025.12",
       en: "Nov 2025 ~ Dec 2025",
     },
     category: {
@@ -3400,11 +3400,11 @@ export const portfolioProjects = [
       en: "S.A.L.E.S | AI CRM that records in-store consultations and recommends products",
     },
     summary: {
-      ko: "가전 매장 직원이 고객의 지난 상담을 기억하지 못해 설명을 처음부터 다시 하는 문제를, **상담 기록 저장과 AI 제품 추천**으로 푼 2인 팀 Django 프로젝트입니다.",
+      ko: "가전 매장 직원이 고객의 지난 상담을 기억하지 못해 설명을 처음부터 다시 하는 문제를, **상담 기록 저장과 AI 제품 추천**으로 푼 2명 팀 Django 프로젝트입니다.",
       en: "A two-person Django project that addresses in-store staff re-explaining everything because no one remembers a customer's last consultation, by **saving consultation records and recommending products with AI**.",
     },
     brief: {
-      what: { ko: "오프라인 가전 매장용 상담 CRM, SSAFY 1학기 관통 프로젝트 2인 팀(데이터 수집과 정제, 요구사항 정의서와 발표 스크립트 작성 담당)", en: "Consultation CRM for offline appliance stores; SSAFY 1st-semester integrated project, two-person team (I handled data collection and cleaning, the requirements spec and the presentation script)" },
+      what: { ko: "오프라인 가전 매장용 상담 CRM, SSAFY 1학기 관통 프로젝트 2명 팀(데이터 수집과 정제, 요구사항 정의서와 발표 스크립트 작성 담당)", en: "Consultation CRM for offline appliance stores; SSAFY 1st-semester integrated project, two-person team (I handled data collection and cleaning, the requirements spec and the presentation script)" },
       pain: { ko: "고객도 직원도 지난 상담 내용을 기억하지 못해 매번 처음부터 다시 설명하고, 추천이 직원의 감에 기대는 상황", en: "Neither customer nor staff remembers the last consultation, so explanations restart every visit and recommendations rely on staff intuition" },
       solution: { ko: "고객 검색, 상담 기록, 상담 내용 기반 제품 추천, 배송 일정 캘린더를 한 흐름으로 묶은 CRM", en: "A CRM that ties customer search, consultation records, consultation-based product recommendation and a delivery calendar into one flow" },
       how: { ko: "본인은 제품 데이터 수집(크롤링)과 정제, DB 정리, 기능 25개와 비기능 10개 요구사항 정의서, 발표 스크립트를 맡음. Django 구현과 발표는 팀장인 팀원이 맡고 시연은 함께 진행", en: "I handled product data collection (crawling), cleaning and database preparation, the requirements spec (25 functional, 10 non-functional) and the presentation script; my teammate, the team lead, did the Django implementation and the presentation, and we ran the demo together" },
@@ -3429,7 +3429,7 @@ export const portfolioProjects = [
       },
     },
     team: {
-      ko: "SSAFY 관통 프로젝트 2인 팀",
+      ko: "SSAFY 관통 프로젝트 2명 팀",
       en: "SSAFY integrated project, two-person team",
     },
     role: {
@@ -3497,7 +3497,7 @@ export const portfolioProjects = [
     },
     interviewQuestions: {
       ko: [
-        "2인 팀에서 구현은 팀원이 맡았는데, 본인이 모으고 정리한 데이터는 무엇이고 어떻게 썼나요?",
+        "2명 팀에서 구현은 팀원이 맡았는데, 본인이 모으고 정리한 데이터는 무엇이고 어떻게 썼나요?",
         "AI 추천을 OpenAI 요약과 ORM 필터 두 단계로 나눈 이유는 무엇인가요?",
         "비기능 요구사항의 '3초 이내'는 실제로 확인했나요?",
       ],
@@ -3537,10 +3537,10 @@ export const portfolioProjects = [
     slug: "ops-sentinel",
     featured: false,
     status: "completed",
-    sortDate: "2026-08-09",
+    sortDate: "2026.08.09",
     stack: ["Java 21", "Spring Boot", "JPA", "PostgreSQL", "Docker Compose", "JaCoCo"],
     period: {
-      ko: "2026.08.08 - 2026.08.09 (재측정 2026.09.28)",
+      ko: "2026.08.08 - 2026.08.09(재측정 2026.09.28)",
       en: "Aug 8 - 9, 2026 (re-measured Sep 28, 2026)",
     },
     category: {
@@ -3559,11 +3559,11 @@ export const portfolioProjects = [
       what: { ko: "인프라 지표 이상을 감지해 사건을 만들고 조치를 기록하는 백엔드 API, SKALA 4기 백엔드 최종 실습(개인)", en: "A backend API that detects metric anomalies, opens incidents and records responses; SKALA Cohort 4 backend final lab (individual)" },
       pain: { ko: "같은 리소스에 동시 요청이 몰리면 500이 대량 발생(150건 x 3회 중 500 360건, p95 30.11초)", en: "Concurrent requests on the same resource produced a flood of 500s (360 of 450 across 3 rounds of 150, p95 30.11 s)" },
       solution: { ko: "외부 AI 호출을 비관적 락을 쥔 트랜잭션 밖으로 빼 커밋 뒤 비동기로 실행", en: "Moved the external AI call out of the transaction holding a pessimistic lock, running it asynchronously after commit" },
-      how: { ko: "커넥션 풀을 60에서 10으로 되돌린 조건에서 다시 재 \"풀 증설은 증상 완화\"라는 가설을 검증", en: "Re-measured with the connection pool set back from 60 to 10 to test the hypothesis that a bigger pool only eases the symptom" },
+      how: { ko: "커넥션 풀을 60에서 10으로 되돌린 조건에서 다시 측정해 \"풀 증설은 증상 완화\"라는 가설을 검증", en: "Re-measured with the connection pool set back from 60 to 10 to test the hypothesis that a bigger pool only eases the symptom" },
       effect: { ko: "수정 후 450건 전부 201, p95 0.17초, 감사 기록 450/450", en: "After the fix all 450 returned 201, p95 0.17 s, and 450/450 audit records" },
     },
     context: {
-      ko: "SKALA 4기 백엔드 최종 실습 개인 과제(2026-08-08 22:38 ~ 08-09 07:20)\n판단은 규칙 엔진, LLM은 사후 설명만 맡긴다는 설계 원칙에서 출발\n2026-09-28에 동시성 결함을 다시 재고 수정 방향을 정함",
+      ko: "SKALA 4기 백엔드 최종 실습 개인 과제(2026.08.08 22:38 - 08.09 07:20)\n판단은 규칙 엔진, LLM은 사후 설명만 맡긴다는 설계 원칙에서 출발\n2026-09-28에 동시성 결함을 다시 재고 수정 방향을 정함",
       en: "SKALA Cohort 4 backend final lab, individual (Aug 8, 22:38 to Aug 9, 07:20, 2026)\nStarted from the design principle that a rule engine decides and the LLM only explains afterwards\nRe-measured the concurrency defect on Sep 28, 2026 and set the direction of the fix",
     },
     story: {
@@ -3576,7 +3576,7 @@ export const portfolioProjects = [
         en: "The external AI call sat inside a transaction holding a pessimistic lock, so the lock and the connection stayed held until the call returned\nHypothesis: a bigger pool eases the symptom but leaves the structure unchanged",
       },
       solution: {
-        ko: "AI 호출을 트랜잭션 커밋 뒤 비동기로 분리\n풀을 60에서 10으로 되돌린 같은 조건에서 다시 재 **450건 전부 201**, p95 0.17초 확인\n테스트를 46개에서 56개로 늘려 전부 통과",
+        ko: "AI 호출을 트랜잭션 커밋 뒤 비동기로 분리\n풀을 60에서 10으로 되돌린 같은 조건에서 다시 측정해 **450건 전부 201**, p95 0.17초 확인\n테스트를 46개에서 56개로 늘려 전부 통과",
         en: "Split the AI call out to run asynchronously after the transaction commits\nRe-measured under the same conditions with the pool set back from 60 to 10: **all 450 returned 201**, p95 0.17 s\nGrew the test suite from 46 to 56, all passing",
       },
     },
@@ -3596,7 +3596,7 @@ export const portfolioProjects = [
       ko: [
         "같은 리소스 동시 요청 150건 x 3회에서 500 360건을 **450건 전부 201**로 바꿈(p95 30.11초에서 0.17초)",
         "원인을 비관적 락을 쥔 트랜잭션 안의 외부 AI 호출로 좁히고 커밋 뒤 비동기 실행으로 분리",
-        "풀을 60에서 10으로 되돌린 조건에서 다시 재 \"풀 증설은 증상 완화\"라는 가설을 검증",
+        "풀을 60에서 10으로 되돌린 조건에서 다시 측정해 \"풀 증설은 증상 완화\"라는 가설을 검증",
         "감사 기록 450/450, 테스트 46/46에서 56/56, 라인 커버리지 80.0%와 브랜치 77.3%(JaCoCo)",
       ],
       en: [
@@ -3664,10 +3664,10 @@ export const portfolioProjects = [
     slug: "rerun",
     featured: false,
     status: "completed",
-    sortDate: "2026-09-15",
+    sortDate: "2026.09.15",
     stack: ["Next.js", "TypeScript", "zod", "Playwright", "Vercel"],
     period: {
-      ko: "2026.09 (재측정 2026.09.28)",
+      ko: "2026.09(재측정 2026.09.28)",
       en: "Sep 2026 (re-measured Sep 28, 2026)",
     },
     category: {
@@ -3675,17 +3675,17 @@ export const portfolioProjects = [
       en: "Wanted AI Championship 2026 / Submitted entry",
     },
     title: {
-      ko: "RE:RUN | 깨진 업무 자동화를 진단하고 승인 뒤 실패 단계만 다시 돌리는 데모, 스스로 고치는지 다시 재 본 기록",
+      ko: "RE:RUN | 깨진 업무 자동화를 진단하고 승인 뒤 실패 단계만 다시 돌리는 데모",
       en: "RE:RUN | A Demo That Diagnoses a Broken Workflow and Reruns Only the Failed Step After Approval, Re-measured for Whether It Really Fixes Itself",
     },
     summary: {
-      ko: "자연어로 정의한 업무 자동화가 예외 입력에서 깨지면 AI가 진단과 수정안을 내고, 사람이 승인하면 실패한 단계만 다시 돌리는 데모입니다. 나중에 \"정말 스스로 고치는가\"를 사전에 정한 25회로 다시 재 보니 **힌트가 있으면 18/25(72%), 힌트를 빼면 0/25**였고, 이 한계를 README에 적었습니다.",
+      ko: "자연어로 정의한 업무 자동화가 예외 입력에서 깨지면 AI가 진단과 수정안을 내고, 사람이 승인하면 실패한 단계만 다시 돌리는 데모입니다. 나중에 \"정말 스스로 고치는가\"를 사전에 정한 25회로 다시 측정해 보니 **힌트가 있으면 18/25(72%), 힌트를 빼면 0/25**였고, 이 한계를 README에 적었습니다.",
       en: "A demo in which, when a workflow defined in natural language breaks on an unexpected input, AI proposes a diagnosis and a fix, and after a person approves, only the failed step is rerun. Re-measuring \"does it really fix itself\" over 25 pre-registered runs gave **18/25 (72%) with a hint and 0/25 without one**, and I wrote that limit into the README.",
     },
     brief: {
       what: { ko: "업무 자동화가 예외 입력에서 깨질 때 진단, 승인, 부분 재실행으로 복구하는 데모, 원티드 AI Championship 2026 과제 제출작", en: "A demo that recovers a broken workflow through diagnosis, approval and partial rerun; an entry submitted to Wanted AI Championship 2026" },
       pain: { ko: "비개발 실무자가 만든 자동화가 예외 입력에서 조용히 깨짐", en: "Automations built by non-developer staff break silently on unexpected inputs" },
-      solution: { ko: "계약 검증 실패, 진단, 승인 게이트, 부분 재실행으로 이어지는 복구 흐름", en: "A recovery flow of contract-check failure, diagnosis, approval gate and partial rerun" },
+      solution: { ko: "입력 형식 검사(계약 검증) 실패, 진단, 승인 게이트, 부분 재실행으로 이어지는 복구 흐름", en: "A recovery flow of contract-check failure, diagnosis, approval gate and partial rerun" },
       how: { ko: "6원칙과 수용 기준을 먼저 정하고, 제출 뒤 n=25를 사전에 정해 힌트 유무로 자가수정을 다시 측정", en: "Set six principles and acceptance criteria first; after submission, pre-registered n=25 and re-measured self-repair with and without a hint" },
       effect: { ko: "힌트 있음 18/25(72%), 힌트 없음 0/25(0%). 여러 상황에 통하는 자가진단이 아니라 단일 시나리오 데모라는 한계를 README에 기록", en: "18/25 (72%) with a hint, 0/25 (0%) without. Recorded in the README that it is a single-scenario demo, not general self-diagnosis" },
     },
@@ -3703,12 +3703,12 @@ export const portfolioProjects = [
         en: "Rerun only the broken step instead of the whole flow\nBut do not apply the AI's fix directly; route it through human approval",
       },
       solution: {
-        ko: "계약 검증 실패를 잡아 진단과 수정안을 내고, 승인 게이트를 통과하면 실패 단계만 재실행\n제출 뒤 n=25를 사전에 정해 다시 재 보니 힌트 있음 18/25, **힌트 없음 0/25**\n여러 상황에 통하는 자가진단이 아니라 힌트에 기대는 단일 시나리오 데모라고 README에 적음",
+        ko: "계약 검증 실패를 잡아 진단과 수정안을 내고, 승인 게이트를 통과하면 실패 단계만 재실행\n제출 뒤 n=25를 사전에 정해 다시 측정해 보니 힌트 있음 18/25, **힌트 없음 0/25**\n여러 상황에 통하는 자가진단이 아니라 힌트에 기대는 단일 시나리오 데모라고 README에 적음",
         en: "Catch the contract-check failure, propose a diagnosis and fix, and rerun only the failed step once it passes the approval gate\nAfter submission, pre-registered n=25 and re-measured: 18/25 with a hint, **0/25 without**\nWrote in the README that it is a single-scenario demo that leans on the hint, not general self-diagnosis",
       },
     },
     role: {
-      ko: "출품작 결정, 6원칙과 수용 기준 설계, 접수와 배포와 영상, 제출 뒤 재측정(n=25 사전등록)",
+      ko: "출품작 결정, 6원칙과 수용 기준 설계, 접수와 배포와 영상, 제출 뒤 재측정(결과를 보기 전에 25회로 정해 둠)",
       en: "Choosing the entry, six principles and acceptance criteria, submission, deployment and video, post-submission re-measurement (n=25 pre-registered)",
     },
     tags: {
@@ -3754,13 +3754,6 @@ export const portfolioProjects = [
           en: "Self-repair without the hint (0%)",
         },
       },
-      {
-        value: { ko: "1,392개", en: "1,392" },
-        label: {
-          ko: "대회 최종 제출 과제 수(과제 제출자로 확인)",
-          en: "Final submissions in the contest (confirmed as a submitter)",
-        },
-      },
     ],
     sections: [],
     artifacts: {
@@ -3787,10 +3780,10 @@ export const portfolioProjects = [
     slug: "ax-first-step",
     featured: false,
     status: "completed",
-    sortDate: "2026-09-22",
+    sortDate: "2026.09.22",
     stack: ["Python", "LangChain", "Gradio", "Pydantic", "Render"],
     period: {
-      ko: "2026.09 (재측정 2026.09.28)",
+      ko: "2026.09(재측정 2026.09.28)",
       en: "Sep 2026 (re-measured Sep 28, 2026)",
     },
     category: {
@@ -3799,7 +3792,7 @@ export const portfolioProjects = [
     },
     title: {
       ko: "AX 첫걸음 | 근거가 붙은 복습 문제를 만들고, 정답이 한 자리에 몰리는 편향을 재서 바로잡은 복습 도우미",
-      en: "AX First Step | A Review Assistant That Builds Grounded Quiz Questions, and Measuring and Fixing an Answer-Position Bias",
+      en: "AX First Step | A Review Assistant That Builds Grounded Quiz Questions and Fixes the Answer-Position Bias It Measured",
     },
     summary: {
       ko: "교육 자료를 넣으면 근거가 붙은 복습 문제를 만들고, 근거가 없으면 답을 유보하는 개인 시제품입니다. 생성된 문제의 정답이 **두 번째 보기에 62.5%** 몰린 것을 재서 섞은 뒤 최대 29.2%로 낮췄고, 수치가 좋아졌지만 다른 사례를 악화시킨 수정은 되돌렸습니다.",
@@ -3809,7 +3802,7 @@ export const portfolioProjects = [
       what: { ko: "교육 자료로 근거가 붙은 복습 문제를 만드는 개인 시제품(SKALA LangChain 과제와 같은 주제, 과제 제출물과는 별개)", en: "A personal prototype that builds grounded review questions from training material (same topic as a SKALA LangChain assignment, separate from the submitted assignment)" },
       pain: { ko: "생성된 문제의 정답이 한 위치에 몰려 있어 풀지 않고도 맞힐 수 있는 상태", en: "Generated answers clustered in one position, so questions could be guessed without being solved" },
       solution: { ko: "보기 셔플과 근거 인용, 근거가 없으면 답을 유보하는 검증 게이트", en: "Option shuffling, source citation, and a verification gate that withholds answers without a source" },
-      how: { ko: "셔플 전 원출력 72문항의 정답 위치를 세고 셔플 후 다시 측정, 채점 뒤 답을 바꿀 수 있는 취약점은 공허하게 참이던 회귀 테스트를 찾아 잠금", en: "Counted answer positions across 72 raw questions before shuffling and measured again after; for a flaw that let answers change after grading, found a vacuously true regression test and locked it down" },
+      how: { ko: "셔플 전 원출력 72문항의 정답 위치를 세고 셔플 후 다시 측정, 채점 뒤 답을 바꿀 수 있는 취약점은 아무것도 검사하지 않아 늘 통과하던 회귀 테스트를 찾아 잠금", en: "Counted answer positions across 72 raw questions before shuffling and measured again after; for a flaw that let answers change after grading, found a vacuously true regression test and locked it down" },
       effect: { ko: "한 위치 최대 62.5%에서 29.2%로, 세 문항이 같은 위치인 세트 13/24에서 0/24로. 단위 테스트 60개 통과, 커버리지 83%", en: "Largest single position from 62.5% to 29.2%; sets with all three answers in the same position from 13/24 to 0/24. 60 unit tests passing, 83% coverage" },
     },
     context: {
@@ -3845,9 +3838,9 @@ export const portfolioProjects = [
     highlights: {
       ko: [
         "정답 위치 편향을 재서 셔플로 바로잡음: 한 위치 최대 **62.5%에서 29.2%**, 같은 위치 세트 13/24에서 0/24",
-        "생성 24/24 schema 통과, 근거 인용 존재율 1.0",
+        "생성 24/24 schema 통과, 24/24 모두 근거 인용 포함",
         "상충 고지 4/10에서 10/10이 나온 수정을 다른 사례가 나빠져 되돌림",
-        "채점 뒤 답 변경 취약점을 막고 공허하게 참이던 회귀 테스트를 바로잡음, 단위 테스트 60개 통과와 커버리지 83%",
+        "채점 뒤 답 변경 취약점을 막고 아무것도 검사하지 않아 늘 통과하던 회귀 테스트를 바로잡음, 단위 테스트 60개 통과와 커버리지 83%",
       ],
       en: [
         "Measured the answer-position bias and fixed it with shuffling: largest position from **62.5% to 29.2%**, same-position sets from 13/24 to 0/24",
@@ -3898,7 +3891,7 @@ export const portfolioProjects = [
       ko: [
         "정답 위치 편향은 어떻게 알아챘고, 셔플 뒤 29.2%는 충분하다고 보나요?",
         "4/10에서 10/10이 된 수정을 되돌린 기준은 무엇이었나요?",
-        "공허하게 참이던 회귀 테스트는 어떤 모습이었고 어떻게 고쳤나요?",
+        "늘 통과하던 회귀 테스트는 어떤 모습이었고 어떻게 고쳤나요?",
       ],
       en: [
         "How did you notice the answer-position bias, and is 29.2% after shuffling good enough?",
@@ -3914,14 +3907,14 @@ export const portfolioProjects = [
     slug: "skala-toxicity",
     featured: false,
     status: "completed",
-    sortDate: "2026-10-02",
-    stack: ["RandomForest", "Feature engineering", "Threshold tuning", "Seed averaging"],
+    sortDate: "2026.10.02",
+    stack: ["RandomForest", "scikit-learn"],
     period: {
       ko: "2026.10.02",
       en: "Oct 2, 2026",
     },
     category: {
-      ko: "SKALA 4기 데이터분석 Mini Project Day2 / 개인 경연",
+      ko: "SKALA 4기 데이터분석 미니 프로젝트 2일차 / 개인 경연",
       en: "SKALA Cohort 4 Data Analysis Mini Project Day 2 / Individual competition",
     },
     title: {
@@ -3935,12 +3928,12 @@ export const portfolioProjects = [
     brief: {
       what: { ko: "분자 구조 데이터로 독성 여부를 분류하는 하루 개인 경연(SKALA 4기, 119명)", en: "A one-day individual competition classifying toxicity from molecular-structure data (SKALA Cohort 4, 119 participants)" },
       pain: { ko: "CSV가 분자량 순으로 정렬돼 있어 섞지 않고 나누면 검증 점수가 왜곡됨(F1 0.817에서 0.750)", en: "The CSV was sorted by molecular weight, so splitting without shuffling distorted validation (F1 0.817 vs 0.750)" },
-      solution: { ko: "RandomForest 기준에서 특성 확장과 블렌드, 판정 기준 0.40, 분할 seed 평균, 파생변수로 단계별 개선", en: "Step-by-step improvement from a RandomForest baseline: feature expansion and blending, a 0.40 decision threshold, split-seed averaging, and a derived feature" },
-      how: { ko: "제출마다 바꾼 것을 리더보드로 확인하고, 친유성과 염기성 질소를 곱한 CAD 파생변수 추가", en: "Checked each submission's change on the leaderboard, adding a CAD-derived feature that multiplies lipophilicity by basic nitrogen" },
+      solution: { ko: "RandomForest 기준에서 특성 확장과 여러 모델 섞기, 판정 기준 0.40, 분할 seed 평균, 파생변수로 단계별 개선", en: "Step-by-step improvement from a RandomForest baseline: feature expansion and blending, a 0.40 decision threshold, split-seed averaging, and a derived feature" },
+      how: { ko: "제출마다 바꾼 것을 리더보드로 확인하고, 친유성과 염기성 질소를 곱한 파생변수 추가", en: "Checked each submission's change on the leaderboard, adding a CAD-derived feature that multiplies lipophilicity by basic nitrogen" },
       effect: { ko: "최고 F1 0.8456, 119명 중 17위, 2반 5위, 2위 점수와 0.0041 차이", en: "Best F1 0.8456, 17th of 119, 5th in class 2, 0.0041 behind the second-place score" },
     },
     context: {
-      ko: "2026-10-02 SKALA 4기 데이터분석 Mini Project Day2 하루 경연, 점수는 개인 제출\n경연 공지와 스스로 정한 원칙에 따라 외부 정답 조회는 쓰지 않기로 함",
+      ko: "2026.10.02 SKALA 4기 데이터분석 미니 프로젝트 2일차 하루 경연, 점수는 개인 제출\n경연 공지와 스스로 정한 원칙에 따라 외부 정답 조회는 쓰지 않기로 함",
       en: "A one-day competition on Oct 2, 2026 (SKALA Cohort 4 data analysis mini project, day 2); scores were individual submissions\nFollowing the competition notice and my own rule, I did not use external answer lookups",
     },
     story: {
@@ -3953,7 +3946,7 @@ export const portfolioProjects = [
         en: "Confirmed that 84.2% of the competition data existed in a public source\nDecided that an easy way to raise the score is off the table if it conflicts with the notice and my rule",
       },
       solution: {
-        ko: "RandomForest 기준(0.8220)에서 특성 확장과 블렌드, 판정 기준 0.40, 분할 seed 평균 순으로 개선\n친유성과 염기성 질소를 곱한 CAD 파생변수로 4차 제출 **0.8456**\n제출 5회: 0.8220, 0.8410, 0.8422, 0.8456, 0.8447",
+        ko: "RandomForest 기준(0.8220)에서 특성 확장과 블렌드, 판정 기준 0.40, 분할 seed 평균 순으로 개선\n친유성과 염기성 질소를 곱한 파생변수로 4차 제출 **0.8456**\n제출 5회: 0.8220, 0.8410, 0.8422, 0.8456, 0.8447",
         en: "Improved from a RandomForest baseline (0.8220) through feature expansion and blending, a 0.40 threshold, and split-seed averaging\nA CAD-derived feature multiplying lipophilicity by basic nitrogen gave **0.8456** on the 4th submission\nFive submissions: 0.8220, 0.8410, 0.8422, 0.8456, 0.8447",
       },
     },
@@ -3972,8 +3965,8 @@ export const portfolioProjects = [
     highlights: {
       ko: [
         "5번 제출로 F1을 0.8220에서 **0.8456**으로 올려 119명 중 17위, 2반 5위",
-        "CSV가 분자량 순이라 섞지 않으면 F1이 0.817에서 0.750으로 떨어지는 분할 함정을 찾아 검증 방식을 바로잡음",
-        "친유성과 염기성 질소를 곱한 CAD 파생변수로 최고점 갱신",
+        "앞선 1조 팀 분석에서 찾은 분할 함정(CSV가 분자량 순이라 섞지 않으면 F1이 0.817에서 0.750으로 떨어짐)을 개인 경연 검증에도 적용",
+        "친유성과 염기성 질소를 곱한 파생변수로 최고점 갱신",
         "경연 데이터의 84.2%가 공개 원본에 있음을 확인했지만 공지와 원칙에 따라 정답 조회를 쓰지 않음",
       ],
       en: [
@@ -4029,7 +4022,7 @@ export const portfolioProjects = [
     slug: "skala-aiops",
     featured: false,
     status: "completed",
-    sortDate: "2026-10-07",
+    sortDate: "2026.10.07",
     stack: ["FastAPI", "MLflow"],
     period: {
       ko: "2026.10",
@@ -4068,7 +4061,7 @@ export const portfolioProjects = [
         en: "The cause was that the serving cache was not cleared on promotion\n\"Promoted in the log\" and \"serving actually changed\" are different facts",
       },
       solution: {
-        ko: "캐시 초기화와 실제 버전 표시를 넣고, 서버 재시작 없이 **production-v6에서 v7로** 응답이 바뀌는 것을 확인(2026-10-07)\n승격 확인 기준을 로그가 아니라 예측 응답의 버전으로 변경\n템플릿 범위 밖 수정이라 수업 지침을 먼저 확인한 뒤 적용",
+        ko: "캐시 초기화와 실제 버전 표시를 넣고, 서버 재시작 없이 **production-v6에서 v7로** 응답이 바뀌는 것을 확인(2026.10.07)\n승격 확인 기준을 로그가 아니라 예측 응답의 버전으로 변경\n템플릿 범위 밖 수정이라 수업 지침을 먼저 확인한 뒤 적용",
         en: "Added a cache reset and an actual-version field, and confirmed responses moved **from production-v6 to v7** without a server restart (Oct 7, 2026)\nChanged the promotion check from the log to the version in the prediction response\nSince the change went beyond the template, checked the course guidance before applying it",
       },
     },
@@ -4089,7 +4082,7 @@ export const portfolioProjects = [
         "로그에는 승격, 응답은 그대로였던 조용한 실패를 재현하고 원인을 승격 때 비우지 않은 서빙 캐시로 좁힘",
         "서버 재시작 없이 **production-v6에서 v7로** 응답 전환 확인, 승격 확인 기준을 응답 버전으로 변경",
         "개인 과제에서 품질 게이트 통과 RMSE 2.03(baseline 3.88) 기록, 서브노트 58쪽 제출",
-        "조별 과제 MotiSense(5명) 팀 결과: Recall A 0에서 재보정만 한 B 0.80, 재학습과 재보정을 한 C 0.84, 오경보 B 1.2건과 C 3.8건",
+        "조별 과제 MotiSense(5명) 팀 결과: 고장 탐지율(Recall)이 기본 모델 A 0에서 재보정만 한 B 0.80, 재학습과 재보정을 함께 한 C 0.84, 오경보는 B 1.2건과 C 3.8건",
       ],
       en: [
         "Reproduced a silent failure (promoted in the log, unchanged in responses) and narrowed it to a serving cache not cleared on promotion",
@@ -4144,10 +4137,10 @@ export const portfolioProjects = [
     slug: "skala-copyright-rag",
     featured: false,
     status: "completed",
-    sortDate: "2026-09-30",
+    sortDate: "2026.09.30",
     stack: ["RAG", "RAGAS", "OpenAI API", "Google Colab"],
     period: {
-      ko: "2026.09 (2026.09.30 제출)",
+      ko: "2026.09(2026.09.30 제출)",
       en: "Sep 2026 (submitted Sep 30, 2026)",
     },
     category: {
@@ -4170,7 +4163,7 @@ export const portfolioProjects = [
       effect: { ko: "같은 12문항 기준 Hit@3 0.42에서 0.75, MRR@3 0.38에서 0.67, 질문당 토큰 2,149에서 6,167(약 2.9배)", en: "On the same 12 questions: Hit@3 0.42 to 0.75, MRR@3 0.38 to 0.67, tokens per question 2,149 to 6,167 (about 2.9x)" },
     },
     context: {
-      ko: "SKALA 4기 Copyright RAG 종합실습(개인), 2026-09-30 Colab 노트북 71셀 제출\n정답지를 직접 만들고, 원인을 한 번에 하나씩 바꾸는 순서로 진행",
+      ko: "SKALA 4기 Copyright RAG 종합실습(개인), 2026.09.30 Colab 노트북 71셀 제출\n정답지를 직접 만들고, 원인을 한 번에 하나씩 바꾸는 순서로 진행",
       en: "SKALA Cohort 4 Copyright RAG capstone lab (individual); submitted a 71-cell Colab notebook on Sep 30, 2026\nBuilt the answer key myself and changed one cause at a time",
     },
     story: {
@@ -4202,7 +4195,7 @@ export const portfolioProjects = [
     highlights: {
       ko: [
         "같은 12문항 기준 **Hit@3 0.42에서 0.75**, MRR@3 0.38에서 0.67",
-        "RAGAS Faithfulness 0.784에서 0.909, 근거성 1.58에서 1.83",
+        "RAGAS Faithfulness(답이 찾은 문서에 근거하는 정도) 0.784에서 0.909",
         "검수자가 12문항을 전부 통과시킨 1차 결과를 보고 생성과 판정을 분리",
         "모델이 맞고 내 정답지가 틀린 문항을 원문으로 다시 확인해 정정",
         "비용도 함께 기록: 질문당 토큰 2,149에서 6,167(약 2.9배)",

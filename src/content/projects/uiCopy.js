@@ -2,7 +2,7 @@ export const projectUiCopy = {
   ko: {
     sectionTitle: "Core Projects",
     sectionIntro:
-      "누가 어디서 막히는지부터 정하고 **서비스로 풀어 본** 프로젝트 20개입니다.",
+      "누가 어디서 막히는지부터 정하고 **서비스로 풀어 본** 프로젝트 25개입니다.",
     coreKicker: "Featured",
     coreTitle: "핵심 프로젝트 3",
     coreIntro:
@@ -80,7 +80,7 @@ export const projectUiCopy = {
   en: {
     sectionTitle: "Core Projects",
     sectionIntro:
-      "20 projects that start from who gets stuck and where, then **work it out as a service**.",
+      "25 projects that start from who gets stuck and where, then **work it out as a service**.",
     coreKicker: "Featured",
     coreTitle: "Core 3 Projects",
     coreIntro:

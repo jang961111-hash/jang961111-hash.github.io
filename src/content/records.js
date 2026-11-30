@@ -5,28 +5,6 @@
 
 export const labNotes = [
   {
-    id: "aiops-subnote",
-    period: "2026.10",
-    title: { ko: "AIOps 개인 서브노트", en: "AIOps Lab Notebook" },
-    note: {
-      ko: "\"로그에 승격\"과 \"서빙이 실제로 바뀜\"을 다른 사실로 구분, 승격 확인 기준을 응답 버전으로 재정의",
-      en: "Separated \"promoted in the log\" from \"serving actually changed\" and redefined the promotion check around the response version",
-    },
-    stack: ["FastAPI", "MLflow"],
-    slug: "skala-aiops",
-  },
-  {
-    id: "copyright-rag",
-    period: "2026.09",
-    title: { ko: "Copyright RAG 종합실습", en: "Copyright RAG Capstone Lab" },
-    note: {
-      ko: "평가용 정답지를 직접 설계, 한 번에 하나만 바꾸는 실험 순서, 내 정답지의 오류를 인정하고 정정",
-      en: "Designed the evaluation answer key myself, changed one thing at a time, and corrected an error in my own answer key",
-    },
-    stack: ["RAG", "RAGAS"],
-    slug: "skala-copyright-rag",
-  },
-  {
     id: "springai-summary-check",
     period: "2026.08",
     title: { ko: "SpringAI 회의록 요약 검증기", en: "SpringAI Meeting-Summary Checker" },
@@ -92,6 +70,12 @@ export const competitions = [
     result: { ko: "예선 제출", en: "Preliminary round submitted" },
   },
   {
+    period: "2026.09",
+    name: { ko: "원티드 AI Championship 2026", en: "Wanted AI Championship 2026" },
+    result: { ko: "과제 제출", en: "Submitted" },
+    slug: "rerun",
+  },
+  {
     period: "2026.08",
     name: { ko: "SKT 「모두의 Promp.T」 공모전", en: "SKT 'Promp.T for Everyone' Contest" },
     result: { ko: "Life AX 부문 최우수상(개인), 공모전 총 480건 접수", en: "Top Excellence Award, Life AX category (individual). The contest received 480 entries in total" },
@@ -133,7 +117,7 @@ export const competitions = [
   },
   {
     period: "2026.02",
-    name: { ko: "제주 AWS Global Space Challenge Hackathon", en: "Jeju AWS Global Space Challenge Hackathon" },
+    name: { ko: "2026 JEJU AWS Global Space Challenge 해커톤", en: "2026 JEJU AWS Global Space Challenge Hackathon" },
     result: { ko: "결선 진출", en: "Advanced to the final round" },
     slug: "tamna-ai-eye",
   },
@@ -144,7 +128,7 @@ export const competitions = [
   },
   {
     period: "2025.08",
-    name: { ko: "신한은행 X SSAFY 해커톤", en: "Shinhan Bank X SSAFY Hackathon" },
+    name: { ko: "2025 Shinhan Hackathon with SSAFY", en: "2025 Shinhan Hackathon with SSAFY" },
     result: { ko: "본선 진출", en: "Advanced to the finals" },
     slug: "chronicle",
   },

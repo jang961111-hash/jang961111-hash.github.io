@@ -47,6 +47,7 @@ const courseworkSlugs = new Set([
   "skala-p-match",
   "skala-db-sql-lab",
   "sales-crm",
+  "ops-sentinel",
   "skala-toxicity",
   "skala-aiops",
   "skala-copyright-rag",
