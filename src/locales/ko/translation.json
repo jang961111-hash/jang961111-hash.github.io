@@ -482,6 +482,7 @@
     "github": "GitHub 보기",
     "linkedin": "LinkedIn",
     "email": "이메일 보내기",
+    "emailCopied": "주소 복사됨",
     "resume": "포트폴리오 PDF 보기(8.0MB)",
     "footerBuilt": "AI 서비스 개발과 기획 포트폴리오",
     "footerDesigned": "React로 만들었습니다."

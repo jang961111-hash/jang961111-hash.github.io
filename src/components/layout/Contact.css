@@ -57,6 +57,22 @@
   overflow-wrap: anywhere;
 }
 
+.contact-copy-note {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--o-text);
+  color: var(--k);
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 160ms ease;
+}
+
+.contact-copy-note.is-visible {
+  opacity: 1;
+}
+
 .contact-link-label {
   grid-column: 1;
   font-size: clamp(1.2rem, 2vw, 1.6rem);
@@ -113,5 +129,16 @@
 
   .footer-row {
     flex-direction: column;
+  }
+}
+
+/*
+ * 모바일에서는 오른쪽 아래에 질문하기 버튼과 맨 위로 버튼이 떠 있다(오른쪽 16px, 폭 48px).
+ * 카드 오른쪽 여백을 그만큼 넓혀 화살표와 글자가 버튼 밑에 깔리지 않게 한다.
+ * 브레이크포인트 768px은 두 버튼의 모바일 기준과 맞춘 값이다.
+ */
+@media (max-width: 768px) {
+  .contact-link {
+    padding-right: 76px;
   }
 }

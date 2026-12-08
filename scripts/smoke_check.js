@@ -24,13 +24,13 @@ const routes = [
   {
     path: "/projects/loggy/",
     expectedPathname: "/projects/loggy/",
-    expectedTitle: "Loggy | 논의, 승인, 기록으로 의사결정의 맥락을 남기는 협업 플랫폼 | Portfolio",
+    expectedTitle: "Loggy | 장병헌 포트폴리오",
     expectedStatus: 200,
   },
   {
     path: "/en/projects/loggy/",
     expectedPathname: "/en/projects/loggy/",
-    expectedTitle: "Loggy | Decision Recording & Collaboration Platform | Jang Byeong Heon",
+    expectedTitle: "Loggy | Jang Byeong Heon",
     expectedStatus: 200,
   },
   {

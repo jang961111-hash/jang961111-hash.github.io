@@ -482,6 +482,7 @@
     "github": "View GitHub",
     "linkedin": "LinkedIn",
     "email": "Send Email",
+    "emailCopied": "Address copied",
     "resume": "View Portfolio PDF (6.9MB)",
     "footerBuilt": "AI service development and planning portfolio",
     "footerDesigned": "Built with React."
