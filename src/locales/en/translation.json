@@ -376,10 +376,11 @@
     "jobs": {
       "restaurantOps": {
         "period": "2024.02 - 2024.06",
-        "title": "Restaurant operations lead",
-        "company": "My mother's restaurant (Buk-gu, Gwangju)",
+        "title": "Store Manager",
+        "company": "Yunri Seonsaeng (Korean BBQ restaurant, Buk-gu, Gwangju)",
         "desc": [
-          "Oversaw restaurant operations, working with my mother, the kitchen staff, and part-time floor staff"
+          "Managed staff schedules and task assignments, and served customers on the floor",
+          "Handled ordering and inventory, tracked sales and costs, and ran promotions"
         ]
       },
       "customerExperience": {
