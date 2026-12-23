@@ -30,7 +30,7 @@
     "portfolioLabel": "AI를 서비스로 만드는 사람",
     "focusLabel": "소개",
     "subtitle": "글을 읽고 쓰는 AI(LLM), 추천, 검색을 **사용자가 쓰는 서비스**로 기획하고 만듭니다.",
-    "background": "전남대학교 철학 학사, SSAFY 14기 수료(1,628시간), SKALA 4기 교육 중",
+    "background": "전남대학교 철학 학사, SSAFY 14기(1,628시간), SKALA 4기 수료",
     "mission": "철학을 전공하며 문제를 구조로 나눠 보는 법을 익혔습니다\nSSAFY에서 1,628시간 동안 AI와 SW를 배웠습니다\n**문제 정의부터 React 화면 구현까지** 이어서 맡았습니다",
     "proofItems": {
       "product": "DailyLog PM으로 AI 회고 서비스 기획, SSAFY 14기 특화프로젝트 발표회 **광주1반 3등**",
@@ -39,7 +39,7 @@
     },
     "viewProjects": "대표 프로젝트 보기",
     "getInTouch": "연락하기",
-    "downloadResume": "포트폴리오 PDF(8.0MB)",
+    "downloadResume": "포트폴리오 PDF(7.6MB)",
     "downloadResumeAria": "포트폴리오 PDF 다운로드",
     "visualCaption": "운영 중인 서비스, 안심이음",
     "visualAlt": "안심이음 서비스 화면 세 장",
@@ -483,7 +483,7 @@
     "linkedin": "LinkedIn",
     "email": "이메일 보내기",
     "emailCopied": "주소 복사됨",
-    "resume": "포트폴리오 PDF 보기(8.0MB)",
+    "resume": "포트폴리오 PDF 보기(7.6MB)",
     "footerBuilt": "AI 서비스 개발과 기획 포트폴리오",
     "footerDesigned": "React로 만들었습니다."
   },
