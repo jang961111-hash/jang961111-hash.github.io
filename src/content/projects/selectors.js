@@ -1,7 +1,7 @@
 import { portfolioProjects } from "./data";
 import { getLocalizedProject } from "./localize";
 
-const coreProjectSlugs = ["ansim-ieum", "dailylog", "skt-prompt-contest"];
+const coreProjectSlugs = ["ansim-ieum", "incident-agent-ablation", "skt-prompt-contest"];
 
 // 옛 주소에 금지 표현이 있어 주소를 바꿨다. 이미 보낸 링크가 깨지지 않게 옛 주소는 새 주소로 넘긴다(11/30).
 export const slugRedirects = {

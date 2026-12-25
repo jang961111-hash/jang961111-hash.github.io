@@ -7,8 +7,8 @@ export const portfolioProjects = [
       en: "Planning, detection criteria and evaluation design, field session (individual project)",
     },
     cardResult: {
-      ko: "검증셋 200건에서 사기 문자 100건 중 놓친 것 0건, 정상 문자 8.0%에는 조심 경고(2026.11.16 내부 측정). 어르신 20명 현장 실증 1회",
-      en: "0 of 100 scam texts missed on a 200-item validation set, with a caution flag on 8.0% of normal texts (internal measurement, Nov 16, 2026); one field session with 20 seniors",
+      ko: "검증셋 200건에서 사기 문자 100건 중 놓친 것 0건, 정상 문자 8.0%에는 조심 경고(2026.11.16 내부 측정). 현장 실증 2회, 어르신 25명 참여",
+      en: "0 of 100 scam texts missed on a 200-item validation set, with a caution flag on 8.0% of normal texts (internal measurement, Nov 16, 2026); two field sessions with 25 senior participants",
     },
     status: "in_progress",
     sortDate: "2026-11-16",
@@ -33,11 +33,11 @@ export const portfolioProjects = [
       pain: { ko: "낯선 문자와 전화 앞에서 어르신이 혼자 판단해야 하는 시간", en: "Seniors having to judge alone when an unfamiliar text or call arrives" },
       solution: { ko: "사기 상황을 미리 겪는 3단계 훈련(사례 20개)과 의심 문자 확인 기능", en: "Three-step rehearsal of scam situations (20 cases) plus a suspicious-text check" },
       how: { ko: "규칙이 먼저 판별하고 AI는 위험 등급 상향만 가능, 3초 안에 답 없으면 규칙 결과로 응답", en: "Rules judge first; AI can only raise the risk level, and the rule result is returned if the AI does not answer within 3 seconds" },
-      effect: { ko: "검증셋 200건(2026.11.16 내부 측정)에서 사기 문자 100건 중 놓친 것 0건(유효 2회, 정답 표시 1명, 일부 문장은 규칙 수정 때 본 적 있음), 정상 문자 8.0%에 조심 경고\n어르신 20명 1회 실증(목표 50명 2회에는 미달), 만족도 미측정", en: "0 of 100 scam texts missed on a 200-item validation set (internal measurement, Nov 16, 2026; two valid runs, labels by one person; some sentences seen while editing the rules); 8.0% of normal texts got a caution warning\nOne field session with 20 seniors (below the goal of 50 seniors over 2 sessions); satisfaction not measured" },
+      effect: { ko: "검증셋 200건(2026.11.16 내부 측정)에서 사기 문자 100건 중 놓친 것 0건(유효 2회, 정답 표시 1명, 일부 문장은 규칙 수정 때 본 적 있음), 정상 문자 8.0%에 조심 경고\n현장 실증 2회, 어르신 25명 참여(목표 50명에는 미달), 만족도 미측정", en: "0 of 100 scam texts missed on a 200-item validation set (internal measurement, Nov 16, 2026; two valid runs, labels by one person; some sentences seen while editing the rules); 8.0% of normal texts got a caution warning\nTwo field sessions with 25 senior participants (below the goal of 50); satisfaction not measured" },
     },
     context: {
-      ko: "SKT 「모두의 Promp.T」 수상작에서 이어진 과제\n국립광주과학관 2026 마이AI랩 「AI-이음 프로젝트」 개인 응모 선정\n2026년 9월 29일 수행협약 체결\n11월 13일 광주 북구 임동의 한 기관에서 현장 실증\n11월 16일 최종결과보고 제출, 성과발표 평가는 11월 25일",
-      en: "Project that grew out of my SKT 'Promp.T for Everyone' prize entry\nSelected as an individual entry for the Gwangju National Science Museum's 2026 My AI Lab 'AI-Ieum Project'\nProject agreement signed on September 29, 2026\nField session at an institution in Im-dong, Buk-gu, Gwangju on November 13\nFinal report submitted on November 16; final presentation review on November 25",
+      ko: "SKT 「모두의 Promp.T」 수상작에서 이어진 과제\n국립광주과학관 2026 마이AI랩 「AI-이음 프로젝트」 개인 응모 선정\n2026년 9월 29일 수행협약 체결\n11월 13일과 24일 광주에서 현장 실증 2회\n11월 16일 최종결과보고 제출, 11월 25일 성과발표(수상 후보 6팀에는 들지 못함)",
+      en: "Project that grew out of my SKT 'Promp.T for Everyone' prize entry\nSelected as an individual entry for the Gwangju National Science Museum's 2026 My AI Lab 'AI-Ieum Project'\nProject agreement signed on September 29, 2026\nTwo field sessions in Gwangju on November 13 and 24\nFinal report submitted on November 16; final presentation on November 25 (not among the six award candidates)",
     },
     story: {
       problem: {
@@ -72,25 +72,25 @@ export const portfolioProjects = [
         "놓치는 쪽이 잘못 경고하는 쪽보다 위험하다는 기준, 미탐 0건, 정상 문자의 8.0%에 '조심' 경고",
         "AI는 위험 등급 상향만, 응답이 3초를 넘기거나 실패하면 규칙 결과로 답하도록 기준 정의",
         "실사용 규모에 맞춘 서버 1대 블루그린 전환 결정, 리허설 전환 실패 0건, 버린 대안과 한계 기록",
-        "현장에서 관찰한 가장 어려운 단계는 QR 첫 접속, 다음 회기에는 접속 동행, 짧은 주소, 보조 진행자",
+        "현장에서 관찰한 가장 어려운 단계는 QR 첫 접속, 2회차에는 한 분씩 옆에서 접속 동행, 짧은 주소와 보조 진행자는 남은 과제",
       ],
       en: [
         "The 99.0% accuracy measured on data used to tune the rules was **left out of the headline numbers**. Headline numbers come only from a separately written 200-item validation set.",
         "I set the criteria on the view that a miss is more dangerous than a false warning. As a result there were no misses, but 8.0% of normal texts receive a 'caution' warning.",
         "Set the criteria that the AI may only raise the risk level, and that the service answers with the rule result if the AI takes longer than 3 seconds or fails.",
         "Chose blue-green switching on a single server to match the real usage scale. The rehearsal switch had zero failed requests, and the rejected alternatives and limits are recorded as decision records.",
-        "In the field session, I observed that first access via QR code was the hardest step. For the next session I plan to walk each participant through first access, and to prepare a short address and an assistant facilitator.",
+        "In the field session, I observed that first access via QR code was the hardest step. In the second session I sat with each participant through first access; a short address and an assistant facilitator are still to do.",
       ],
     },
     proof: {
       ko: [
-        "목표 50명 2회 중 20명 1회 실증, 만족도 미측정",
+        "목표 50명 중 25명 참여(2회), 만족도 미측정",
         "정확도(90% 이상)와 미탐률(5% 이하)은 목표 충족, 두 사람 교차 표시는 미완",
         "제출 발표자료에 **미달을 미달로 표기**",
         "좋은 수치부터 의심, 규칙 보강의 직접 근거가 아닌 검증셋 200건으로 재측정, 일부 문장 노출 사실 명시",
       ],
       en: [
-        "The goal of two sessions with 50 seniors ended at one session with 20, and satisfaction was not measured. Accuracy and miss rate cleared the targets, but two-person cross-labeling was not finished. In the submitted deck I **marked the shortfall as a shortfall**, and I plan to open the final presentation with what I did not achieve.",
+        "The goal was 50 seniors; 25 took part over two sessions, and satisfaction was not measured. Accuracy and miss rate cleared the targets, but two-person cross-labeling was not finished. In the submitted deck I **marked the shortfall as a shortfall**, and I stated it again in the final presentation.",
         "I questioned good numbers first and re-measured on a 200-item validation set that was not the direct basis for patching the rules, and I noted that even that set includes some sentences I had seen while editing the rules.",
       ],
     },
@@ -117,10 +117,10 @@ export const portfolioProjects = [
         },
       },
       {
-        value: { ko: "20명", en: "20" },
+        value: { ko: "25명", en: "25" },
         label: {
-          ko: "어르신 단체 실증(2026.11.13)",
-          en: "Seniors in the field session (Nov 13, 2026)",
+          ko: "어르신 현장 실증 참여(2회, 2026.11.13과 11.24)",
+          en: "Senior participants over two field sessions (Nov 13 and 24, 2026)",
         },
       },
     ],
@@ -207,8 +207,8 @@ export const portfolioProjects = [
           en: "Field Session",
         },
         body: {
-          ko: "2026년 11월 13일 오전, 광주 북구 임동의 한 기관 교육장에서 어르신 20명과 진행\n한 분씩 휴대폰 접속을 도운 뒤 각자 연습, 짧은 대화\n끝까지 마친 사람 수와 만족도는 미기록\n다음 회기부터 회기별 QR로 완료 수 집계 예정",
-          en: "On the morning of November 13, 2026, ran the session with 20 seniors in a training room at an institution in Im-dong, Buk-gu, Gwangju\nHelped each person connect on their phone, then each practiced on their own, with a short conversation\nNumber who finished and satisfaction not recorded\nCompletion counts via per-session QR codes planned from the next session",
+          ko: "2026년 11월 13일 오전, 광주 북구 임동의 한 기관 교육장에서 어르신 20명과 진행\n한 분씩 휴대폰 접속을 도운 뒤 각자 연습, 짧은 대화\n11월 24일 2회차에는 5명 참여, 한 분씩 옆에서 접속부터 함께 진행\n두 회차를 합한 참여 집계는 25명, 겹치는 분이 있는지는 미확인\n끝까지 마친 사람 수와 만족도는 미기록",
+          en: "On the morning of November 13, 2026, ran the session with 20 seniors in a training room at an institution in Im-dong, Buk-gu, Gwangju\nHelped each person connect on their phone, then each practiced on their own, with a short conversation\nFive seniors joined the second session on November 24; I sat with each of them from first access\nAttendance across both sessions totals 25; whether anyone attended both is not confirmed\nNumber who finished and satisfaction not recorded",
         },
         image: "/projects/ansim-ieum/field-1113.webp",
       },
@@ -234,7 +234,7 @@ export const portfolioProjects = [
         "규칙만으로 놓친 11건을 보고도 규칙을 고치지 않은 이유는 무엇인가요?",
         "규칙만으로도 93.5%인데 AI가 왜 필요한가요?",
         "정상 문자의 8.0%에 조심 경고가 붙는 것은 어르신에게 받아들일 만한가요?",
-        "목표가 50명 2회였는데 20명 1회였습니다. 무엇을 배웠고 다음에는 무엇을 바꾸나요?",
+        "목표가 50명이었는데 25명이었습니다. 무엇을 배웠고 다음에는 무엇을 바꾸나요?",
         "AI가 틀리거나 늦으면 서비스는 어떻게 동작하나요?",
       ],
       en: [
@@ -242,7 +242,7 @@ export const portfolioProjects = [
         "Why did you leave the rules unchanged even after seeing the 11 texts the rules alone missed?",
         "Rules alone reach 93.5%. Why do you need the AI?",
         "Is a caution warning on 8.0% of normal texts acceptable for seniors?",
-        "The goal was two sessions with 50 seniors, but you ran one with 20. What did you learn and what will you change?",
+        "The goal was 50 seniors, but 25 took part. What did you learn and what will you change?",
         "How does the service behave when the AI is wrong or slow?",
       ],
     },
@@ -1611,7 +1611,9 @@ export const portfolioProjects = [
         "Which of the six constraints was hardest to keep, and how did you check it?",
       ],
     },
-    links: {},
+    links: {
+      article: "https://news.sktelecom.com/230146",
+    },
   },
   {
     slug: "krafton-multiplierboard",

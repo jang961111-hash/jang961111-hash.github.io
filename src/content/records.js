@@ -253,12 +253,12 @@ export const principles = [
     cases: {
       ko: [
         "SKT 「모두의 Promp.T」: \"판별해줘\"가 아니라 \"판별해주지 마\"로 뒤집은 훈련 코치 프롬프트, 어머니가 사기 의심 문자 앞에서 망설인 일이 출발점",
-        "안심이음: 같은 생각을 어르신 대상 사기 예방 연습으로 확장, 어르신 20명과 현장 실증",
+        "안심이음: 같은 생각을 어르신 대상 사기 예방 연습으로 확장, 어르신 25명이 참여한 현장 실증 2회",
         "졸업논문: 마르쿠제 『일차원적 인간』을 읽고 \"자기결정\" 개념을 정리",
       ],
       en: [
         "SKT 'Promp.T for Everyone': a training-coach prompt that flips \"detect it for me\" into \"don't detect it for me\"; it began when my mother hesitated over a suspected scam text",
-        "Ansim-Ieum: took the same idea to scam-prevention practice for seniors, with a field session of 20 seniors",
+        "Ansim-Ieum: took the same idea to scam-prevention practice for seniors, with two field sessions and 25 senior participants",
         "Graduation thesis: read Marcuse's One-Dimensional Man and wrote on the concept of self-determination",
       ],
     },
