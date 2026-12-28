@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useLayoutEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { useLocation } from "react-router-dom";
 import {
@@ -6,6 +6,7 @@ import {
   consumeRememberedProject,
   SECTION_NAV_OFFSET,
   scrollToProjectCard,
+  scrollImmediately,
   scrollToSectionId,
 } from "../utils/scrollTarget";
 
@@ -107,7 +108,7 @@ export const useHomeScrollRestore = () => {
         return;
       }
 
-      window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+      scrollImmediately();
     }, 120);
 
     return () => {
@@ -124,7 +125,7 @@ export const useHomeScrollRestore = () => {
 export const useProjectScrollReset = () => {
   const location = useLocation();
 
-  useEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+  useLayoutEffect(() => {
+    scrollImmediately();
   }, [location.pathname]);
 };

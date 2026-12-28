@@ -119,6 +119,48 @@ export const writeOpenGroups = (groupIds) => {
   safeStorage.set(OPEN_GROUPS_STORAGE_KEY, JSON.stringify(groupIds));
 };
 
+const ARCHIVE_FILTER_STORAGE_KEY = "portfolio-archive-filters";
+
+export const readArchiveFilters = () => {
+  if (typeof window === "undefined") return null;
+  try {
+    return JSON.parse(safeStorage.get(ARCHIVE_FILTER_STORAGE_KEY) ?? "null");
+  } catch (error) {
+    return null;
+  }
+};
+
+export const writeArchiveFilters = (filters) => {
+  if (typeof window !== "undefined") {
+    safeStorage.set(ARCHIVE_FILTER_STORAGE_KEY, JSON.stringify(filters));
+  }
+};
+
+// CSS scroll-behavior: smooth applies even to scrollTo({behavior: "auto"}).
+// Temporarily override CSS so detail navigation never animates the old offset.
+export const scrollImmediately = (top = 0) => {
+  if (typeof window === "undefined") return;
+  const root = document.documentElement;
+  const previous = root.style.getPropertyValue("scroll-behavior");
+  const priority = root.style.getPropertyPriority("scroll-behavior");
+  root.style.setProperty("scroll-behavior", "auto", "important");
+  try {
+    // Flush the override before asking older engines to resolve "auto".
+    window.getComputedStyle(root).getPropertyValue("scroll-behavior");
+    try {
+      window.scrollTo({ top, left: 0, behavior: "instant" });
+    } catch (error) {
+      window.scrollTo({ top, left: 0, behavior: "auto" });
+    }
+  } finally {
+    if (previous) {
+      root.style.setProperty("scroll-behavior", previous, priority);
+    } else {
+      root.style.removeProperty("scroll-behavior");
+    }
+  }
+};
+
 export const consumeRememberedProject = () => {
   if (typeof window === "undefined") {
     return null;
@@ -148,10 +190,7 @@ export const scrollToProjectCard = (slug, { focus = false } = {}) => {
   // Center the card when it fits, otherwise pin its top under the nav bar.
   const offset = rect.height < room ? (room - rect.height) / 2 : 12;
 
-  window.scrollTo({
-    top: Math.max(0, rect.top + window.pageYOffset - navHeight - offset),
-    behavior: "auto",
-  });
+  scrollImmediately(Math.max(0, rect.top + window.pageYOffset - navHeight - offset));
 
   if (focus) {
     const link = card.querySelector("a");

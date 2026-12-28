@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { projectUiCopy } from "../content/projects";
+import { getDetailSnapshot } from "../content/projects/detailSnapshot";
 import { revealRef } from "../hooks/useReveal";
 import { renderLines, stripEmphasis } from "../utils/emphasis";
 import DailyLogPipelineDiagram from "../components/diagrams/DailyLogPipelineDiagram";
@@ -131,6 +132,12 @@ const ProjectDetailPage = ({ project, lang, pager }) => {
     { label: copy.team, value: project.team },
     { label: copy.role, value: project.role },
   ].filter((fact) => fact.value);
+  const snapshot = getDetailSnapshot(project);
+  const snapshotRows = snapshot ? [
+    { label: copy.myRole, value: snapshot.role },
+    { label: copy.quickData, value: snapshot.data },
+    { label: copy.quickResult, value: snapshot.result },
+  ].filter((row) => row.value) : [];
   const brief = project.brief;
   const briefRows = brief
     ? [
@@ -183,7 +190,7 @@ const ProjectDetailPage = ({ project, lang, pager }) => {
         </header>
 
         <div className="frame detail-summary">
-          <p>{renderLines(project.summary)}</p>
+          <p>{renderLines(snapshot?.lead || project.summary)}</p>
         </div>
 
         {project.notice ? (
@@ -192,6 +199,24 @@ const ProjectDetailPage = ({ project, lang, pager }) => {
             <span>{renderLines(project.notice)}</span>
           </p>
         ) : null}
+
+        {snapshotRows.length > 0 && (
+          <dl className="detail-snapshot" aria-label={copy.brief}>
+            {snapshotRows.map((row) => (
+              <div className="detail-snapshot-row" key={row.label}>
+                <dt className="kicker">{row.label}</dt>
+                <dd>{renderLines(row.value)}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
+
+        {snapshot?.remainder && (
+          <div className="frame detail-summary detail-summary-more">
+            <p className="kicker">{copy.fullOverview}</p>
+            <p>{renderLines(snapshot.remainder)}</p>
+          </div>
+        )}
 
         {facts.length > 0 && (
           <dl className="detail-facts">

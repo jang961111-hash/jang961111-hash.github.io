@@ -281,12 +281,14 @@
   background: rgba(0, 0, 0, 0.6);
   opacity: 0;
   visibility: hidden;
+  pointer-events: none;
   transition: opacity 200ms ease, visibility 200ms;
 }
 
 .nav-scrim.is-open {
   opacity: 1;
   visibility: visible;
+  pointer-events: auto;
 }
 
 .nav-drawer {
@@ -304,17 +306,15 @@
   box-shadow: var(--shadow-lg);
   opacity: 0;
   visibility: hidden;
-  transform: translate3d(0, -8px, 0);
-  transition:
-    opacity 200ms ease,
-    transform 200ms var(--ease),
-    visibility 200ms;
+  /* Keep targets stationary and hit-testable as soon as the drawer opens. */
+  pointer-events: none;
+  transition: opacity 200ms ease;
 }
 
 .nav-drawer.is-open {
   opacity: 1;
   visibility: visible;
-  transform: none;
+  pointer-events: auto;
 }
 
 .nav-terminal-drawer {
