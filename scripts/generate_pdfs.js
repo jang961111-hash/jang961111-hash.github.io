@@ -31,7 +31,7 @@ const mimeTypes = {
   '.woff2': 'font/woff2',
 };
 
-// PDF를 다시 뽑으면 용량이 바뀐다. 버튼 문구의 용량 표기(locales ko, en의 hero.downloadResume, contact.resume)도 같이 고칠 것.
+// PDF 용량은 재생성마다 달라지므로 UI 문구에 고정 용량을 적지 않는다.
 const pdfTargets = [
   { route: '/', output: 'portfolio_ko.pdf' },
   { route: '/en', output: 'portfolio_en.pdf' },
@@ -177,9 +177,15 @@ async function main() {
     browser = await puppeteer.launch({
       headless: true,
       ...(edgeExecutablePath ? { executablePath: edgeExecutablePath } : {}),
-      args: ['--proxy-server=direct://', '--proxy-bypass-list=*'],
+      args: ['--proxy-server=direct://', '--proxy-bypass-list=*', ...(process.env.PORTFOLIO_PDF_NO_SANDBOX === '1' ? ['--no-sandbox', '--disable-setuid-sandbox'] : [])],
     });
     const page = await browser.newPage();
+    await page.setRequestInterception(true);
+    page.on('request', (req) => {
+      const url = req.url();
+      if (url.startsWith(`${server.origin}/`) || url.startsWith('data:') || url.startsWith('blob:')) req.continue();
+      else req.abort();
+    });
     await page.setViewport({ width: 1440, height: 2200, deviceScaleFactor: 1 });
 
     for (const target of pdfTargets) {
@@ -191,6 +197,22 @@ async function main() {
       await page.evaluate(() => document.fonts?.ready ?? Promise.resolve());
       await primePageForPdf(page);
       await delay(1500);
+      // A local print preview must never emit localhost links in the distributed PDF.
+      await page.evaluate((production, generatedDate) => {
+        const locale = location.pathname.startsWith('/en') ? 'en' : 'ko';
+        for (const anchor of document.querySelectorAll('a[href]')) {
+          const url = new URL(anchor.href);
+          if (url.origin !== location.origin) continue;
+          if (/^\/static\/media\/portfolio_(ko|en)\./.test(url.pathname)) {
+            anchor.href = production + (locale === 'en' ? '/en/' : '/');
+            anchor.textContent = locale === 'en' ? 'Web portfolio' : '웹 포트폴리오';
+          } else anchor.href = production + url.pathname + url.search + url.hash;
+        }
+        const stamp = document.createElement('p');
+        stamp.textContent = locale === 'en' ? `Portfolio PDF generated ${generatedDate}` : `포트폴리오 PDF 생성일 ${generatedDate}`;
+        stamp.style.cssText = 'font-size:10px;text-align:center;color:#333;margin:8px 0;';
+        (document.querySelector('footer') || document.body).append(stamp);
+      }, 'https://jang961111-hash.github.io', new Date().toISOString().slice(0, 10));
       await page.pdf({
         path: outputPath,
         format: 'A4',
