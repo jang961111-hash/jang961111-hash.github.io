@@ -682,3 +682,62 @@
     display: none;
   }
 }
+
+/* Archive: native controls, keyboard-operable, with a stable full print view. */
+.archive-controls {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  padding: clamp(12px, 2vw, 20px);
+  margin-bottom: 22px;
+}
+.archive-field {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  min-width: 0;
+  font-size: 0.85rem;
+  color: var(--w2);
+}
+.archive-field :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--w1);
+  font: inherit;
+  font-size: 1rem;
+}
+.archive-field :is(input, select):focus-visible {
+  outline: 2px solid var(--o-text);
+  outline-offset: 2px;
+}
+.archive-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  grid-column: 1 / -1;
+  color: var(--w2);
+}
+.archive-status .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.archive-empty { padding: 20px; color: var(--w1); }
+.archive-count-print { display: none; }
+@media (max-width: 980px) {
+  .archive-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 440px) {
+  .archive-controls { grid-template-columns: minmax(0, 1fr); }
+}
+@media screen {
+  .archive-filtered-out { display: none !important; }
+}
+/* Print always shows the full archive, regardless of active search/filter. */
+@media print {
+  .archive-controls, .archive-empty, .archive-count-screen { display: none !important; }
+  .archive-count-print { display: block; }
+}

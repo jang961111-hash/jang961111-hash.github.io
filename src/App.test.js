@@ -154,6 +154,27 @@ describe("App routing flows", () => {
     expect(screen.getByTestId("location-probe").textContent).toBe("/en/");
   });
 
+  test("search exposes a folded project, preserves the search on return, and resets", async () => {
+    const { container } = renderAtRoute("/");
+    const search = await screen.findByRole("searchbox", { name: "검색" });
+    await userEvent.type(search, "CampusHub");
+    const card = container.querySelector("#card-skala-db-sql-lab");
+    expect(card.classList.contains("archive-filtered-out")).toBe(false);
+    expect(container.querySelector("#card-ansim-ieum").classList.contains("archive-filtered-out")).toBe(true);
+    expect(container.querySelector(".archive-status [role=status]").textContent).toBe("25개 중 1개");
+    await userEvent.click(card.querySelector("a.card-link"));
+    await waitFor(() => {
+      expect(screen.getByTestId("location-probe").textContent).toBe("/projects/skala-db-sql-lab/");
+      expect(container.querySelector(".detail-snapshot")).not.toBeNull();
+    });
+    await userEvent.click(screen.getByRole("link", { name: /프로젝트 목록으로 돌아가기/ }));
+    await waitFor(() => {
+      expect(screen.getByRole("searchbox", { name: "검색" }).value).toBe("CampusHub");
+    });
+    await userEvent.click(screen.getByRole("button", { name: "필터 초기화" }));
+    expect(container.querySelector(".archive-status [role=status]").textContent).toBe("25개 중 25개");
+  });
+
   test("redirects unknown English routes to the English home", async () => {
     renderAtRoute("/en/does-not-exist");
 

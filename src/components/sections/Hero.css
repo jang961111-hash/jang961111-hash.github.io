@@ -489,3 +489,9 @@
     print-color-adjust: exact;
   }
 }
+
+/* Bring the role and value proposition above the fold on short phones. */
+@media screen and (max-width: 719px) {
+  .hero-inner { padding-top: clamp(180px, 28svh, 245px); }
+  .hero-role { font-size: clamp(0.82rem, 3.2vw, 1rem); }
+}
