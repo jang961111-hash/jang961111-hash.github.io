@@ -7,8 +7,8 @@ export const portfolioProjects = [
       en: "Planning, detection criteria and evaluation design, field session (individual project)",
     },
     cardResult: {
-      ko: "검증셋 200건에서 사기 문자 100건 중 놓친 것 0건, 정상 문자 8.0%에는 조심 경고(2026.11.16 내부 측정). 현장 실증 2회, 어르신 25명 참여",
-      en: "0 of 100 scam texts missed on a 200-item validation set, with a caution flag on 8.0% of normal texts (internal measurement, Nov 16, 2026); two field sessions with 25 senior participants",
+      ko: "검증셋 200건에서 사기 문자 100건 중 놓친 것 0건, 정상 문자 8.0%에는 조심 경고(2026.11.16 내부 측정). 현장 실증 2회, 두 회차 참여 합계 25건(중복 미확인)",
+      en: "0 of 100 scam texts missed on a 200-item validation set, with a caution flag on 8.0% of normal texts (internal measurement, Nov 16, 2026); 25 attendances across two field sessions (unique participants unverified)",
     },
     status: "in_progress",
     sortDate: "2026-11-16",
@@ -25,19 +25,19 @@ export const portfolioProjects = [
       en: "Ansim-Ieum | Scam Prevention and Practice for Seniors",
     },
     summary: {
-      ko: "어르신이 의심 문자와 전화를 받기 전에 상황을 연습하고 스스로 판단하도록 돕는 웹 서비스입니다. 어머니의 문의를 계기로 SKT 공모전에서 시작해 2026년 9월 국립광주과학관 마이AI랩 선정 개인 과제로 이어졌습니다. 사기 상황 연습(20개 사례)과 의심 문자 확인을 기획·구축하고 200건의 AI 작성 검증문자(사기100·정상100, 개인 정답 표시)의 유효 2회 내부 측정에서 사기 100건을 놓치지 않았으나 정상 문자 8%에 경고했습니다. 11/13·11/24 두 회차 참여 합계 25명(중복 미확인), 목표50명 미달·만족도 미측정입니다.",
-      en: "A website that helps seniors rehearse suspicious texts and calls and make their own decisions before encountering real scams. Starting from my mother's question and an SKT contest entry, it became an individual Gwangju National Science Museum My AI Lab project in September 2026. I planned 20 practice scenarios and text checking and designed the validation. Two valid internal runs on 200 AI-authored, self-labeled texts (100 scam, 100 normal) missed none of the 100 scam texts but flagged 8% of normal ones. Attendance totaled 25 over Nov 13 and 24 (duplicates unverified), below the target of 50; satisfaction was not measured.",
+      ko: "어르신이 의심 문자와 전화를 받기 전에 상황을 연습하고 스스로 판단하도록 돕는 웹 서비스입니다. 어머니의 문의를 계기로 SKT 공모전에서 시작해 2026년 9월 국립광주과학관 마이AI랩 선정 개인 과제로 이어졌습니다. 사기 상황 연습(20개 사례)과 의심 문자 확인을 기획·구축하고 200건의 AI 작성 검증문자(사기100·정상100, 개인 정답 표시)의 유효 2회 내부 측정에서 사기 100건을 놓치지 않았으나 정상 문자 8%에 경고했습니다. 11/13·11/24 두 회차 참여 합계 25건(중복 참여 여부 미확인), 목표50명 미달·만족도 미측정입니다.",
+      en: "A website that helps seniors rehearse suspicious texts and calls and make their own decisions before encountering real scams. Starting from my mother's question and an SKT contest entry, it became an individual Gwangju National Science Museum My AI Lab project in September 2026. I planned 20 practice scenarios and text checking and designed the validation. Two valid internal runs on 200 AI-authored, self-labeled texts (100 scam, 100 normal) missed none of the 100 scam texts but flagged 8% of normal ones. Attendances totaled 25 over Nov 13 and 24 (unique participants unverified), below the target of 50; satisfaction was not measured.",
     },
     brief: {
       what: { ko: "어르신이 사기 문자와 전화를 미리 연습하는 예방 교육 웹 서비스, 마이AI랩 선정 개인 과제", en: "Web service where seniors rehearse scam texts and calls beforehand; individual project selected for My AI Lab" },
       pain: { ko: "낯선 문자와 전화 앞에서 어르신이 혼자 판단해야 하는 시간", en: "Seniors having to judge alone when an unfamiliar text or call arrives" },
       solution: { ko: "사기 상황을 미리 겪는 3단계 훈련(사례 20개)과 의심 문자 확인 기능", en: "Three-step rehearsal of scam situations (20 cases) plus a suspicious-text check" },
       how: { ko: "규칙이 먼저 판별하고 AI는 위험 등급 상향만 가능, 3초 안에 답 없으면 규칙 결과로 응답", en: "Rules judge first; AI can only raise the risk level, and the rule result is returned if the AI does not answer within 3 seconds" },
-      effect: { ko: "검증셋 200건(2026.11.16 내부 측정)에서 사기 문자 100건 중 놓친 것 0건(유효 2회, 정답 표시 1명, 일부 문장은 규칙 수정 때 본 적 있음), 정상 문자 8.0%에 조심 경고\n현장 실증 2회, 어르신 25명 참여(목표 50명에는 미달), 만족도 미측정", en: "0 of 100 scam texts missed on a 200-item validation set (internal measurement, Nov 16, 2026; two valid runs, labels by one person; some sentences seen while editing the rules); 8.0% of normal texts got a caution warning\nTwo field sessions with 25 senior participants (below the goal of 50); satisfaction not measured" },
+      effect: { ko: "검증셋 200건(2026.11.16 내부 측정)에서 사기 문자 100건 중 놓친 것 0건(유효 2회, 정답 표시 1명, 일부 문장은 규칙 수정 때 본 적 있음), 정상 문자 8.0%에 조심 경고\n현장 실증 2회, 두 회차 참여 합계 25건(중복 여부 미확인; 목표 50명 미달), 만족도 미측정", en: "0 of 100 scam texts missed on a 200-item validation set (internal measurement, Nov 16, 2026; two valid runs, labels by one person; some sentences seen while editing the rules); 8.0% of normal texts got a caution warning\n25 attendances across two field sessions (unique participants unverified; below the goal of 50); satisfaction not measured" },
     },
     context: {
-      ko: "SKT 「모두의 Promp.T」 수상작에서 이어진 과제\n국립광주과학관 2026 마이AI랩 「AI-이음 프로젝트」 개인 응모 선정\n2026년 9월 29일 수행협약 체결\n11월 13일과 24일 광주에서 현장 실증 2회\n11월 16일 최종결과보고 제출, 11월 25일 성과발표(수상 후보 6팀에는 들지 못함)",
-      en: "Project that grew out of my SKT 'Promp.T for Everyone' prize entry\nSelected as an individual entry for the Gwangju National Science Museum's 2026 My AI Lab 'AI-Ieum Project'\nProject agreement signed on September 29, 2026\nTwo field sessions in Gwangju on November 13 and 24\nFinal report submitted on November 16; final presentation on November 25 (not among the six award candidates)",
+      ko: "SKT 「모두의 Promp.T」 수상작에서 이어진 과제\n국립광주과학관 2026 마이AI랩 「AI-이음 프로젝트」 개인 응모 선정\n2026년 9월 29일 수행협약 체결\n11월 13일과 24일 광주에서 현장 실증 2회\n11월 16일 최종결과보고 제출(첫 실증 20명/1회 기준), 11월 24일 후속 5명 추가, 11월 25일 성과발표(수상 후보 6팀에는 들지 못함)",
+      en: "Project that grew out of my SKT 'Promp.T for Everyone' prize entry\nSelected as an individual entry for the Gwangju National Science Museum's 2026 My AI Lab 'AI-Ieum Project'\nProject agreement signed on September 29, 2026\nTwo field sessions in Gwangju on November 13 and 24\nFinal report submitted on November 16 (first session: 20 senior attendees), followed by five attendances on November 24; final presentation on November 25 (not among the six award candidates)",
     },
     story: {
       problem: {
@@ -84,13 +84,13 @@ export const portfolioProjects = [
     },
     proof: {
       ko: [
-        "목표 50명 중 25명 참여(2회), 만족도 미측정",
+        "목표 50명에 두 회차 참여 합계 25건(중복 미확인), 만족도 미측정",
         "정확도(90% 이상)와 미탐률(5% 이하)은 목표 충족, 두 사람 교차 표시는 미완",
         "제출 발표자료에 **미달을 미달로 표기**",
         "좋은 수치부터 의심, 규칙 보강의 직접 근거가 아닌 검증셋 200건으로 재측정, 일부 문장 노출 사실 명시",
       ],
       en: [
-        "The goal was 50 seniors; 25 took part over two sessions, and satisfaction was not measured. Accuracy and miss rate cleared the targets, but two-person cross-labeling was not finished. In the submitted deck I **marked the shortfall as a shortfall**, and I stated it again in the final presentation.",
+        "The goal was 50 seniors; there were 25 attendances over two sessions, with unique participants unverified, and satisfaction was not measured. Accuracy and miss rate cleared the targets, but two-person cross-labeling was not finished. In the submitted deck I **marked the shortfall as a shortfall**, and I stated it again in the final presentation.",
         "I questioned good numbers first and re-measured on a 200-item validation set that was not the direct basis for patching the rules, and I noted that even that set includes some sentences I had seen while editing the rules.",
       ],
     },
@@ -117,10 +117,10 @@ export const portfolioProjects = [
         },
       },
       {
-        value: { ko: "25명", en: "25" },
+        value: { ko: "25건", en: "25" },
         label: {
-          ko: "어르신 현장 실증 참여(2회, 2026.11.13과 11.24)",
-          en: "Senior participants over two field sessions (Nov 13 and 24, 2026)",
+          ko: "현장 실증 참여 합계(2회, 11/13 20·11/24 5; 중복 여부 미확인)",
+          en: "Field-session attendances (20 on Nov 13, 5 on Nov 24; unique participants unverified)",
         },
       },
     ],
@@ -207,8 +207,8 @@ export const portfolioProjects = [
           en: "Field Session",
         },
         body: {
-          ko: "2026년 11월 13일 오전, 광주 북구 임동의 한 기관 교육장에서 어르신 20명과 진행\n한 분씩 휴대폰 접속을 도운 뒤 각자 연습, 짧은 대화\n11월 24일 2회차에는 5명 참여, 한 분씩 옆에서 접속부터 함께 진행\n두 회차를 합한 참여 집계는 25명, 겹치는 분이 있는지는 미확인\n끝까지 마친 사람 수와 만족도는 미기록",
-          en: "On the morning of November 13, 2026, ran the session with 20 seniors in a training room at an institution in Im-dong, Buk-gu, Gwangju\nHelped each person connect on their phone, then each practiced on their own, with a short conversation\nFive seniors joined the second session on November 24; I sat with each of them from first access\nAttendance across both sessions totals 25; whether anyone attended both is not confirmed\nNumber who finished and satisfaction not recorded",
+          ko: "2026년 11월 13일 오전, 광주 북구 임동의 한 기관 교육장에서 어르신 20명과 진행\n한 분씩 휴대폰 접속을 도운 뒤 각자 연습, 짧은 대화\n11월 24일 2회차에는 5명 참여, 한 분씩 옆에서 접속부터 함께 진행\n두 회차 참여 합계는 25건, 중복 참여 여부 미확인\n끝까지 마친 사람 수와 만족도는 미기록",
+          en: "On the morning of November 13, 2026, ran the session with 20 seniors in a training room at an institution in Im-dong, Buk-gu, Gwangju\nHelped each person connect on their phone, then each practiced on their own, with a short conversation\nFive seniors joined the second session on November 24; I sat with each of them from first access\nAttendances across both sessions total 25; unique participants are unverified\nNumber who finished and satisfaction not recorded",
         },
         image: "/projects/ansim-ieum/field-1113.webp",
       },
@@ -234,7 +234,7 @@ export const portfolioProjects = [
         "규칙만으로 놓친 11건을 보고도 규칙을 고치지 않은 이유는 무엇인가요?",
         "규칙만으로도 93.5%인데 AI가 왜 필요한가요?",
         "정상 문자의 8.0%에 조심 경고가 붙는 것은 어르신에게 받아들일 만한가요?",
-        "목표가 50명이었는데 25명이었습니다. 무엇을 배웠고 다음에는 무엇을 바꾸나요?",
+        "목표가 50명이었는데 두 회차 참여 합계가 25건(중복 미확인)이었습니다. 무엇을 배웠고 다음에는 무엇을 바꾸나요?",
         "AI가 틀리거나 늦으면 서비스는 어떻게 동작하나요?",
       ],
       en: [
@@ -242,7 +242,7 @@ export const portfolioProjects = [
         "Why did you leave the rules unchanged even after seeing the 11 texts the rules alone missed?",
         "Rules alone reach 93.5%. Why do you need the AI?",
         "Is a caution warning on 8.0% of normal texts acceptable for seniors?",
-        "The goal was 50 seniors, but 25 took part. What did you learn and what will you change?",
+        "The target was 50, but attendances totaled 25 across two sessions with unique participants unverified. What did you learn and what would you change next?",
         "How does the service behave when the AI is wrong or slow?",
       ],
     },
@@ -261,27 +261,27 @@ export const portfolioProjects = [
       en: "Oct 20 - 22, 2026",
     },
     category: {
-      ko: "SKALA 4기 개인 과제 / AI 에이전트 평가",
-      en: "SKALA Cohort 4 Individual Assignment / AI Agent Evaluation",
+      ko: "SKALA 4기 AI 서비스 개발 Mini-project / 개인 평가",
+      en: "SKALA Cohort 4 AI Service Development Mini-project / Individual evaluation",
     },
     title: {
       ko: "장애 대응 AI 도우미 | 서버·DB 장애 매뉴얼 안내 실습",
       en: "Incident Response AI Helper | Finding Server and Database Runbooks",
     },
     summary: {
-      ko: "서버나 DB에 문제가 생겼을 때 당직 엔지니어가 필요한 대응 매뉴얼을 빠르게 찾도록 돕는 모의 실습입니다. 2026.10.20~22 SKALA 4기 AI 서비스 개발 미니프로젝트 개인 과제로, 강사 제공 LangGraph·MCP 원본과 모의 모니터링, 런북 6개를 바탕으로 RAG·검수·비용 최적화를 7개 구성으로 분리했습니다. 자체 합성 질문 60개를 구성별 3회씩 1,260회 실행했으며 정답 매뉴얼이 있는 별도 시험 질문에서 필수 매뉴얼 누락률을 56%→9%로 줄였습니다. 외부 AI 작성 15문항에서는 누락률 58%였고 실제 장애 환경은 아니었습니다.",
-      en: "A simulated exercise on helping on-call engineers quickly find the right runbook when server or database incidents occur. In this individual SKALA mini-project (Oct 20–22, 2026), I used instructor-provided LangGraph/MCP starter code, simulated monitoring and six runbooks, separating RAG, review and cost optimizations into seven configurations. Across 60 synthetic questions, seven configurations and three repeats (1,260 API runs), required-runbook misses fell from 56% to 9% among held-out questions that had a correct runbook. Misses were 58% on 15 questions authored by another AI. This was not a production deployment.",
+      ko: "서버나 DB에 문제가 생겼을 때 당직 엔지니어가 필요한 대응 매뉴얼을 빠르게 찾도록 돕는 모의 실습입니다. 2026.10.20~22 SKALA 4기 AI 서비스 개발 미니프로젝트 개인 과제로, 강사 제공 LangGraph·MCP 원본과 모의 모니터링, 런북 6개를 바탕으로 RAG·검수·비용 최적화를 7개 구성으로 분리했습니다. 자체 합성 질문 60개를 구성별 3회씩 1,260회 실행했으며 장애 처리되며 정답 있는 별도 시험 표본(회당 원본24·최종23, 각각 3회)에서 필수 매뉴얼 누락률 56%→9%로 줄였습니다. 외부 AI 작성 15문항×3회 중 해당 36회에서 21회 누락(58%)이었고 실제 장애 환경은 아니었습니다.",
+      en: "A simulated exercise on helping on-call engineers quickly find the right runbook when server or database incidents occur. In this individual SKALA mini-project (Oct 20–22, 2026), I used instructor-provided LangGraph/MCP starter code, simulated monitoring and six runbooks, separating RAG, review and cost optimizations into seven configurations. Across 60 synthetic questions, seven configurations and three repeats (1,260 API runs), required-runbook misses fell from 56% to 9% among held-out incidents with a correct runbook (24 baseline, 23 final questions per run, three repeats each). On 15 external AI-written questions ×3 runs, 21/36 eligible runs missed required runbooks (58%). This was not a production deployment.",
     },
     brief: {
       what: { ko: "강사 제공 장애 대응 에이전트에 개선을 스위치로 붙여 효과를 가린 SKALA 4기 개인 평가 과제", en: "SKALA Cohort 4 individual task: added improvements to an instructor-provided incident agent as switches and isolated each effect" },
       pain: { ko: "원본이 질문과 다른 매뉴얼로 답했고, 개선을 한꺼번에 붙이면 효과를 알 수 없음", en: "The original answered with a runbook unrelated to the question, and stacking fixes together would hide which one worked" },
       solution: { ko: "RAG(문서 검색 기반 답변), Judge, 비용 최적화를 설정 스위치로 붙인 7개 구성 비교", en: "Comparison of seven configurations adding RAG (document-search answers), a judge, and cost optimization as config switches" },
       how: { ko: "질문 60개 x 3회, 실제 API(AI 기능을 불러 쓰는 통로) 1,260회 실행, 따로 떼어 둔 시험 문제(holdout) 36개는 v2 구현 전에 고정, 신뢰구간(측정값이 흔들릴 수 있는 폭을 보여 주는 범위)으로 개선별 기여 분리", en: "60 questions x 3 runs, 1,260 real API runs (the API is the interface for calling the AI model); 36 holdout questions fixed before the v2 work; confidence intervals (a range showing how much a measured value could vary) separate each gain" },
-      effect: { ko: "정답 매뉴얼이 있는 holdout 질문에서 필수 매뉴얼 누락 56%에서 9%\n한계: 다른 AI가 쓴 외부 문항 15개에서는 누락 58%", en: "Missed required runbooks fell from 56% to 9% on holdout questions with a matching runbook\nLimit: 58% missed on 15 external questions written by another AI" },
+      effect: { ko: "장애 처리·정답 있는 holdout 표본(회당 원본24·최종23×3회)에서 필수 매뉴얼 누락 56%→9%\n외부 AI 생성 15문항×3회 중 해당 36회에서 21회 누락(58%)", en: "Required runbook misses 56%→9% among eligible holdout incidents with a correct runbook (baseline 24 and final 23 per run ×3)\nExternal AI-written 15 questions ×3 runs: 21/36 eligible runs missed (58%)" },
     },
     context: {
-      ko: "SKALA 4기 AI Agent Mini-Project 선택과제 1(Base AI Agent 개선), 개인 과제\n원본 에이전트(LangGraph, MCP)는 강사 제공 코드, 원본 노드는 그대로 두고 설정으로 교체\nAI 도구와 함께 진행했고 문서의 수치는 결과 파일과 자동 대조\n모의 모니터링과 직접 만든 합성 질문 60개 기준이며 운영 환경 적용은 아님\n한계: 다른 AI가 쓴 외부 문항 15개에서는 누락이 58%로 더 많았음",
-      en: "SKALA Cohort 4 AI Agent Mini-Project, optional task 1 (improving the base agent), individual assignment\nThe original agent (LangGraph, MCP) was instructor-provided; its nodes were left intact and swapped by config\nI worked with AI tools, and every number in the write-up is checked automatically against the result files\nMeasured on mock monitoring data and 60 synthetic questions I wrote; not a production deployment\nLimit: on 15 external questions written by another AI, the miss rate was higher at 58%",
+      ko: "SKALA 4기 AI 서비스 개발 Mini-project(10/20–22 박창렴) 선택과제 1(Base AI Agent 개선), 개인 과제\n원본 에이전트(LangGraph, MCP)는 강사 제공 코드, 원본 노드는 그대로 두고 설정으로 교체\nAI 도구와 함께 진행했고 문서의 수치는 결과 파일과 자동 대조\n모의 모니터링과 직접 만든 합성 질문 60개 기준이며 운영 환경 적용은 아님\n한계: 외부 AI 생성 15문항×3회 중 해당 36회에서 21회 누락(58%)",
+      en: "SKALA Cohort 4 AI Service Development Mini-project (Oct 20–22), optional task 1 (improving the base agent), individual assignment\nThe original agent (LangGraph, MCP) was instructor-provided; its nodes were left intact and swapped by config\nI worked with AI tools, and every number in the write-up is checked automatically against the result files\nMeasured on mock monitoring data and 60 synthetic questions I wrote; not a production deployment\nLimit: on 15 external AI-written questions ×3 runs, 21 of 36 eligible runs missed (58%)",
     },
     story: {
       problem: {
@@ -311,22 +311,22 @@ export const portfolioProjects = [
     },
     highlights: {
       ko: [
-        "RAG 단독 기여: 필수 매뉴얼 누락 **-46%p(95% CI -70 ~ -22)**",
+        "RAG 단독 기여: 필수 매뉴얼 누락 **공통 23문항 -46%p(95% CI -70 ~ -22)**",
         "v2 보완(최소 유사도 미만이면 넣지 않음): 무관 매뉴얼 혼입 -24%p(95% CI -41 ~ -10)",
         "파이프라인 Judge는 품질 향상이 확인되지 않아 그대로 보고(질의당 +1.8 ~ 2.7초)",
         "평가 Judge는 다른 AI가 불합격으로 본 답 29개 중 17개(59%)를 합격 처리, 결론은 코드로 센 지표로 도출",
         "같은 부하로 다시 쟀더니 \"캐스케이드가 지연도 줄였다\"는 결론이 사라져 보고서에서 정정",
         "대가: 최종 구성은 원본보다 질의당 +2.5초(p95 8.6초 → 12.1초)",
-        "오프라인 테스트 230개와 CI(테스트, 수치 재생성 일치, 문서 수치 대조)",
+        "오프라인 테스트 230개(227 통과 + 3 예상 실패/xfail), CI 수치 재생성·문서 대조",
       ],
       en: [
-        "RAG alone: missed required runbooks **-46 pp (95% CI -70 to -22)**",
+        "RAG alone: missed required runbooks **-46 pp on 23 common questions (95% CI -70 to -22)**",
         "v2 fix (skip runbooks below a minimum similarity): irrelevant runbook citations -24 pp (95% CI -41 to -10)",
         "The pipeline judge showed no confirmed quality gain, and I reported it as such (+1.8 to 2.7 s per query)",
         "The evaluation judge passed 17 of 29 answers (59%) that a different AI had failed, so conclusions rest on code-counted metrics",
         "Re-measuring under equal load removed the finding that the cascade also cut latency, and I corrected the report",
         "Trade-off: the final configuration is 2.5 s slower per query than the original (p95 8.6 s → 12.1 s)",
-        "230 offline tests and CI (tests, regenerated-number match, document-number check)",
+        "230 offline tests (227 passed + 3 expected failures/xfail), CI regenerated-number and document checks",
       ],
     },
     proof: {
@@ -343,8 +343,8 @@ export const portfolioProjects = [
       {
         value: "56% → 9%",
         label: {
-          ko: "필수 매뉴얼 누락률(holdout, 정답 매뉴얼이 있는 질문 x 3회 평균)",
-          en: "Missed required runbooks (holdout questions that have a matching runbook, mean of 3 runs)",
+          ko: "필수 매뉴얼 누락률(장애 처리·정답 있는 holdout, 원본24·최종23문항/회 ×3)",
+          en: "Required runbook misses (eligible holdout incidents with correct runbooks: baseline 24 / final 23 per run ×3)",
         },
       },
       {
@@ -425,14 +425,14 @@ export const portfolioProjects = [
         "평가 Judge를 믿지 않고 코드로 센 지표로 결론을 낸 이유는 무엇인가요?",
         "파이프라인 Judge가 품질을 올리지 못했는데도 남긴 이유와, 질의당 +2.5초를 감수한 판단은?",
         "합성 문제 60개로 낸 결과를 실제 운영에 그대로 믿을 수 있나요?",
-        "holdout에서는 누락이 9%인데 다른 AI가 쓴 블라인드 15문항에서는 58%입니다. 기준값이 개발 문항에 맞춰진 것 아닌가요?",
+        "holdout 최종 누락이 9%인데 외부 AI 질문의 해당 36회 중 21회(58%)가 누락입니다. 기준값이 개발 문항에 맞춰진 것 아닌가요?",
       ],
       en: [
         "The base agent was instructor-provided code. What did you yourself do?",
         "Why did you draw conclusions from code-counted metrics instead of trusting the evaluation Judge?",
         "The pipeline Judge did not improve quality. Why keep it, and why accept +2.5 seconds per query?",
         "Can results from 60 synthetic questions be trusted as-is in production?",
-        "Misses were 9% on the holdout but 58% on 15 blind questions written by another AI. Isn't the threshold fitted to the dev questions?",
+        "Final holdout misses were 9%, but external AI-written questions missed in 21/36 eligible runs (58%). Could the threshold have fitted the development questions?",
       ],
     },
     links: {
@@ -601,8 +601,8 @@ export const portfolioProjects = [
       en: "Aug 12 - 13, 2026",
     },
     category: {
-      ko: "SKALA 4기 개인 과제 / sLLM 파인튜닝",
-      en: "SKALA Cohort 4 Individual Assignment / sLLM Fine-tuning",
+      ko: "SKALA 4기 sLLM 및 Fine Tuning / 개인 실습",
+      en: "SKALA Cohort 4 sLLM & Fine Tuning / Individual lab",
     },
     title: {
       ko: "가상 회사 사내 규정 안내 챗봇 | 소형 AI 모델 학습과 답변 품질 검증",
@@ -620,8 +620,8 @@ export const portfolioProjects = [
       effect: { ko: "측정 결과: 환각 검사는 20문항 중 5문항에만 적용, 학습 샘플 582건 중 148건(25.4%)의 정답이 잘림", en: "Measured: hallucination check covered only 5 of 20 questions; answers were truncated in 148 of 582 training samples (25.4%)" },
     },
     context: {
-      ko: "2026.8.12~13 임성열 교수 sLLM 구현 및 파인튜닝(16시간), 개인 실습\n교수 제공 Human AI Corporation 인사·보안·복지 QA: 학습582·검증97·평가20(known15/unknown5)\n1일차 제공 검색 결과 분석(직접 검색 재현 아님), 2일차 Qwen2.5-1.5B LoRA 학습·평가 감사\nAI 도구와 함께 점검했고 최종 검증 직접 수행; 교육 평가 합산 점수의 환각 검사 공백 기록",
-      en: "Aug 12–13, 2026 (16 hours), individual sLLM fine-tuning lab\nInstructor-provided Human AI Corporation HR/security/welfare Q&A: train 582, validation 97, evaluation 20 (15 known/5 unknown)\nDay 1 analyzed supplied retrieval outputs without reproducing search; Day 2 ran Qwen2.5-1.5B LoRA and audited evaluation\nUsed AI tools with personal final verification; recorded the hallucination-check gap in the course composite score",
+      ko: "2026.8.12~13 임성열 교수 sLLM 및 Fine Tuning(16시간), 개인 실습\n교수 제공 Human AI Corporation 인사·보안·복지 QA: 학습582·검증97·평가20(known15/unknown5)\n1일차 제공 검색 결과 분석(직접 검색 재현 아님), 2일차 Qwen2.5-1.5B LoRA 학습·평가 감사\nAI 도구와 함께 점검했고 최종 검증 직접 수행; 교육 평가 합산 점수의 환각 검사 공백 기록",
+      en: "Aug 12–13, 2026 (16 hours), individual sLLM & Fine Tuning lab\nInstructor-provided Human AI Corporation HR/security/welfare Q&A: train 582, validation 97, evaluation 20 (15 known/5 unknown)\nDay 1 analyzed supplied retrieval outputs without reproducing search; Day 2 ran Qwen2.5-1.5B LoRA and audited evaluation\nUsed AI tools with personal final verification; recorded the hallucination-check gap in the course composite score",
     },
     story: {
       problem: {
@@ -745,8 +745,8 @@ export const portfolioProjects = [
       en: "Aug 2026",
     },
     category: {
-      ko: "SKALA 4기 공통 프로젝트 / MSA 팀 실습",
-      en: "SKALA Cohort 4 Shared Project / MSA Team Lab",
+      ko: "SKALA 4기 Agile 방법론 및 MSA 개발 / 팀 실습",
+      en: "SKALA Cohort 4 Agile Methodology and MSA Development / Team lab",
     },
     title: {
       ko: "P-Match | 기업 구매 담당자와 공급사를 잇는 조달 매칭 플랫폼",
@@ -764,8 +764,8 @@ export const portfolioProjects = [
       effect: { ko: "본인 작성 검증 테스트 14건 통과\n한계: 실제 HTTP 500에서 200으로 바뀌는 과정은 미측정", en: "All 14 of my verification tests pass\nLimit: the real HTTP 500-to-200 change was not measured" },
     },
     context: {
-      ko: "SKALA 4기 공통 프로젝트, 도메인별 분업(User, Order, Payment, Matching, Delivery 등)\n강사가 제공한 MSA 템플릿을 조달 도메인으로 바꾸는 과제(팀 인프라는 Kafka, Docker Compose)\n인증 서버는 소스가 없는 완제품이라 고칠 수 없는 조건",
-      en: "A SKALA Cohort 4 shared project split by domain (User, Order, Payment, Matching, Delivery, and more)\nThe task was to adapt an instructor-provided MSA template to the procurement domain (team infrastructure: Kafka, Docker Compose)\nThe auth server was a prebuilt binary without source, so it could not be changed",
+      ko: "SKALA 4기 Agile 방법론 및 MSA 개발 팀 실습, 도메인별 분업(User, Order, Payment, Matching, Delivery 등)\n강사가 제공한 MSA 템플릿을 조달 도메인으로 바꾸는 과제(팀 인프라는 Kafka, Docker Compose)\n인증 서버는 소스가 없는 완제품이라 고칠 수 없는 조건",
+      en: "A SKALA Cohort 4 Agile Methodology and MSA Development team lab split by domain (User, Order, Payment, Matching, Delivery, and more)\nThe task was to adapt an instructor-provided MSA template to the procurement domain (team infrastructure: Kafka, Docker Compose)\nThe auth server was a prebuilt binary without source, so it could not be changed",
     },
     story: {
       problem: {
@@ -887,12 +887,12 @@ export const portfolioProjects = [
     sortDate: "2026-07-27",
     stack: ["PostgreSQL", "SQL", "Materialized View", "EXPLAIN (BUFFERS)"],
     period: {
-      ko: "2026.07.22 - 2026.07.27",
-      en: "Jul 22 - 27, 2026",
+      ko: "2026.07.22–24 수업 · 07.26 과제",
+      en: "Jul 22–24, 2026 course · Jul 26 assignment",
     },
     category: {
-      ko: "SKALA 4기 종합실습 / DB와 SQL",
-      en: "SKALA Cohort 4 Comprehensive Lab / Database & SQL",
+      ko: "SKALA 4기 스마트 데이터 이해 및 활용 / DB·SQL 종합실습",
+      en: "SKALA Cohort 4 Smart Data Understanding and Application / DB & SQL Lab",
     },
     title: {
       ko: "CampusHub | 학사관리 데이터베이스의 성적·수강 데이터 분석 및 정확성 검증 실습",
@@ -910,8 +910,8 @@ export const portfolioProjects = [
       effect: { ko: "재구매율 분모를 2,228명에서 1,698명으로 바로잡아 10.13%로 정정, 종합실습 2에서 오분류 902건 교정", en: "Corrected the repurchase-rate denominator from 2,228 to 1,698 customers (10.13%), and fixed 902 misclassified rows in lab 2" },
     },
     context: {
-      ko: "SKALA 4기 DB/SQL 종합실습(개인), 실습 세 개가 각각 100점(S)\n2026.7.24 스마트 데이터 이해 및 활용 Day2(백정열/김덕우): 교수 제공 CampusHub 학생1,000·수강2,302(고아 ID2)·고객500·주문3,000·사원311, PostgreSQL17 psql, 25/25·118p·87캡처\nQ24 개인 902건 수정은 4인 팀 데이터 분석과 구분",
-      en: "SKALA Cohort 4 individual comprehensive DB/SQL lab; each lab scored 100 (S)\nJul 24, 2026 Smart Data Understanding and Application Day 2: instructor-provided CampusHub data (1,000 students, 2,302 enrollments including 2 orphan IDs, 500 customers, 3,000 orders, 311 employees), PostgreSQL 17 psql, 25/25 tasks, 118-page report, 87 captures\nQ24's 902-row individual correction is distinct from the four-person team data-analysis exercise.",
+      ko: "SKALA 4기 스마트 데이터 이해 및 활용(7/22–24), 개인 DB/SQL 실습 세 개 각각 100점(S); 별도 E-Commerce Day3 과제 보고서 7/26\n2026.7.24 스마트 데이터 이해 및 활용 Day2(백정열/김덕우): 교수 제공 CampusHub 학생1,000·수강2,302(고아 ID2)·고객500·주문3,000·사원311, PostgreSQL17 psql, 25/25·118p·87캡처\nQ24 개인 902건 수정은 4인 팀 데이터 분석과 구분",
+      en: "SKALA Cohort 4 Smart Data Understanding and Application (Jul 22–24); three individual DB/SQL labs each scored 100 (S); separate E-Commerce Day 3 report dated Jul 26\nJul 24, 2026 Smart Data Understanding and Application Day 2: instructor-provided CampusHub data (1,000 students, 2,302 enrollments including 2 orphan IDs, 500 customers, 3,000 orders, 311 employees), PostgreSQL 17 psql, 25/25 tasks, 118-page report, 87 captures\nQ24's 902-row individual correction is distinct from the four-person team data-analysis exercise.",
     },
     story: {
       problem: {
@@ -1164,8 +1164,8 @@ export const portfolioProjects = [
           en: "A Defect Found Under Load",
         },
         body: {
-          ko: "개인 저장소 재측정에서, 요청 번호 발급에 부하를 건 결과를 검토하다 발견(운영 환경 아님)\n증상: 하루 1,001번째 요청부터 등록이 전부 실패(500)\n원인: 일련번호를 **문자열로 비교**해 \"999\"가 \"1000\"보다 크다고 판단, 이미 있는 번호를 다시 만들려다 충돌, 재시도 5회를 모두 소진해 실패\n기존 테스트는 3건만 만들고 번호 형식도 세 자리로 고정해 이 경우가 설계에서 빠져 있었음\n999와 1000을 심고 다음 번호가 1001인지 보는 **회귀 테스트를 먼저** 써서, 수정 브랜치에서 수정 전 실패와 수정 뒤 통과 확인\n수정은 별도 브랜치와 PR로 올렸고 아직 main에는 반영하지 않음\n배운 점: 문자열로 저장한 숫자는 9→10, 99→100, 999→1000 같은 경계값을 먼저 시험해야 함",
-          en: "Found while reviewing a re-measurement of the personal repository that load-tested request-number generation (not a production environment)\nSymptom: every registration failed (500) from the 1,001st request of the day\nCause: serial numbers were **compared as strings**, so \"999\" ranked above \"1000\"; it tried to create an existing number again, hit a conflict, and failed after using up all five retries\nThe existing tests created only three requests and fixed the number format at three digits, so this case was never covered\nWrote a **regression test first** that seeds 999 and 1000 and expects 1001 next; on the fix branch, confirmed it failed before the fix and passed after\nThe fix is on a separate branch and pull request and has not been merged into main yet\nLesson: numbers stored as strings need boundary tests such as 9→10, 99→100, and 999→1000 first",
+          ko: "개인 저장소 재측정에서, 요청 번호 발급에 부하를 건 결과를 검토하다 발견(운영 환경 아님)\n증상: 하루 1,001번째 요청부터 등록이 전부 실패(500)\n원인: 일련번호를 **문자열로 비교**해 \"999\"가 \"1000\"보다 크다고 판단, 이미 있는 번호를 다시 만들려다 충돌, 재시도 5회를 모두 소진해 실패\n기존 테스트는 3건만 만들고 번호 형식도 세 자리로 고정해 이 경우가 설계에서 빠져 있었음\n999와 1000을 심고 다음 번호가 1001인지 보는 **회귀 테스트를 먼저** 써서, 수정 브랜치에서 수정 전 실패와 수정 뒤 통과 확인\n별도 브랜치 회귀 검증 후 개인 저장소 PR #1은 11/25 main에 병합(실제 운영 적용 아님)\n배운 점: 문자열로 저장한 숫자는 9→10, 99→100, 999→1000 같은 경계값을 먼저 시험해야 함",
+          en: "Found while reviewing a re-measurement of the personal repository that load-tested request-number generation (not a production environment)\nSymptom: every registration failed (500) from the 1,001st request of the day\nCause: serial numbers were **compared as strings**, so \"999\" ranked above \"1000\"; it tried to create an existing number again, hit a conflict, and failed after using up all five retries\nThe existing tests created only three requests and fixed the number format at three digits, so this case was never covered\nWrote a **regression test first** that seeds 999 and 1000 and expects 1001 next; on the fix branch, confirmed it failed before the fix and passed after\nAfter regression verification in a separate branch, personal-repository PR #1 was merged into main on Nov 25; not deployed in production\nLesson: numbers stored as strings need boundary tests such as 9→10, 99→100, and 999→1000 first",
         },
       },
       {
@@ -1190,14 +1190,14 @@ export const portfolioProjects = [
         "왜 AI가 승인까지 하지 않고 근거 수집에서 멈추도록 설계했나요?",
         "외부 LLM을 쓸 수 없는 환경이라는 제약을 설계에 어떻게 반영했나요?",
         "1,001번째 요청 결함은 어떻게 찾았고, 왜 기존 테스트가 잡지 못했나요?",
-        "결함 수정 PR을 아직 머지하지 않은 이유는 무엇인가요?",
+        "결함 수정 PR을 병합하기 전에 어떤 회귀 검증을 했나요?",
       ],
       en: [
         "Which hypotheses did the interview show to be wrong?",
         "Why did you stop the AI at evidence gathering instead of letting it approve?",
         "How did the no-external-LLM constraint shape the design?",
         "How did you find the 1,001st-request defect, and why did the existing tests miss it?",
-        "Why haven't you merged the fix pull request yet?",
+        "What regression verification did you perform before merging the fix PR?",
       ],
     },
     heroImage: "/projects/argus/agent-run-polling.webp",
@@ -1820,8 +1820,8 @@ export const portfolioProjects = [
       en: "EasyExam (Qlog) | Exam Preparation and Marking for Academy Teachers",
     },
     summary: {
-      ko: "학원 강사가 문제 검색, 시험지 만들기, 채점과 학생 약점 분석을 한곳에서 처리하도록 기획한 팀 사업 피칭입니다.\nSSAFY 창업캠프(삼성, JA Korea)에 팀 No Problem으로 참가해 피칭한, 학원 강사용 AI 문제은행, 시험지 생성, 자동 채점 SaaS입니다. **창업관심팀 최우수팀**으로 선정되었습니다.",
-      en: "A team business pitch to help tutors find questions, assemble exams, grade work and review student weak points in one place.\nAn AI question-bank, exam-builder, and auto-grading SaaS for academy instructors, pitched by Team No Problem at the SSAFY Startup Camp (Samsung and JA Korea). Selected as Best Team among startup-interest teams.",
+      ko: "학원 강사가 문제 검색, 시험지 만들기, 채점과 학생 약점 분석을 한곳에서 처리하도록 기획한 팀 사업 피칭입니다.\nSSAFY 창업캠프(삼성, JA Korea)에 팀 No Problem으로 참가해 피칭한, 학원 강사용 AI 문제은행, 시험지 생성, 자동 채점 SaaS입니다. **창업관심팀 최우수팀**으로 선정되었습니다. 5인 팀 사업 기획·피칭이며 실제 구현·시장/효과 실측은 하지 않았고 저는 마케팅·SEO를 담당했습니다.",
+      en: "A team business pitch to help tutors find questions, assemble exams, grade work and review student weak points in one place.\nAn AI question-bank, exam-builder, and auto-grading SaaS for academy instructors, pitched by Team No Problem at the SSAFY Startup Camp (Samsung and JA Korea). Selected as Best Team among startup-interest teams. This was a five-person business pitch, not an implemented product or measured market outcome; I handled marketing and SEO.",
     },
     brief: {
       what: { ko: "학원 강사용 AI 문제은행, 시험지 생성, 자동 채점 SaaS, SSAFY 창업캠프 팀 No Problem(5명) 피칭", en: "AI question bank, exam builder, and auto-grading SaaS for academy instructors; pitched by Team No Problem (5) at SSAFY Startup Camp" },
@@ -2317,8 +2317,8 @@ export const portfolioProjects = [
       en: "DailyLog | Conversational Daily Reflection Service",
     },
     summary: {
-      ko: "매일 빈 화면에서 무엇을 쓸지 막히는 사용자가 질문에 답하며 하루를 기록하고 다음 행동을 정하도록 돕는 팀 서비스입니다. 2026.2~4 SSAFY 14기 특화 6명 팀 프로젝트에서 교육생 설문을 바탕으로 PM·프론트엔드를 맡아 사용자 여정, 부족한 정보만 묻는 질문 흐름, 우선순위와 화면을 설계했습니다. 음성 입력·검색·추천은 팀 구현입니다. 광주1반 8팀 중 3등, 기록 완료 3분은 실측이 아닌 목표입니다. 11월에는 개인 후속 검증에서 결함을 수정하고 출시 기준 미충족도 확인했습니다.",
-      en: "A team service helping users who struggle with a blank diary page reflect on their day by answering prompts and choose a next action. In the six-person SSAFY Cohort 14 specialized project (Feb–Apr 2026), a trainee survey identified difficulty starting a record. As PM/frontend contributor I shaped the journey, question flow for missing information, priorities and UI; voice, retrieval and recommendations were team work. We placed third of eight teams in Gwangju Class 1, while three-minute completion was a target, not a measured outcome. In November I independently retested defects and found unresolved release requirements.",
+      ko: "매일 빈 화면에서 무엇을 쓸지 막히는 사용자가 질문에 답하며 하루를 기록하고 다음 행동을 정하도록 돕는 팀 서비스입니다. 2026.2~4 SSAFY 14기 특화 6명 팀 프로젝트에서 교육생 설문 95건 중 71건(74.7%, 중복 제거 전)이 기록 시작의 어려움을 답한 것을 바탕으로 PM·프론트엔드를 맡아 사용자 여정, 부족한 정보만 묻는 질문 흐름, 우선순위와 화면을 설계했습니다. 음성 입력·검색·추천은 팀 구현입니다. 광주1반 8팀 중 3등, 기록 완료 3분은 실측이 아닌 목표입니다. 11월에는 개인 후속 검증에서 결함을 수정하고 출시 기준 미충족도 확인했습니다.",
+      en: "A team service helping users who struggle with a blank diary page reflect on their day by answering prompts and choose a next action. In the six-person SSAFY Cohort 14 specialized project (Feb–Apr 2026), 71 of 95 trainee survey responses (74.7%, before deduplication) reported difficulty starting a record. As PM/frontend contributor I shaped the journey, question flow for missing information, priorities and UI; voice, retrieval and recommendations were team work. We placed third of eight teams in Gwangju Class 1, while three-minute completion was a target, not a measured outcome. In November I independently retested defects and found unresolved release requirements.",
     },
     brief: {
       what: { ko: "AI 질문으로 회고와 다음 행동 추천을 돕는 서비스, SSAFY 특화 프로젝트 6명 팀(PM, 프론트엔드)", en: "Service using AI questions for reflection and next-action recommendation; SSAFY specialized project, six-person team (PM, frontend)" },
@@ -2332,8 +2332,8 @@ export const portfolioProjects = [
       en: "3rd place in Gwangju Class 1 at the SSAFY Cohort 14 showcase (8 teams)",
     },
     context: {
-      ko: "사용자가 기록을 멈추는 문제를 AI 질문 흐름으로 해결\nSSAFY 14기 특화프로젝트 발표회 **광주1반 3등**",
-      en: "Solved the problem of users who stop recording with an AI question flow\nSSAFY Cohort 14 Specialized Project showcase, **3rd place in Gwangju Class 1**",
+      ko: "사용자가 기록을 시작하는 부담을 줄이기 위한 AI 질문 흐름\nSSAFY 14기 특화프로젝트 발표회 광주1반 3등(8팀)\n공개 GitHub는 골격 및 일부 stub으로 팀 전체 실제 구현과 동일하지 않음",
+      en: "An AI question flow intended to ease the burden of starting a record\nSSAFY Cohort 14 Specialized Project showcase, third in Gwangju Class 1 (8 teams)\nThe public GitHub repository is a skeleton with some stubs, not the complete team implementation",
     },
     story: {
       problem: {
@@ -2379,12 +2379,12 @@ export const portfolioProjects = [
     },
     proof: {
       ko: [
-        "사용자가 기록을 멈추는 문제를 **AI 질문 흐름**으로 해결",
+        "사용자가 기록을 멈추는 문제를 줄이려는 **AI 질문 흐름 설계**(효과 미측정)",
         "인지적 부하를 줄이는 **슬롯 기반 질문 엔진** 설계",
         "PM으로서 팀의 **기획 방향이 흔들리지 않게** 조율",
       ],
       en: [
-        "Solved behavioral problems through technical structures (AI flows).",
+        "Designed an AI question flow to reduce the recording bottleneck; impact not measured.",
         "Demonstrated planning skills by designing a slot-based engine to reduce cognitive load.",
         "Proven PM skills in aligning team direction consistently.",
       ],
@@ -2398,10 +2398,10 @@ export const portfolioProjects = [
         },
       },
       {
-        value: "74.8%",
+        value: "74.7%",
         label: {
-          ko: "SSAFY 교육생 설문에서 \"하루 기록을 시작하는 것이 어렵다\"고 답한 비율",
-          en: "Share of SSAFY trainees surveyed who said starting a daily entry is hard",
+          ko: "SSAFY 교육생 설문 95응답 중 71건(74.7%, 중복 응답 제거 전)에서 하루 기록 시작이 어렵다고 응답",
+          en: "71 of 95 survey responses (74.7%, before deduplication) reported difficulty starting a diary",
         },
       },
       {
@@ -2422,8 +2422,8 @@ export const portfolioProjects = [
         en: "Reducing cognitive load of blank screens through a slot-based query engine",
       },
       content: {
-        ko: "일기를 계속 쓰지 못하는 이유를 의지 부족이 아닌 빈 화면의 인지적 부하로 정의\nAI가 먼저 질문을 던지는 가이드형 UX 설계\n문제는 LLM이 매번 일관된 질문을 던지지 못한다는 점\n필수 정보(사건, 감정, 원인 등)를 '슬롯'으로 관리, **부족한 정보만 골라 질문**\n'슬롯 기반 동적 질문 엔진' 기획으로 기록 완료율과 데이터의 질을 함께 확보",
-        en: "Defined why people can't keep a diary as the cognitive load of a blank screen, not lack of will\nDesigned a guided UX in which AI asks the first question\nProblem: an LLM cannot ask consistent questions every time\nManages essential information (event, emotion, cause) as 'slots' and **asks only about what is missing**\nPlanned a 'slot-based dynamic question engine' to secure both completion rate and data quality",
+        ko: "일기를 계속 쓰지 못하는 이유를 의지 부족이 아닌 빈 화면의 인지적 부하로 정의\nAI가 먼저 질문을 던지는 가이드형 UX 설계\n문제는 LLM이 매번 일관된 질문을 던지지 못한다는 점\n필수 정보(사건, 감정, 원인 등)를 '슬롯'으로 관리, **부족한 정보만 골라 질문**\n'슬롯 기반 동적 질문 엔진' 기획으로 기록 완료율과 데이터의 질을 함께 확보하고자 설계(실제 개선 효과 미측정)",
+        en: "Defined why people can't keep a diary as the cognitive load of a blank screen, not lack of will\nDesigned a guided UX in which AI asks the first question\nProblem: an LLM cannot ask consistent questions every time\nManages essential information (event, emotion, cause) as 'slots' and **asks only about what is missing**\nPlanned a 'slot-based dynamic question engine' to improve completion rate and data quality; neither improvement was measured",
       },
     },
     sections: [
@@ -2549,8 +2549,8 @@ export const portfolioProjects = [
       effect: { ko: "기대 효과: 결정 근거를 남겨 같은 논의의 반복 감소(측정 결과 없음)", en: "Expected: fewer repeated discussions by keeping decision rationale (no measured result)" },
     },
     context: {
-      ko: "GitHub의 Issue, PR, Merge 개념을 일반 협업 흐름에 적용\n'의사결정의 확실성'을 제공하려 한 시도",
-      en: "Applied GitHub's Issue, PR, and Merge concepts to general collaboration flows\nAn attempt to provide 'decision certainty'",
+      ko: "GitHub의 Issue, PR, Merge 개념을 일반 협업 흐름에 적용\n'의사결정의 확실성'을 제공하려 한 시도\n최종 발표자료 6명, Git 작성자 5명; 중도이탈 여부 미확인",
+      en: "Applied GitHub's Issue, PR, and Merge concepts to general collaboration flows\nAn attempt to provide 'decision certainty'\nFinal deck lists six people, while Git records five commit authors; reason unconfirmed",
     },
     story: {
       problem: {
@@ -2567,8 +2567,8 @@ export const portfolioProjects = [
       },
     },
     team: {
-      ko: "5명 팀 프로젝트",
-      en: "Five-person team project",
+      ko: "최종 발표자료 팀원 6명 / Git 커밋 작성자 5명(차이 사유 미확인)",
+      en: "Six team members in the final deck / five Git commit authors (reason for the difference unconfirmed)",
     },
     role: {
       ko: "기획과 화면 초안 | 기획안과 시나리오, 3단계 와이어프레임(로우, 미들, 하이파이), 하이파이를 발전시킨 React 프로토타입(화면 25쪽), 기획 발표 자료와 대본, 최종 시연 | 최종 화면 코드는 팀장이 이 초안을 기준으로 다시 설계해 보완",
@@ -3356,7 +3356,7 @@ export const portfolioProjects = [
       what: { ko: "오프라인 가전 매장용 상담 CRM, SSAFY 1학기 관통 프로젝트 2명 팀(데이터 수집과 정제, 요구사항 정의서와 발표 스크립트 작성 담당)", en: "Consultation CRM for offline appliance stores; SSAFY 1st-semester integrated project, two-person team (I handled data collection and cleaning, the requirements spec and the presentation script)" },
       pain: { ko: "고객도 직원도 지난 상담 내용을 기억하지 못해 매번 처음부터 다시 설명하고, 추천이 직원의 감에 기대는 상황", en: "Neither customer nor staff remembers the last consultation, so explanations restart every visit and recommendations rely on staff intuition" },
       solution: { ko: "고객 검색, 상담 기록, 상담 내용 기반 제품 추천, 배송 일정 캘린더를 한 흐름으로 묶은 CRM", en: "A CRM that ties customer search, consultation records, consultation-based product recommendation and a delivery calendar into one flow" },
-      how: { ko: "본인은 제품 데이터 수집(크롤링)과 정제, DB 정리, 기능 25개와 비기능 10개 요구사항 정의서, 발표 스크립트를 맡음. Django 구현과 발표는 팀장인 팀원이 맡고 시연은 함께 진행", en: "I handled product data collection (crawling), cleaning and database preparation, the requirements spec (25 functional, 10 non-functional) and the presentation script; my teammate, the team lead, did the Django implementation and the presentation, and we ran the demo together" },
+      how: { ko: "본인은 제품 데이터 수집(크롤링)과 정제, DB 정리, 기능 25개와 비기능 10개 요구사항 정의서, 발표 스크립트를 맡음. Django 구현은 팀원 몫이며 발표자·팀장은 확인되지 않음. 본인은 대본 작성과 공동 시연", en: "I handled product data collection (crawling), cleaning and database preparation, the requirements spec (25 functional, 10 non-functional) and the presentation script; a teammate implemented Django; the presenter and team-lead identity are unverified. I wrote the script and co-ran the demo" },
       effect: { ko: "SSAFY 관통 프로젝트 경진대회의 14분 발표 시간에 맞춰 도입 2분, 상황극 시연 8분, 기술 설명 3분 대본을 짬. 정량 성과는 측정하지 않음", en: "Scripted a 14-minute contest slot as a 2-minute intro, 8-minute role-play demo and 3-minute tech explanation; no quantitative results were measured" },
     },
     context: {
@@ -3421,8 +3421,8 @@ export const portfolioProjects = [
       {
         value: "14분",
         label: {
-          ko: "경진대회 직접 시연 발표",
-          en: "Live-demo presentation at the contest",
+          ko: "경진대회 발표 시간(대본 및 공동 시연 기여)",
+          en: "Contest presentation slot (script and shared demo contribution)",
         },
       },
     ],
@@ -3526,19 +3526,19 @@ export const portfolioProjects = [
       en: "Ops Sentinel | Infrastructure Incident Monitoring API",
     },
     summary: {
-      ko: "서버 자원 상태에 이상이 생기면 담당자가 사건과 조치 이력을 확인할 수 있도록 만든 가상 인프라 개인 실습입니다.\n가상 인프라 지표를 감시하다 이상을 감지하면 사건을 만들고 조치를 기록하는 API입니다. 판단은 규칙 엔진이 하고 LLM은 사후 설명만 맡깁니다. 같은 리소스에 동시 요청 150건씩 3회를 보냈을 때 500이 360건 나던 구조를 고쳐 **450건 전부 201**로 바꿨습니다.",
-      en: "An individual simulated infrastructure lab that records incidents and actions when server resource metrics become abnormal.\nAn API that watches virtual infrastructure metrics, opens an incident when it detects an anomaly, and records the response. A rule engine makes the decisions and the LLM only explains afterwards. Under 3 rounds of 150 concurrent requests on the same resource, 360 requests used to fail with 500; after the fix **all 450 returned 201**.",
+      ko: "서버 자원 상태에 이상이 생기면 담당자가 사건과 조치 이력을 확인할 수 있도록 만든 가상 인프라 개인 실습입니다.\n가상 인프라 지표를 감시하다 이상을 감지하면 사건을 만들고 조치를 기록하는 API입니다. 판단은 규칙 엔진이 하고 LLM은 사후 설명만 맡깁니다. H2 단일 JVM·AI mock 무지연·pool10에서 같은 리소스에 동시 요청 150건씩 3회를 보냈을 때 500이 360건 나던 구조를 고쳐 **450건 전부 201**로 바꿨습니다. 실제 OpenAI·PostgreSQL 운영 부하 검증은 아닙니다.",
+      en: "An individual simulated infrastructure lab that records incidents and actions when server resource metrics become abnormal.\nAn API that watches virtual infrastructure metrics, opens an incident when it detects an anomaly, and records the response. A rule engine makes the decisions and the LLM only explains afterwards. In an H2 single-JVM test with zero-delay mock AI and pool 10, under 3 rounds of 150 concurrent requests on the same resource, 360 requests used to fail with 500; after the fix **all 450 returned 201**. Real OpenAI and production PostgreSQL load were not measured.",
     },
     brief: {
       what: { ko: "인프라 지표 이상을 감지해 사건을 만들고 조치를 기록하는 백엔드 API, SKALA 4기 백엔드 최종 실습(개인)", en: "A backend API that detects metric anomalies, opens incidents and records responses; SKALA Cohort 4 backend final lab (individual)" },
-      pain: { ko: "같은 리소스에 동시 요청이 몰리면 500이 대량 발생(150건 x 3회 중 500 360건, p95 30.11초)", en: "Concurrent requests on the same resource produced a flood of 500s (360 of 450 across 3 rounds of 150, p95 30.11 s)" },
+      pain: { ko: "H2 단일 JVM·AI mock 무지연·pool10, 같은 리소스에 동시 요청이 몰리면 500이 대량 발생(150건 x 3회 중 500 360건, p95 30.11초)", en: "H2 single JVM, zero-delay mock AI, pool 10: concurrent requests on the same resource produced a flood of 500s (360 of 450 across 3 rounds of 150, p95 30.11 s)" },
       solution: { ko: "외부 AI 호출을 비관적 락을 쥔 트랜잭션 밖으로 빼 커밋 뒤 비동기로 실행", en: "Moved the external AI call out of the transaction holding a pessimistic lock, running it asynchronously after commit" },
       how: { ko: "커넥션 풀을 60에서 10으로 되돌린 조건에서 다시 측정해 \"풀 증설은 증상 완화\"라는 가설을 검증", en: "Re-measured with the connection pool set back from 60 to 10 to test the hypothesis that a bigger pool only eases the symptom" },
       effect: { ko: "수정 후 450건 전부 201, p95 0.17초, 감사 기록 450/450", en: "After the fix all 450 returned 201, p95 0.17 s, and 450/450 audit records" },
     },
     context: {
-      ko: "SKALA 4기 백엔드 최종 실습 개인 과제(2026.08.08 22:38 - 08.09 07:20)\n판단은 규칙 엔진, LLM은 사후 설명만 맡긴다는 설계 원칙에서 출발\n2026-09-28에 동시성 결함을 다시 재고 수정 방향을 정함",
-      en: "SKALA Cohort 4 backend final lab, individual (Aug 8, 22:38 to Aug 9, 07:20, 2026)\nStarted from the design principle that a rule engine decides and the LLM only explains afterwards\nRe-measured the concurrency defect on Sep 28, 2026 and set the direction of the fix",
+      ko: "SKALA 4기 백엔드 최종 실습 개인 과제(2026.08.08 22:38 - 08.09 07:20)\n판단은 규칙 엔진, LLM은 사후 설명만 맡긴다는 설계 원칙에서 출발\n2026-09-28 동시성 결함 재측정(H2 단일 JVM, AI mock 무지연, pool10), 개인 저장소 PR #48 11/25 병합. 실제 OpenAI·PostgreSQL 부하는 미측정. README 지연 주입 조건은 별도(500 372건, p95 30.19→0.11초)",
+      en: "SKALA Cohort 4 backend final lab, individual (Aug 8, 22:38 to Aug 9, 07:20, 2026)\nStarted from the design principle that a rule engine decides and the LLM only explains afterwards\nRe-measured Sep 28 (H2 single JVM, zero-delay AI mock, pool 10); personal-repository PR #48 merged Nov 25. Real OpenAI and production PostgreSQL load were not measured. README delay-injection test is separate (372 HTTP 500s, p95 30.19→0.11 s)",
     },
     story: {
       problem: {
@@ -3594,15 +3594,15 @@ export const portfolioProjects = [
       {
         value: "450/450",
         label: {
-          ko: "수정 후 동시 요청 201 응답(수정 전 500 360건)",
-          en: "201 responses after the fix (360 returned 500 before)",
+          ko: "H2·AI mock·pool10, 수정 후 201 응답(수정 전 500 360건)",
+          en: "H2, zero-delay AI mock, pool 10: HTTP 201 after fix (360 HTTP 500 before)",
         },
       },
       {
         value: { ko: "0.17초", en: "0.17 s" },
         label: {
-          ko: "수정 후 p95 응답 시간(수정 전 30.11초)",
-          en: "p95 response time after the fix (30.11 s before)",
+          ko: "동일 H2·AI mock 조건 수정 후 p95(수정 전 30.11초)",
+          en: "p95 after fix in the same H2/mock-AI test (30.11 s before)",
         },
       },
       {
@@ -3939,16 +3939,16 @@ export const portfolioProjects = [
       en: "Oct 2, 2026",
     },
     category: {
-      ko: "SKALA 4기 데이터분석 미니 프로젝트 2일차 / 개인 경연",
-      en: "SKALA Cohort 4 Data Analysis Mini Project Day 2 / Individual competition",
+      ko: "SKALA 4기 데이터분석 및 AIOps – 데이터분석 Mini Project / 2일차 개인 경연",
+      en: "SKALA Cohort 4 Data Analysis & AIOps – Data Analysis Mini Project / Day 2 individual competition",
     },
     title: {
       ko: "신약 후보 독성 예측 | 분자 데이터 분류 경연",
       en: "Drug Candidate Toxicity Prediction | Molecular Data Classification Competition",
     },
     summary: {
-      ko: "신약 후보의 분자 구조 데이터를 이용해 독성 여부를 분류하는 하루 개인 데이터분석 경연입니다.\n분자 구조로 독성 여부를 예측하는 하루 경연에서 5번 제출로 F1을 0.8220에서 **0.8456**으로 올려 119명 중 17위를 했습니다. 경연 데이터의 84.2%가 공개 원본에 있다는 것을 확인했지만, 공지와 스스로 정한 원칙에 따라 정답 조회는 쓰지 않았습니다.",
-      en: "A one-day individual data analysis competition classifying molecular structures by toxicity.\nIn a one-day competition predicting toxicity from molecular structure, I raised F1 from 0.8220 to **0.8456** over five submissions and placed 17th of 119. I confirmed that 84.2% of the competition data existed in a public source, but following the notice and my own rule I did not look up answers.",
+      ko: "신약 후보의 분자 구조 데이터를 이용해 독성 여부를 분류하는 하루 개인 데이터분석 경연입니다.\n분자 구조로 독성 여부를 예측하는 하루 경연에서 5번 제출로 F1을 0.8220에서 **0.8456**으로 올려 119명 중 17위를 했습니다. 공개 원본과 겹친 학습 데이터 6,965/8,349건(83.4%), 테스트 781/927건(84.2%)을 확인했지만, 공지와 스스로 정한 원칙에 따라 정답 조회는 쓰지 않았습니다.",
+      en: "A one-day individual data analysis competition classifying molecular structures by toxicity.\nIn a one-day competition predicting toxicity from molecular structure, I raised F1 from 0.8220 to **0.8456** over five submissions and placed 17th of 119. I confirmed that 6,965 of 8,349 training examples (83.4%) and 781 of 927 test examples (84.2%) overlapped a public source, but following the notice and my own rule I did not look up answers.",
     },
     brief: {
       what: { ko: "분자 구조 데이터로 독성 여부를 분류하는 하루 개인 경연(SKALA 4기, 119명)", en: "A one-day individual competition classifying toxicity from molecular-structure data (SKALA Cohort 4, 119 participants)" },
@@ -3967,8 +3967,8 @@ export const portfolioProjects = [
         en: "Because the CSV was sorted by molecular weight, splitting without shuffling dropped F1 from 0.817 to 0.750 (found earlier in my team's analysis)\nTo trust validation scores, the split itself had to be fixed first",
       },
       insight: {
-        ko: "경연 데이터의 84.2%가 공개 원본에 있다는 것을 확인\n점수를 쉽게 올릴 길이 있어도 공지와 원칙에 맞지 않으면 쓰지 않는다는 판단",
-        en: "Confirmed that 84.2% of the competition data existed in a public source\nDecided that an easy way to raise the score is off the table if it conflicts with the notice and my rule",
+        ko: "공개 원본 중첩: 학습 6,965/8,349(83.4%), 테스트 781/927(84.2%)\n점수를 쉽게 올릴 길이 있어도 공지와 원칙에 맞지 않으면 쓰지 않는다는 판단",
+        en: "Confirmed that public-source overlap of 6,965/8,349 training examples (83.4%) and 781/927 test examples (84.2%)\nDecided that an easy way to raise the score is off the table if it conflicts with the notice and my rule",
       },
       solution: {
         ko: "RandomForest 기준(0.8220)에서 특성 확장과 여러 모델 섞기, 판정 기준 0.40, 분할 seed 평균 순으로 개선\n친유성과 염기성 질소를 곱한 파생변수로 4차 제출 **0.8456**\n제출 5회: 0.8220, 0.8410, 0.8422, 0.8456, 0.8447",
@@ -3992,13 +3992,13 @@ export const portfolioProjects = [
         "5번 제출로 F1을 0.8220에서 **0.8456**으로 올려 119명 중 17위, 2반 5위",
         "앞선 1조 팀 분석에서 찾은 분할 함정(CSV가 분자량 순이라 섞지 않으면 F1이 0.817에서 0.750으로 떨어짐)을 개인 경연 검증에도 적용",
         "친유성과 염기성 질소를 곱한 파생변수로 최고점 갱신",
-        "경연 데이터의 84.2%가 공개 원본에 있음을 확인했지만 공지와 원칙에 따라 정답 조회를 쓰지 않음",
+        "공개 원본 중첩 테스트 781/927건(84.2%), 학습 6,965/8,349건(83.4%) 확인; 공지·원칙에 따라 정답 조회 미사용",
       ],
       en: [
         "Raised F1 from 0.8220 to **0.8456** over five submissions: 17th of 119 (5th in class\u00a02)",
         "Applied a split trap found earlier in my team's analysis (the CSV was sorted by molecular weight, so an unshuffled split dropped F1 from 0.817 to 0.750) to this competition's validation",
         "Set the best score with a derived feature multiplying lipophilicity by basic nitrogen",
-        "Confirmed 84.2% of the data was in a public source but, per the notice and my rule, did not look up answers",
+        "Confirmed public-source overlap: test 781/927 (84.2%) and train 6,965/8,349 (83.4%); did not look up answers",
       ],
     },
     metrics: [
@@ -4019,8 +4019,8 @@ export const portfolioProjects = [
       {
         value: "84.2%",
         label: {
-          ko: "공개 원본과 겹친 경연 데이터(정답 조회에 쓰지 않음)",
-          en: "Competition data found in a public source (not used for answers)",
+          ko: "공개 원본과 겹친 테스트 데이터(781/927건, 정답 조회 미사용)",
+          en: "Public-source overlap in the test set (781/927, not used to look up answers)",
         },
       },
     ],
@@ -4068,12 +4068,12 @@ export const portfolioProjects = [
       },
     ],
     period: {
-      ko: "2026.10",
-      en: "Oct 2026",
+      ko: "2026.10.06–08 수업 · 10.10 제출",
+      en: "Oct 6–8, 2026 course · submitted Oct 10",
     },
     category: {
-      ko: "SKALA 4기 AIOps 과목 / 개인 서브노트와 조별 과제",
-      en: "SKALA Cohort 4 AIOps course / Individual notebook and team project",
+      ko: "SKALA 4기 모델 서빙 및 AIOps 구성 / 개인·조별 과제",
+      en: "SKALA Cohort 4 Model Serving and AIOps Configuration / Individual & team assignment",
     },
     title: {
       ko: "AI 모델 운영 실습 | 새 모델이 실제 예측에 적용되는지 검증",
@@ -4091,8 +4091,8 @@ export const portfolioProjects = [
       effect: { ko: "production-v6에서 production-v7로 응답 전환 확인, 승격 확인 기준을 응답 버전으로 재정의", en: "Confirmed responses switched from production-v6 to production-v7, and redefined the promotion check around the response version" },
     },
     context: {
-      ko: "SKALA 4기 AIOps 과목의 개인 과제(서브노트 58쪽 제출)와 광주 2반 조별 과제 MotiSense(5명)\n개인 과제는 서빙, 재학습, 승격, 드리프트 판정을 직접 돌리며 기록",
-      en: "An individual assignment (58-page notebook submitted) and MotiSense, a five-person team project, in the SKALA Cohort 4 AIOps course\nThe individual assignment recorded serving, retraining, promotion and drift checks run by hand",
+      ko: "SKALA 4기 모델 서빙 및 AIOps 구성(10/6–8 임성열/류홍걸), 개인 과제(10/10 서브노트 58쪽 제출)와 광주 2반 조별 과제 MotiSense(5명)\n개인 과제는 서빙, 재학습, 승격, 드리프트 판정을 직접 돌리며 기록",
+      en: "An individual assignment (58-page notebook submitted Oct 10) and MotiSense, a five-person team project, in the SKALA Cohort 4 Model Serving and AIOps Configuration course (Oct 6–8)\nThe individual assignment recorded serving, retraining, promotion and drift checks run by hand",
     },
     story: {
       problem: {
@@ -4183,12 +4183,12 @@ export const portfolioProjects = [
     sortDate: "2026-09-30",
     stack: ["RAG", "RAGAS", "OpenAI API", "Google Colab"],
     period: {
-      ko: "2026.09(2026.09.30 제출)",
-      en: "Sep 2026 (submitted Sep 30, 2026)",
+      ko: "2026.09.28–30 수업·09.30 제출",
+      en: "Sep 28–30, 2026 course; submitted Sep 30",
     },
     category: {
-      ko: "SKALA 4기 Copyright RAG 종합실습 / 개인 실습",
-      en: "SKALA Cohort 4 Copyright RAG Capstone Lab / Individual lab",
+      ko: "SKALA 4기 RAG Pipeline 설계 및 구축 / 저작권 RAG 종합실습",
+      en: "SKALA Cohort 4 RAG Pipeline Design and Implementation / Copyright RAG Lab",
     },
     title: {
       ko: "저작권 판례 안내 | 생활 속 저작권 질문의 근거 검색 실습",
@@ -4206,8 +4206,8 @@ export const portfolioProjects = [
       effect: { ko: "같은 12문항 기준 Hit@3 0.42에서 0.75, MRR@3 0.38에서 0.67, 질문당 토큰 2,149에서 6,167(약 2.9배)", en: "On the same 12 questions: Hit@3 0.42 to 0.75, MRR@3 0.38 to 0.67, tokens per question 2,149 to 6,167 (about 2.9x)" },
     },
     context: {
-      ko: "SKALA 4기 Copyright RAG 종합실습(개인), 2026.09.30 Colab 노트북 71셀 제출\n정답지를 직접 만들고, 원인을 한 번에 하나씩 바꾸는 순서로 진행",
-      en: "SKALA Cohort 4 Copyright RAG capstone lab (individual); submitted a 71-cell Colab notebook on Sep 30, 2026\nBuilt the answer key myself and changed one cause at a time",
+      ko: "SKALA 4기 RAG Pipeline 설계 및 구축(9/28–30 박병선) 개인 실습, 강사 배포 12문항과 본인 정답지, 2026.09.30 Colab 노트북 71셀 제출\n정답지를 직접 만들고, 원인을 한 번에 하나씩 바꾸는 순서로 진행",
+      en: "SKALA Cohort 4 RAG Pipeline Design and Implementation (Sep 28–30), instructor-provided 12 questions and my answer key; submitted a 71-cell Colab notebook on Sep 30, 2026\nBuilt the answer key myself and changed one cause at a time",
     },
     story: {
       problem: {
