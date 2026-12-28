@@ -25,8 +25,8 @@ export const portfolioProjects = [
       en: "Ansim-Ieum | Scam Prevention and Practice for Seniors",
     },
     summary: {
-      ko: "어르신이 의심 문자와 전화를 받기 전에 상황을 연습하고 스스로 판단하도록 돕는 웹 서비스입니다.\n어르신이 낯선 문자와 전화를 받았을 때 혼자 판단해야 하는 시간을 줄이려는 예방 교육 웹 서비스입니다. 어머니의 문의를 계기로 SKT 공모전에서 시작해 2026년 9월 국립광주과학관 마이AI랩 선정 개인 과제로 이어졌습니다. 사기 상황 연습(20개 사례)과 의심 문자 확인을 기획·구축하고 검증 기준과 현장 실증을 맡았습니다. 200건의 AI 작성 검증문자(사기100·정상100, 본인 표시)의 유효 2회 내부 측정에서 사기 100건을 놓치지 않았지만 정상 문자 8%에 경고했습니다. 11/13·11/24 두 회차 참여 합계 25명(중복 여부 미확인), 목표50명 미달·만족도 미측정입니다. 실제 현장에서 접속과 첫 사용 흐름의 중요성도 확인했습니다.",
-      en: "A website that helps seniors rehearse suspicious texts and calls and make their own decisions before encountering real scams.\nA preventive training website for seniors who need to judge suspicious texts and calls on their own. Starting from my mother's question and an SKT contest entry, it became an individual Gwangju National Science Museum My AI Lab project selected in September 2026. I planned scam rehearsals (20 scenarios) and text checking, designed validation criteria and ran field sessions. Two valid internal runs on 200 AI-authored, self-labeled texts (100 scam, 100 normal) missed none of the 100 scams but flagged 8% of normal texts. Attendance totaled 25 over Nov 13 and 24 (duplicates unverified), below the goal of 50; satisfaction was not measured. Fieldwork showed the importance of access and first-use flow.",
+      ko: "어르신이 의심 문자와 전화를 받기 전에 상황을 연습하고 스스로 판단하도록 돕는 웹 서비스입니다. 어머니의 문의를 계기로 SKT 공모전에서 시작해 2026년 9월 국립광주과학관 마이AI랩 선정 개인 과제로 이어졌습니다. 사기 상황 연습(20개 사례)과 의심 문자 확인을 기획·구축하고 200건의 AI 작성 검증문자(사기100·정상100, 개인 정답 표시)의 유효 2회 내부 측정에서 사기 100건을 놓치지 않았으나 정상 문자 8%에 경고했습니다. 11/13·11/24 두 회차 참여 합계 25명(중복 미확인), 목표50명 미달·만족도 미측정입니다.",
+      en: "A website that helps seniors rehearse suspicious texts and calls and make their own decisions before encountering real scams. Starting from my mother's question and an SKT contest entry, it became an individual Gwangju National Science Museum My AI Lab project in September 2026. I planned 20 practice scenarios and text checking and designed the validation. Two valid internal runs on 200 AI-authored, self-labeled texts (100 scam, 100 normal) missed none of the 100 scam texts but flagged 8% of normal ones. Attendance totaled 25 over Nov 13 and 24 (duplicates unverified), below the target of 50; satisfaction was not measured.",
     },
     brief: {
       what: { ko: "어르신이 사기 문자와 전화를 미리 연습하는 예방 교육 웹 서비스, 마이AI랩 선정 개인 과제", en: "Web service where seniors rehearse scam texts and calls beforehand; individual project selected for My AI Lab" },
@@ -269,8 +269,8 @@ export const portfolioProjects = [
       en: "Incident Response AI Helper | Finding Server and Database Runbooks",
     },
     summary: {
-      ko: "서버나 DB에 문제가 생겼을 때 당직 엔지니어가 필요한 대응 매뉴얼을 빠르게 찾도록 돕는 모의 실습입니다.\n기업 당직 엔지니어가 서버·DB 장애 때 대응 매뉴얼을 신속히 찾도록 돕는 AI 도우미를 개선한 SKALA 4기 개인 과제입니다(2026.10.20~22, 박창렴 강사 AI 서비스 개발 미니프로젝트). 강사 제공 LangGraph·MCP 원본과 모의 모니터링, 런북 6개를 바탕으로 RAG/검수/비용 최적화를 7개 구성으로 분리했습니다. 자체 합성 질문 60개를 구성별 3회씩 1,260회 실행해, 정답 매뉴얼이 있는 별도 시험 문제에서 필수 매뉴얼 누락률을 56%→9%로 줄였습니다. 외부 AI 작성 15문항에서는 누락률 58%로 떨어졌고 실제 장애 환경은 아니었습니다. 기능 추가보다 효과별 기여와 한계를 검증하는 법을 배웠습니다.",
-      en: "A simulated exercise on helping on-call engineers quickly find the right runbook when server or database incidents occur.\nAn individual SKALA Cohort 4 lab (Oct 20–22, 2026, instructor Park Chang-ryeom's AI service mini-project) improving a helper that lets on-call engineers find the right server or database incident runbook. With instructor-provided LangGraph/MCP starter code, simulated monitoring and six runbooks, I separated RAG, response review and cost optimizations into seven configurations. I ran 60 self-authored synthetic questions three times per configuration (1,260 API runs). Required-runbook misses dropped from 56% to 9% among held-out questions with a correct runbook; misses on 15 externally AI-authored questions were 58%. This was not a production deployment. I learned to isolate contributions and report limits rather than merely add features.",
+      ko: "서버나 DB에 문제가 생겼을 때 당직 엔지니어가 필요한 대응 매뉴얼을 빠르게 찾도록 돕는 모의 실습입니다. 2026.10.20~22 SKALA 4기 AI 서비스 개발 미니프로젝트 개인 과제로, 강사 제공 LangGraph·MCP 원본과 모의 모니터링, 런북 6개를 바탕으로 RAG·검수·비용 최적화를 7개 구성으로 분리했습니다. 자체 합성 질문 60개를 구성별 3회씩 1,260회 실행했으며 정답 매뉴얼이 있는 별도 시험 질문에서 필수 매뉴얼 누락률을 56%→9%로 줄였습니다. 외부 AI 작성 15문항에서는 누락률 58%였고 실제 장애 환경은 아니었습니다.",
+      en: "A simulated exercise on helping on-call engineers quickly find the right runbook when server or database incidents occur. In this individual SKALA mini-project (Oct 20–22, 2026), I used instructor-provided LangGraph/MCP starter code, simulated monitoring and six runbooks, separating RAG, review and cost optimizations into seven configurations. Across 60 synthetic questions, seven configurations and three repeats (1,260 API runs), required-runbook misses fell from 56% to 9% among held-out questions that had a correct runbook. Misses were 58% on 15 questions authored by another AI. This was not a production deployment.",
     },
     brief: {
       what: { ko: "강사 제공 장애 대응 에이전트에 개선을 스위치로 붙여 효과를 가린 SKALA 4기 개인 평가 과제", en: "SKALA Cohort 4 individual task: added improvements to an instructor-provided incident agent as switches and isolated each effect" },
@@ -609,8 +609,8 @@ export const portfolioProjects = [
       en: "Fictional Employee Policy Chatbot | Small AI Model Training and Response Quality Verification",
     },
     summary: {
-      ko: "직원이 인사팀에 연락하기 전 재택근무·보안·복지 규정을 물어볼 수 있도록 교수 제공 가상 회사 챗봇을 학습·평가한 개인 실습입니다.\n직원이 재택근무·교육비·보안 규정을 인사팀에 묻기 전에 안내받는 가상 사내 챗봇을 추가 학습하는 SKALA 4기 개인 실습입니다(2026.8.12~13, 임성열 교수, 16시간). 교수 제공 Human AI Corporation 규정 QA(학습 582건·검증 97건·평가 20문항)와 Qwen2.5-1.5B로 LoRA 학습을 실행하고 1~3회 학습 결과를 비교했습니다. 교육용 합산 점수는 0.0862→0.3852였지만 사실 정확도가 아닙니다. 평가 20문항 중 15문항에 환각 검사가 없었고, 가이드 권장 384토큰 설정에서 정답 148/582건(25.4%)이 잘렸습니다. 개선된 숫자보다 측정과 데이터의 신뢰성부터 확인해야 한다는 점을 배웠습니다.",
-      en: "An individual lab using an instructor-provided fictional company chatbot to answer staff questions about working remotely, security and employee benefits before contacting HR.\nAn individual SKALA Cohort 4 lab (Aug 12–13, 2026, instructor Im Seong-yeol, 16 hours) on a fictional employee policy chatbot that answers HR, welfare and security questions before staff contact HR. Using the instructor-provided Human AI Corporation policy Q&A (582 training, 97 validation, 20 evaluation questions) and Qwen2.5-1.5B, I ran LoRA fine-tuning and compared one to three epochs. The course composite score rose from 0.0862 to 0.3852; this is not factual accuracy. Hallucination checks were absent for 15/20 questions, and the guide-recommended 384-token setting truncated 148/582 answers (25.4%). I learned to validate measurement and data before trusting a better score.",
+      ko: "직원이 인사팀에 연락하기 전 재택근무·보안·복지 규정을 물어볼 수 있도록 교수 제공 가상 회사 챗봇을 학습·평가한 개인 실습입니다. 2026.8.12~13 임성열 교수의 SKALA 4기 16시간 개인 실습에서 가상 Human AI Corporation 규정 QA(학습 582건·검증 97건·평가 20문항)와 Qwen2.5-1.5B로 LoRA 학습을 실행했습니다. 교육용 합산 점수는 0.0862→0.3852였지만 사실 정확도가 아닙니다. 평가 20문항 중 15문항에 환각 검사가 없었고, 가이드 권장 384토큰 설정에서 정답 148/582건(25.4%)이 잘렸습니다. 측정과 데이터의 신뢰성부터 검증해야 한다는 것을 배웠습니다.",
+      en: "An individual lab using an instructor-provided fictional company chatbot to answer staff questions about working remotely, security and employee benefits before contacting HR. In a 16-hour SKALA Cohort 4 individual lab (Aug 12–13, 2026), I ran LoRA training using instructor-provided Human AI Corporation policy Q&A (582 training, 97 validation, 20 evaluation questions) with Qwen2.5-1.5B. The course composite score rose from 0.0862 to 0.3852; this was not factual accuracy. Hallucination checks were absent for 15/20 questions and the guide-recommended setting of 384 tokens truncated answers for 148/582 training samples (25.4%). I learned to verify measurement and data before trusting a better score.",
     },
     brief: {
       what: { ko: "교수 제공 가상 사내 규정 안내 챗봇, SKALA 4기 개인 실습(임성열 교수, 2026.8.12~13, 16시간)", en: "Instructor-provided fictional employee-policy chatbot, individual SKALA Cohort 4 lab (Aug 12–13, 2026, 16 hours)" },
@@ -653,13 +653,13 @@ export const portfolioProjects = [
       ko: [
         "점수 4.5배 상승을 성과로 적지 않고 **평가 지표의 검사 범위부터 확인**",
         "Hallucination 검사가 20문항 중 5문항에만 적용된다는 것을 코드에서 확인",
-        "max_length 설정으로 학습 샘플 582건 중 148건(25.4%)의 정답이 잘린 것을 사후 감사로 발견",
+        "가이드 권장 max_length 384에서 학습 샘플 582건 중 148건(25.4%)의 정답이 잘린 것을 사후 감사로 발견(코드 기본값 512)",
         "내 판단 실패 2건을 보고서에 기록(초기 소요 시간 추정을 믿고 중단, 검증 없이 메모리 설정 변경)",
       ],
       en: [
         "Did not report the 4.5× gain as a result before **checking what the metric actually covers**",
         "Confirmed in code that the hallucination check applied to only 5 of 20 questions",
-        "Found in a post-hoc audit that my max_length setting cut off the answers in 148 of 582 training samples (25.4%)",
+        "A post-hoc audit found that the guide-recommended max_length of 384 truncated answers in 148 of 582 training samples (25.4%); the code default was 512.",
         "Recorded two of my own judgment failures in the report (stopping a run on an early time estimate, changing a memory setting without checking)",
       ],
     },
@@ -899,8 +899,8 @@ export const portfolioProjects = [
       en: "CampusHub | Academic Enrollment and Grade Data: SQL Analysis and Accuracy Verification",
     },
     summary: {
-      ko: "교수가 제공한 가상 학사관리 시스템의 성적·수강 데이터를 조회하고, 첫 수강 학생을 하락으로 잘못 계산하는 오류를 바로잡은 개인 SQL 실습입니다. 별도 구매 데이터의 재구매율도 검증했습니다.\n교수가 제공한 CampusHub 가상 학사관리 데이터베이스의 성적·수강 정보를 조회하고 정확성을 검증한 개인 SQL 실습입니다(2026.7.24, SKALA 4기 스마트 데이터 이해 및 활용 Day2, 백정열/김덕우). Q24에서 이전 성적이 없는 첫 수강 학생을 '하락'으로 오분류한 902/2,302건(39.2%, 고아 ID 2건 포함)을 CASE의 NULL 선처리로 교정했습니다. 수정 전 하락1,876·상승426, 수정 후 하락974·첫 수강902·상승426입니다. Q16의 EXCEPT 집합 검증은 별도 문항이며, 별도 구매 데이터의 재구매율은 172/1,698=10.13%로 바로잡았습니다. 수업 보고서 118페이지, 25문항 수행 및 87장 캡처로 기록했습니다.",
-      en: "An individual SQL lab on instructor-provided fictional academic grades and enrollment data that corrected the false decline classification of first-time enrollments; a separate purchase-data exercise verified repeat purchase rates.\nAn individual SKALA Cohort 4 SQL lab on instructor-provided fictional CampusHub academic data (Jul 24, 2026, Smart Data Understanding and Application Day 2). I examined grades and enrollments, correcting Q24's CASE logic so NULL previous grades are treated as first enrollment rather than decline: 902/2,302 rows (39.2%, including two orphan IDs). Before correction: 1,876 decline and 426 rise; after: 974 decline, 902 first enrollment, 426 rise. Q16 independently used EXCEPT for set verification. In a separate purchase-data exercise I corrected the repurchase metric to 172/1,698 (10.13%). The course report documents 25/25 tasks, 118 pages and 87 captures.",
+      ko: "교수가 제공한 가상 학사관리 시스템의 성적·수강 데이터를 조회하고, 첫 수강 학생을 하락으로 잘못 계산하는 오류를 바로잡은 개인 SQL 실습입니다. 별도 구매 데이터의 재구매율도 검증했습니다. 2026.7.24 SKALA 4기 스마트 데이터 이해 및 활용 Day2(백정열/김덕우)의 Q24에서 LAG의 이전 성적 NULL을 CASE에서 먼저 분류해 902/2,302건(39.2%, 고아 ID 2건 포함)의 오분류를 교정했습니다. 수정 전 하락1,876·상승426, 수정 후 하락974·첫 수강902·상승426입니다. Q16의 EXCEPT 집합 검증은 별도 문항이며, 구매 데이터의 재구매율은 172/1,698=10.13%로 정정했습니다. 118쪽 보고서에 25문항·87장 캡처를 남겼습니다.",
+      en: "An individual SQL lab on instructor-provided fictional academic grades and enrollment data that corrected the false decline classification of first-time enrollments; a separate purchase-data exercise verified repeat purchase rates. In the SKALA Cohort 4 Smart Data Understanding and Application Day 2 lab (Jul 24, 2026), I corrected Q24 so CASE handles NULL previous grades from LAG first: 902 of 2,302 enrollment rows (39.2%, including two orphan IDs) were reclassified. Before: 1,876 decline and 426 rise; after: 974 decline, 902 first enrollment, 426 rise. Q16 separately used EXCEPT for set verification. The purchase-rate exercise corrected the rate to 172/1,698 (10.13%). My 118-page report documents 25 tasks and 87 captures.",
     },
     brief: {
       what: { ko: "SKALA 4기 개인 DB 종합실습: 교수 제공 CampusHub 학사관리·별도 구매 데이터 SQL 검증", en: "Individual SKALA database lab: instructor-provided CampusHub academic data and separate purchase-data SQL validation" },
@@ -942,14 +942,14 @@ export const portfolioProjects = [
     highlights: {
       ko: [
         "30일 내 재구매율 정의를 다시 세워 **분모를 2,228명에서 1,698명으로** 바로잡고 10.13%로 정정, 오류 하나만 고치면 8.98%로 더 틀어지는 상쇄 구조 확인",
-        "종합실습 2(고급 SQL)에서 NULL이 끼어든 삼값 논리 결함을 규명해 오분류 902건 교정, EXCEPT로 집합 검증",
+        "CampusHub Q24에서 LAG의 이전 성적 NULL을 CASE에서 우선 분류하여 첫 수강 902건을 교정. Q16 EXCEPT 집합 검증은 별도 문항",
         "학사관리 DB를 엔티티 5개, 3NF로 설계하고 RESTRICT와 CASCADE 옵션 구분",
         "순차 스캔을 끈 조건에서 5회 반복 실측으로 실행 계획 비교",
         "강사 개별 평가 피드백 100점(S+), 세부 실습 3개 각 100점(S)",
       ],
       en: [
         "Rebuilt the 30-day repurchase-rate definition, correcting the **denominator from 2,228 to 1,698** customers (10.13%), and found that fixing only one error made it worse (8.98%)",
-        "In lab 2 (advanced SQL), traced a three-valued-logic flaw involving NULL and corrected 902 misclassified rows, verified with EXCEPT",
+        "In CampusHub Q24, corrected 902 first-enrollment rows by checking LAG's NULL previous grade first in CASE. Q16 EXCEPT set verification was a separate exercise.",
         "Designed an academic database with 5 entities in 3NF, distinguishing RESTRICT from CASCADE",
         "Compared execution plans with 5 repeated runs under sequential scans disabled",
         "100 points (S+) in the instructor's individual feedback, with 100 (S) on each of the three labs",
@@ -997,12 +997,12 @@ export const portfolioProjects = [
       ko: [
         "10.10%가 정상처럼 보였는데 무엇을 보고 다시 검증했나요?",
         "오류 하나만 고치면 8.98%로 더 틀어지는 이유를 설명해 주세요.",
-        "NULL 때문에 902건이 잘못 분류된 원리와 EXCEPT로 확인한 방법은 무엇인가요?",
+        "Q24에서 이전 성적 NULL로 첫 수강 902건이 잘못 분류된 이유와 CASE 수정 방법은 무엇인가요? 별도 Q16에서는 EXCEPT를 어떻게 사용했나요?",
       ],
       en: [
         "10.10% looked normal; what made you verify it again?",
         "Why does fixing only one of the two errors make the rate worse, at 8.98%?",
-        "How did NULL misclassify 902 rows, and how did you confirm the fix with EXCEPT?",
+        "Why were 902 first enrollments misclassified in Q24 due to NULL, and how did you fix CASE? How did you use EXCEPT in the separate Q16 exercise?",
       ],
     },
     heroImage: "/projects/skala-db-sql-lab/repurchase_rate_decompose.webp",
@@ -1043,8 +1043,8 @@ export const portfolioProjects = [
       en: "ARGUS | Semiconductor Fab Part Replacement Approval Support",
     },
     summary: {
-      ko: "설비 담당자가 부품 교체를 신청하면 필요한 검토 근거를 모아 안전관리자가 승인 여부를 판단하도록 돕는 모의 서비스입니다.\n반도체 공장의 설비 담당자가 부품 교체를 요청할 때 규격·법령·안전서류에 흩어진 근거를 한 흐름에서 검토하고 안전관리자가 승인 여부를 결정하도록 돕는 모의 서비스입니다(2026.9.2~4, SKALA 4기 AI 웹 서비스 설계, 5명 팀). 팀원 현직자 인터뷰를 통해 가설을 보완했고, 저는 팀 백엔드 설계와 최종 발표 및 개인 저장소 검증을 맡았습니다. 3일간 AI 고정 응답(Mock)으로 승인 흐름을 시험하고 OpenAPI 명세·DBML ERD·41장 발표자료를 남겼습니다. 실제 공장 데이터·승인시간 단축의 실측은 없으며, AI는 근거를 모으고 사람은 최종 판단한다는 설계 원칙을 배웠습니다.",
-      en: "A simulated workflow that gathers review evidence for a safety manager to decide whether to approve a requested equipment part replacement.\nA simulated workflow for semiconductor fab staff requesting part replacement: collect scattered specification, regulatory and safety-document evidence for the safety manager to approve or reject (Sep 2–4, 2026, five-person SKALA AI web service design mini-project). A teammate's practitioner interview helped correct assumptions. I handled backend design for the team, the final presentation and verification in my separate repository. We tested the approval flow with fixed mock AI responses in three days and produced OpenAPI specifications, a DBML ERD and a 41-slide deck. We did not measure real factory data or approval time. The design principle was AI gathers evidence, people decide.",
+      ko: "설비 담당자가 부품 교체를 신청하면 필요한 검토 근거를 모아 안전관리자가 승인 여부를 판단하도록 돕는 모의 서비스입니다. 2026.9.2~4 SKALA 4기 AI 웹 서비스 설계 5명 팀 과제로, 팀원 현직자 인터뷰를 통해 가설을 보완했고 저는 팀 저장소 백엔드 설계, 최종 발표 및 개인 저장소 검증을 맡았습니다. AI 고정 응답(Mock)으로 승인 흐름을 시험하고 OpenAPI 명세·DBML ERD·41장 발표자료를 남겼습니다. 실제 공장 데이터·승인시간 단축의 실측은 없으며 AI는 근거를 모으고 사람은 최종 판단한다는 원칙을 배웠습니다.",
+      en: "A simulated workflow that gathers review evidence for a safety manager to decide whether to approve a requested equipment part replacement. In this five-person SKALA mini-project (Sep 2–4, 2026), a teammate's practitioner interview helped correct assumptions. I handled team backend design, the final presentation and verification in my separate repository. We tested the approval workflow with fixed mock responses and produced OpenAPI specifications, a DBML ERD and a 41-slide deck. No real factory data or approval-time savings were measured; AI gathers evidence and people decide.",
     },
     notice: {
       ko: "아래 화면, 기술 스택, 수치는 팀 작업과 병행해 만든 **개인 저장소 기준**입니다. 5명 팀 공식 저장소는 Java와 Spring Boot로 구현했습니다.",
@@ -2317,8 +2317,8 @@ export const portfolioProjects = [
       en: "DailyLog | Conversational Daily Reflection Service",
     },
     summary: {
-      ko: "매일 빈 화면에서 무엇을 쓸지 막히는 사용자가 질문에 답하며 하루를 기록하고 다음 행동을 정하도록 돕는 팀 서비스입니다.\n하루가 끝나도 빈 기록 화면 앞에서 무엇을 쓸지 막히는 사용자를 위해, AI가 질문을 먼저 던지고 다음 행동을 추천하는 회고 서비스입니다(2026.2~4, SSAFY 14기 특화 프로젝트 6명 팀). SSAFY 교육생 설문에서 입력 시작의 부담을 확인했고, PM·프론트엔드로 사용자 여정과 부족한 정보만 묻는 질문 흐름, 우선순위와 화면을 설계했습니다. 음성 입력·검색·추천은 팀 구현입니다. 광주1반 8팀 중 3등을 받았지만 완료 3분은 목표지 실측 성과가 아닙니다. 11월 개인 후속 검증에서 결함을 수정하고 출시 기준 미충족도 확인했습니다.",
-      en: "A team service helping users who struggle with a blank diary page reflect on their day by answering prompts and choose a next action.\nA six-person SSAFY Cohort 14 specialized project (Feb–Apr 2026) for people who struggle to start a daily reflection: AI asks questions first and recommends a next action. A trainee survey identified the difficulty of starting. As PM and frontend contributor I shaped the user journey, question flow for missing information, priorities and UI; voice, retrieval and recommendation were team work. We placed third among eight teams in Gwangju Class 1, but three-minute completion was a target rather than a measured outcome. In November I independently retested defects and found unresolved release requirements.",
+      ko: "매일 빈 화면에서 무엇을 쓸지 막히는 사용자가 질문에 답하며 하루를 기록하고 다음 행동을 정하도록 돕는 팀 서비스입니다. 2026.2~4 SSAFY 14기 특화 6명 팀 프로젝트에서 교육생 설문을 바탕으로 PM·프론트엔드를 맡아 사용자 여정, 부족한 정보만 묻는 질문 흐름, 우선순위와 화면을 설계했습니다. 음성 입력·검색·추천은 팀 구현입니다. 광주1반 8팀 중 3등, 기록 완료 3분은 실측이 아닌 목표입니다. 11월에는 개인 후속 검증에서 결함을 수정하고 출시 기준 미충족도 확인했습니다.",
+      en: "A team service helping users who struggle with a blank diary page reflect on their day by answering prompts and choose a next action. In the six-person SSAFY Cohort 14 specialized project (Feb–Apr 2026), a trainee survey identified difficulty starting a record. As PM/frontend contributor I shaped the journey, question flow for missing information, priorities and UI; voice, retrieval and recommendations were team work. We placed third of eight teams in Gwangju Class 1, while three-minute completion was a target, not a measured outcome. In November I independently retested defects and found unresolved release requirements.",
     },
     brief: {
       what: { ko: "AI 질문으로 회고와 다음 행동 추천을 돕는 서비스, SSAFY 특화 프로젝트 6명 팀(PM, 프론트엔드)", en: "Service using AI questions for reflection and next-action recommendation; SSAFY specialized project, six-person team (PM, frontend)" },
