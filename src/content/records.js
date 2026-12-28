@@ -139,8 +139,8 @@ export const training = [
     period: "2026.07 - 2026.12",
     name: { ko: "SKALA(SK AI Leader Academy) 4기", en: "SKALA (SK AI Leader Academy), Cohort 4" },
     lines: {
-      ko: ["SK AX 운영, 수료(2026.07.14 - 2026.12.11)", "DB/SQL 종합실습 강사 개별 평가 피드백 100점(S+등급, 최고 등급)"],
-      en: ["Run by SK AX; completed (Jul 14 - Dec 11, 2026)", "DB/SQL capstone lab: 100 points (grade S+, the top grade) in the instructor's individual evaluation feedback"],
+      ko: ["SK AX 운영, 수료(2026.07.14 - 2026.12.11)", "스마트 데이터 이해 및 활용 DB/SQL 종합실습 강사 개별 평가 100점(S+등급, 최고 등급)"],
+      en: ["Run by SK AX; completed (Jul 14 - Dec 11, 2026)", "Smart Data Understanding and Application DB/SQL lab: 100 points (grade S+, the top grade) in individual instructor evaluation feedback"],
     },
   },
   {
@@ -218,13 +218,13 @@ export const principles = [
       ko: [
         "Spring Boot 실습: \"바뀐 필드만 UPDATE된다\"는 내 주석을 실행 로그로 반증하고 회고에 과정을 그대로 기록",
         "저작권 RAG 실습: 직접 만든 정답지가 틀렸고 모델이 맞았음을 원문을 다시 읽어 확인하고 정정",
-        "안심이음 최종결과보고 발표자료: 못 한 것부터 기재(어르신 50명, 2회 목표에 20명, 1회, 만족도 미측정)",
+        "안심이음 11/16 최종결과보고: 첫 회차 20명·1회로 목표50명/2회 미달, 만족도 미측정. 11/24 후속 5명으로 두 회차 참여 합계 25건(중복 미확인)",
         "장애 대응 에이전트 Ablation: 같은 부하로 다시 쟀더니 사라진 결론을 보고서에서 정정",
       ],
       en: [
         "Spring Boot lab: disproved my own comment (\"only changed fields are updated\") with run logs and kept the whole process in my notes",
         "Copyright RAG lab: re-read the source, confirmed my answer key was wrong and the model was right, and corrected it",
-        "Ansim-Ieum final report deck: leads with what I did not achieve (target 50 seniors in 2 sessions, actual 20 in 1, satisfaction not measured)",
+        "Ansim-Ieum Nov 16 final report: 20 attendees in the first session, short of the 50-person/two-session target, satisfaction not measured. Five further attendances Nov 24: total 25, unique participants unverified.",
         "Incident-response agent ablation: corrected the report when a finding disappeared under equal-load re-measurement",
       ],
     },
@@ -253,12 +253,12 @@ export const principles = [
     cases: {
       ko: [
         "SKT 「모두의 Promp.T」: \"판별해줘\"가 아니라 \"판별해주지 마\"로 뒤집은 훈련 코치 프롬프트, 어머니가 사기 의심 문자 앞에서 망설인 일이 출발점",
-        "안심이음: 같은 생각을 어르신 대상 사기 예방 연습으로 확장, 어르신 25명이 참여한 현장 실증 2회",
+        "안심이음: 같은 생각을 어르신 사기 예방 연습으로 확장, 현장 실증 2회 참여 합계 25건(중복 여부 미확인)",
         "졸업논문: 마르쿠제 『일차원적 인간』을 읽고 \"자기결정\" 개념을 정리",
       ],
       en: [
         "SKT 'Promp.T for Everyone': a training-coach prompt that flips \"detect it for me\" into \"don't detect it for me\"; it began when my mother hesitated over a suspected scam text",
-        "Ansim-Ieum: took the same idea to scam-prevention practice for seniors, with two field sessions and 25 senior participants",
+        "Ansim-Ieum: took the same idea to senior scam-prevention practice, with 25 attendances across two field sessions (unique participants unverified)",
         "Graduation thesis: read Marcuse's One-Dimensional Man and wrote on the concept of self-determination",
       ],
     },
