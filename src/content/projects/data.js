@@ -21,12 +21,12 @@ export const portfolioProjects = [
       en: "Selected project, Gwangju National Science Museum 2026 My AI Lab 'AI-Ieum Project'",
     },
     title: {
-      ko: "안심이음 | 어르신이 사기 문자와 전화를 미리 겪어 보는 예방 교육 서비스",
-      en: "Ansim-Ieum | A Scam-Prevention Training Service Where Seniors Rehearse Scam Texts and Calls",
+      ko: "안심이음 | 어르신 보이스피싱 예방·훈련 서비스",
+      en: "Ansim-Ieum | Scam Prevention and Practice for Seniors",
     },
     summary: {
-      ko: "어르신이 문자와 전화 사기를 실제로 겪기 전에 미리 연습하는 웹 서비스입니다. 의심 문자를 확인하는 기능이 함께 있고, 성능을 재는 시험용 문장 모음인 검증셋 200건(사기 100, 정상 100)에서 규칙과 AI를 함께 썼을 때 **사기 문자 100건을 모두 잡았습니다**(유효 2회 측정, 정답 표시 1명). 그 대신 정상 문자의 8.0%에 '조심' 경고가 붙었습니다.",
-      en: "A web service where seniors practice handling scam texts and calls before they meet a real one, with a companion feature for checking suspicious texts. On a 200-item validation set, a set of test texts used to measure performance (100 scam, 100 normal), rules plus AI **caught all 100 scam texts** (two valid runs, labels by one person). In exchange, 8.0% of normal texts received a 'caution' warning.",
+      ko: "어르신이 의심 문자와 전화를 받기 전에 상황을 연습하고 스스로 판단하도록 돕는 웹 서비스입니다.\n어르신이 낯선 문자와 전화를 받았을 때 혼자 판단해야 하는 시간을 줄이려는 예방 교육 웹 서비스입니다. 어머니의 문의를 계기로 SKT 공모전에서 시작해 2026년 9월 국립광주과학관 마이AI랩 선정 개인 과제로 이어졌습니다. 사기 상황 연습(20개 사례)과 의심 문자 확인을 기획·구축하고 검증 기준과 현장 실증을 맡았습니다. 200건의 AI 작성 검증문자(사기100·정상100, 본인 표시)의 유효 2회 내부 측정에서 사기 100건을 놓치지 않았지만 정상 문자 8%에 경고했습니다. 11/13·11/24 두 회차 참여 합계 25명(중복 여부 미확인), 목표50명 미달·만족도 미측정입니다. 실제 현장에서 접속과 첫 사용 흐름의 중요성도 확인했습니다.",
+      en: "A website that helps seniors rehearse suspicious texts and calls and make their own decisions before encountering real scams.\nA preventive training website for seniors who need to judge suspicious texts and calls on their own. Starting from my mother's question and an SKT contest entry, it became an individual Gwangju National Science Museum My AI Lab project selected in September 2026. I planned scam rehearsals (20 scenarios) and text checking, designed validation criteria and ran field sessions. Two valid internal runs on 200 AI-authored, self-labeled texts (100 scam, 100 normal) missed none of the 100 scams but flagged 8% of normal texts. Attendance totaled 25 over Nov 13 and 24 (duplicates unverified), below the goal of 50; satisfaction was not measured. Fieldwork showed the importance of access and first-use flow.",
     },
     brief: {
       what: { ko: "어르신이 사기 문자와 전화를 미리 연습하는 예방 교육 웹 서비스, 마이AI랩 선정 개인 과제", en: "Web service where seniors rehearse scam texts and calls beforehand; individual project selected for My AI Lab" },
@@ -265,12 +265,12 @@ export const portfolioProjects = [
       en: "SKALA Cohort 4 Individual Assignment / AI Agent Evaluation",
     },
     title: {
-      ko: "장애 대응 에이전트 Ablation | 개선을 하나씩 켜고 끄며 무엇이 효과였는지 나눠 잰 평가 설계",
-      en: "Incident-Response Agent Ablation | Switching Each Improvement On and Off to Measure Which One Worked",
+      ko: "장애 대응 AI 도우미 | 서버·DB 장애 매뉴얼 안내 실습",
+      en: "Incident Response AI Helper | Finding Server and Database Runbooks",
     },
     summary: {
-      ko: "강사 제공 장애 대응 에이전트에 RAG(문서 검색), Judge(답을 내보내기 전 AI 검사), 비용 최적화를 설정 스위치로 붙이고 7개 구성으로 비교했습니다. 처음 보는 시험 문제 36개 중 정답 매뉴얼이 있는 질문에서 **필수 매뉴얼 누락이 56%에서 9%로** 줄었고, 채점하는 AI가 후한지도 따로 쟀습니다.",
-      en: "I added RAG, a judge, and cost optimizations to an instructor-provided incident-response agent as config switches and compared seven configurations. Among the holdout questions (of 36) that have a matching runbook, **missed required runbooks fell from 56% to 9%**, and I separately measured how lenient the grading AI was.",
+      ko: "서버나 DB에 문제가 생겼을 때 당직 엔지니어가 필요한 대응 매뉴얼을 빠르게 찾도록 돕는 모의 실습입니다.\n기업 당직 엔지니어가 서버·DB 장애 때 대응 매뉴얼을 신속히 찾도록 돕는 AI 도우미를 개선한 SKALA 4기 개인 과제입니다(2026.10.20~22, 박창렴 강사 AI 서비스 개발 미니프로젝트). 강사 제공 LangGraph·MCP 원본과 모의 모니터링, 런북 6개를 바탕으로 RAG/검수/비용 최적화를 7개 구성으로 분리했습니다. 자체 합성 질문 60개를 구성별 3회씩 1,260회 실행해, 정답 매뉴얼이 있는 별도 시험 문제에서 필수 매뉴얼 누락률을 56%→9%로 줄였습니다. 외부 AI 작성 15문항에서는 누락률 58%로 떨어졌고 실제 장애 환경은 아니었습니다. 기능 추가보다 효과별 기여와 한계를 검증하는 법을 배웠습니다.",
+      en: "A simulated exercise on helping on-call engineers quickly find the right runbook when server or database incidents occur.\nAn individual SKALA Cohort 4 lab (Oct 20–22, 2026, instructor Park Chang-ryeom's AI service mini-project) improving a helper that lets on-call engineers find the right server or database incident runbook. With instructor-provided LangGraph/MCP starter code, simulated monitoring and six runbooks, I separated RAG, response review and cost optimizations into seven configurations. I ran 60 self-authored synthetic questions three times per configuration (1,260 API runs). Required-runbook misses dropped from 56% to 9% among held-out questions with a correct runbook; misses on 15 externally AI-authored questions were 58%. This was not a production deployment. I learned to isolate contributions and report limits rather than merely add features.",
     },
     brief: {
       what: { ko: "강사 제공 장애 대응 에이전트에 개선을 스위치로 붙여 효과를 가린 SKALA 4기 개인 평가 과제", en: "SKALA Cohort 4 individual task: added improvements to an instructor-provided incident agent as switches and isolated each effect" },
@@ -454,12 +454,12 @@ export const portfolioProjects = [
       en: "SKALA Cohort 4 Capstone Lab / Model Development & Tuning",
     },
     title: {
-      ko: "이탈예측 모델링 | Test는 기록만 하고 선택은 교차검증으로만 한 모델 선택",
-      en: "Churn Modeling | Selecting Models by Cross-Validation Only, Keeping the Test Set as a Record",
+      ko: "가상 저축은행 고객 이탈 예측 | 거래 중단 가능성 분석 실습",
+      en: "Virtual Savings Bank Customer Churn | Predictive Analysis Lab",
     },
     summary: {
-      ko: "가상 저축은행의 고객 이탈 예측 실습에서 예측 성능 지표 **AUC를 0.7722에서 0.8646으로** 올렸습니다(Validation과 Test 평균). Test 점수로는 모델을 고르지 않는다는 기준을 지켰습니다.",
-      en: "In a churn-prediction lab for a fictional savings bank, I raised **AUC from 0.7722 to 0.8646** (mean of validation and test) while never selecting a model on test scores.",
+      ko: "저축은행 담당자가 거래를 중단할 가능성이 큰 고객을 미리 파악할 수 있도록 가상 고객 데이터를 분석한 실습입니다.\n가상 저축은행의 고객 이탈 예측 실습에서 예측 성능 지표 **AUC를 0.7722에서 0.8646으로** 올렸습니다(Validation과 Test 평균). Test 점수로는 모델을 고르지 않는다는 기준을 지켰습니다.",
+      en: "A lab analyzing fictional customer data so a savings bank can identify customers at risk of leaving.\nIn a churn-prediction lab for a fictional savings bank, I raised **AUC from 0.7722 to 0.8646** (mean of validation and test) while never selecting a model on test scores.",
     },
     brief: {
       what: { ko: "가상 저축은행 고객 이탈을 예측하는 SKALA 4기 개인 종합실습", en: "SKALA Cohort 4 individual capstone lab predicting customer churn for a fictional savings bank" },
@@ -605,23 +605,23 @@ export const portfolioProjects = [
       en: "SKALA Cohort 4 Individual Assignment / sLLM Fine-tuning",
     },
     title: {
-      ko: "sLLM LoRA 평가 감사 | 4.5배 오른 점수를 그대로 믿지 않고 평가 코드부터 점검",
-      en: "sLLM LoRA Evaluation Audit | Checking the Evaluation Code Before Trusting a 4.5× Score Gain",
+      ko: "가상 회사 사내 규정 안내 챗봇 | 소형 AI 모델 학습과 답변 품질 검증",
+      en: "Fictional Employee Policy Chatbot | Small AI Model Training and Response Quality Verification",
     },
     summary: {
-      ko: "추가 학습(파인튜닝)으로 점수가 0.0862에서 0.3852로 올랐지만, 평가 코드와 제 설정을 점검해 **\"형식은 배웠지만 사실은 못 배웠다\"**는 결론을 냈습니다. 모델은 공개 모델 Qwen2.5-1.5B, 학습 방식은 LoRA입니다.",
-      en: "Further training (fine-tuning) raised the score from 0.0862 to 0.3852, but auditing the evaluation code and my own settings led to the conclusion: **\"it learned the format, not the facts.\"** The model was the open Qwen2.5-1.5B, trained with LoRA.",
+      ko: "직원이 인사팀에 연락하기 전 재택근무·보안·복지 규정을 물어볼 수 있도록 교수 제공 가상 회사 챗봇을 학습·평가한 개인 실습입니다.\n직원이 재택근무·교육비·보안 규정을 인사팀에 묻기 전에 안내받는 가상 사내 챗봇을 추가 학습하는 SKALA 4기 개인 실습입니다(2026.8.12~13, 임성열 교수, 16시간). 교수 제공 Human AI Corporation 규정 QA(학습 582건·검증 97건·평가 20문항)와 Qwen2.5-1.5B로 LoRA 학습을 실행하고 1~3회 학습 결과를 비교했습니다. 교육용 합산 점수는 0.0862→0.3852였지만 사실 정확도가 아닙니다. 평가 20문항 중 15문항에 환각 검사가 없었고, 가이드 권장 384토큰 설정에서 정답 148/582건(25.4%)이 잘렸습니다. 개선된 숫자보다 측정과 데이터의 신뢰성부터 확인해야 한다는 점을 배웠습니다.",
+      en: "An individual lab using an instructor-provided fictional company chatbot to answer staff questions about working remotely, security and employee benefits before contacting HR.\nAn individual SKALA Cohort 4 lab (Aug 12–13, 2026, instructor Im Seong-yeol, 16 hours) on a fictional employee policy chatbot that answers HR, welfare and security questions before staff contact HR. Using the instructor-provided Human AI Corporation policy Q&A (582 training, 97 validation, 20 evaluation questions) and Qwen2.5-1.5B, I ran LoRA fine-tuning and compared one to three epochs. The course composite score rose from 0.0862 to 0.3852; this is not factual accuracy. Hallucination checks were absent for 15/20 questions, and the guide-recommended 384-token setting truncated 148/582 answers (25.4%). I learned to validate measurement and data before trusting a better score.",
     },
     brief: {
-      what: { ko: "Qwen2.5-1.5B LoRA 파인튜닝 점수의 평가 코드를 점검한 SKALA 4기 개인 과제", en: "SKALA Cohort 4 individual task auditing the evaluation code behind a Qwen2.5-1.5B LoRA fine-tuning score" },
-      pain: { ko: "점수가 0.0862에서 0.3852로 4.5배 올랐지만 무엇을 재는 점수인지 확인되지 않음", en: "Score rose 4.5x (0.0862 to 0.3852) but what it measured had not been checked" },
-      solution: { ko: "평가 범위와 내 설정의 한계를 밝힌 감사 보고서, 결론은 형식은 배웠지만 사실은 못 배웠다", en: "An audit report on the metric's coverage and my own settings, concluding it learned the format, not the facts" },
+      what: { ko: "교수 제공 가상 사내 규정 안내 챗봇, SKALA 4기 개인 실습(임성열 교수, 2026.8.12~13, 16시간)", en: "Instructor-provided fictional employee-policy chatbot, individual SKALA Cohort 4 lab (Aug 12–13, 2026, 16 hours)" },
+      pain: { ko: "직원은 사내 규정을 정확히 알아야 하지만 추가 학습 점수 0.0862→0.3852가 사실 정확도를 뜻하는지 확인되지 않음", en: "Employees need accurate policy answers, but the fine-tuning composite score of 0.0862→0.3852 does not establish factual accuracy" },
+      solution: { ko: "교수 제공 자료로 Qwen2.5-1.5B LoRA를 학습하고, 평가 범위와 가이드 권장 설정의 한계를 밝힌 감사 보고서", en: "A report on LoRA fine-tuning with instructor-provided materials, evaluating the check coverage and limitations of the guide-recommended setting" },
       how: { ko: "평가 코드를 문항 유형별로 읽어 검사 범위를 표로 정리하고, 학습 샘플 잘림을 사후 점검", en: "Read the evaluation code by question type to tabulate check coverage, then audited training-sample truncation after the fact" },
       effect: { ko: "측정 결과: 환각 검사는 20문항 중 5문항에만 적용, 학습 샘플 582건 중 148건(25.4%)의 정답이 잘림", en: "Measured: hallucination check covered only 5 of 20 questions; answers were truncated in 148 of 582 training samples (25.4%)" },
     },
     context: {
-      ko: "SKALA 4기 sLLM 파인튜닝 개인 과제, Base 모델과 SFT 모델 비교 서브노트\nAI 도구와 함께 점검했고 최종 검증은 직접 수행\n점수는 과제 평가 코드 기준이며, 그 코드에 환각 검사 공백이 있다는 점을 함께 기록",
-      en: "An individual sLLM fine-tuning assignment comparing the base and SFT models\nI reviewed it with AI tools and did the final verification myself\nThe score follows the assignment's evaluation code, and I recorded that the code has a gap in hallucination checks",
+      ko: "2026.8.12~13 임성열 교수 sLLM 구현 및 파인튜닝(16시간), 개인 실습\n교수 제공 Human AI Corporation 인사·보안·복지 QA: 학습582·검증97·평가20(known15/unknown5)\n1일차 제공 검색 결과 분석(직접 검색 재현 아님), 2일차 Qwen2.5-1.5B LoRA 학습·평가 감사\nAI 도구와 함께 점검했고 최종 검증 직접 수행; 교육 평가 합산 점수의 환각 검사 공백 기록",
+      en: "Aug 12–13, 2026 (16 hours), individual sLLM fine-tuning lab\nInstructor-provided Human AI Corporation HR/security/welfare Q&A: train 582, validation 97, evaluation 20 (15 known/5 unknown)\nDay 1 analyzed supplied retrieval outputs without reproducing search; Day 2 ran Qwen2.5-1.5B LoRA and audited evaluation\nUsed AI tools with personal final verification; recorded the hallucination-check gap in the course composite score",
     },
     story: {
       problem: {
@@ -633,8 +633,8 @@ export const portfolioProjects = [
         en: "For 15 of 20 questions, the hallucination check was disabled in code\nThe top-scoring item (total 0.702) was an answer that invented a grade not in the source\nThe reported 0.0 hallucination rate covered only the 5 questions where the check was on",
       },
       solution: {
-        ko: "평가 코드를 문항 유형별로 읽어 검사 범위를 표로 정리\n내 설정 감사: max_length 384 설정에서 **학습 샘플 582건 중 148건(25.4%)의 정답이 잘림**(기본값 512였다면 18건)\n점수와 함께 지표의 한계를 보고서에 명시",
-        en: "Read the evaluation code by question type and tabulated what each check covers\nAudited my own setting: with max_length at 384, **the answers of 148 of 582 training samples (25.4%) were truncated** (18 would have been at the default 512)\nReported the metric's limits alongside the score",
+        ko: "문항 유형별로 평가 코드의 검사 범위를 표로 정리\n가이드 권장 max_length 384 설정에서 **학습 샘플 582건 중 148건(25.4%)의 정답이 잘림**(코드 기본값512 기준 길이 분석상 18건, 재학습 성과 아님)\n점수와 함께 지표와 설정의 한계를 보고서에 명시",
+        en: "Mapped evaluation-code coverage by question type\nAt the guide-recommended max_length of 384, **148 of 582 training answers (25.4%) were truncated** (length audit estimates 18 at code default 512; not a retraining result)\nReported limitations of the metric and configuration alongside the score",
       },
     },
     team: {
@@ -684,8 +684,8 @@ export const portfolioProjects = [
       {
         value: "25.4%",
         label: {
-          ko: "내 설정으로 정답이 잘린 학습 샘플(582건 중 148건)",
-          en: "Training samples truncated by my setting (148 of 582)",
+          ko: "가이드 권장384 설정에서 정답이 잘린 학습 샘플(582건 중148건)",
+          en: "Training answers truncated at guide-recommended 384-token setting (148 of 582)",
         },
       },
       {
@@ -749,12 +749,12 @@ export const portfolioProjects = [
       en: "SKALA Cohort 4 Shared Project / MSA Team Lab",
     },
     title: {
-      ko: "P-Match | 팀 전체를 막던 인증 오류의 원인을 찾아 재현하고 검증한 B2B 조달 매칭 플랫폼",
-      en: "P-Match | Tracing, Reproducing, and Verifying the Auth Error That Blocked the Whole Team on a B2B Procurement Platform",
+      ko: "P-Match | 기업 구매 담당자와 공급사를 잇는 조달 매칭 플랫폼",
+      en: "P-Match | B2B Procurement Matching Platform",
     },
     summary: {
-      ko: "구매기업과 공급기업을 잇는 B2B 조달 매칭 서비스의 6명 팀 실습입니다. User 도메인을 맡아 **팀 전체를 막던 role 충돌의 원인을 규명**하고, 해결안과 검증 테스트 14건을 만들었습니다.",
-      en: "A six-person team lab building a B2B procurement matching service. Owning the User domain, I **traced the role conflict that blocked the whole team**, proposed fixes, and wrote 14 verification tests.",
+      ko: "구매기업과 공급기업 담당자가 거래처를 찾고 로그인해 자신의 정보를 조회할 수 있도록 설계한 B2B 조달 팀 실습입니다.\n구매기업과 공급기업을 잇는 B2B 조달 매칭 서비스의 6명 팀 실습입니다. User 도메인을 맡아 **팀 전체를 막던 role 충돌의 원인을 규명**하고, 해결안과 검증 테스트 14건을 만들었습니다.",
+      en: "A team lab connecting purchasing companies and suppliers so their staff can find counterparties, log in and view their own information.\nA six-person team lab building a B2B procurement matching service. Owning the User domain, I **traced the role conflict that blocked the whole team**, proposed fixes, and wrote 14 verification tests.",
     },
     brief: {
       what: { ko: "구매기업과 공급기업을 잇는 B2B 조달 매칭 서비스, SKALA 4기 6명 팀 실습(User 도메인 담당)", en: "B2B procurement matching service, SKALA Cohort 4 six-person team lab (User domain owner)" },
@@ -895,23 +895,23 @@ export const portfolioProjects = [
       en: "SKALA Cohort 4 Comprehensive Lab / Database & SQL",
     },
     title: {
-      ko: "DB/SQL 종합실습 | 정상처럼 보이던 재구매율에서 서로 상쇄된 오류 두 개를 정의부터 다시 검증해 정정",
-      en: "DB/SQL Comprehensive Lab | Re-verifying a Repurchase Rate from Its Definition and Correcting Two Offsetting Errors",
+      ko: "CampusHub | 학사관리 데이터베이스의 성적·수강 데이터 분석 및 정확성 검증 실습",
+      en: "CampusHub | Academic Enrollment and Grade Data: SQL Analysis and Accuracy Verification",
     },
     summary: {
-      ko: "학사관리 DB 설계부터 고급 SQL, 성능 튜닝까지 다룬 개인 종합실습입니다. 재구매율 지표의 오류 두 개가 서로 상쇄돼 정상처럼 보이던 것을 정정했고, 강사 개별 평가 피드백에서 **100점(S+)**을 받았습니다.",
-      en: "An individual comprehensive lab covering schema design, advanced SQL, and performance tuning. I corrected a repurchase-rate metric in which two errors had been cancelling each other out, and received **100 points (S+)** in the instructor's individual feedback.",
+      ko: "교수가 제공한 가상 학사관리 시스템의 성적·수강 데이터를 조회하고, 첫 수강 학생을 하락으로 잘못 계산하는 오류를 바로잡은 개인 SQL 실습입니다. 별도 구매 데이터의 재구매율도 검증했습니다.\n교수가 제공한 CampusHub 가상 학사관리 데이터베이스의 성적·수강 정보를 조회하고 정확성을 검증한 개인 SQL 실습입니다(2026.7.24, SKALA 4기 스마트 데이터 이해 및 활용 Day2, 백정열/김덕우). Q24에서 이전 성적이 없는 첫 수강 학생을 '하락'으로 오분류한 902/2,302건(39.2%, 고아 ID 2건 포함)을 CASE의 NULL 선처리로 교정했습니다. 수정 전 하락1,876·상승426, 수정 후 하락974·첫 수강902·상승426입니다. Q16의 EXCEPT 집합 검증은 별도 문항이며, 별도 구매 데이터의 재구매율은 172/1,698=10.13%로 바로잡았습니다. 수업 보고서 118페이지, 25문항 수행 및 87장 캡처로 기록했습니다.",
+      en: "An individual SQL lab on instructor-provided fictional academic grades and enrollment data that corrected the false decline classification of first-time enrollments; a separate purchase-data exercise verified repeat purchase rates.\nAn individual SKALA Cohort 4 SQL lab on instructor-provided fictional CampusHub academic data (Jul 24, 2026, Smart Data Understanding and Application Day 2). I examined grades and enrollments, correcting Q24's CASE logic so NULL previous grades are treated as first enrollment rather than decline: 902/2,302 rows (39.2%, including two orphan IDs). Before correction: 1,876 decline and 426 rise; after: 974 decline, 902 first enrollment, 426 rise. Q16 independently used EXCEPT for set verification. In a separate purchase-data exercise I corrected the repurchase metric to 172/1,698 (10.13%). The course report documents 25/25 tasks, 118 pages and 87 captures.",
     },
     brief: {
-      what: { ko: "학사관리 DB 설계부터 고급 SQL, 성능 튜닝까지 다룬 SKALA 4기 개인 종합실습", en: "SKALA Cohort 4 individual capstone lab covering database design, advanced SQL, and performance tuning" },
+      what: { ko: "SKALA 4기 개인 DB 종합실습: 교수 제공 CampusHub 학사관리·별도 구매 데이터 SQL 검증", en: "Individual SKALA database lab: instructor-provided CampusHub academic data and separate purchase-data SQL validation" },
       pain: { ko: "재구매율이 오류 두 개가 서로 상쇄돼 정상처럼 보임(초안 10.10%)", en: "The repurchase rate looked normal (draft 10.10%) because two errors offset each other" },
       solution: { ko: "분자와 분모 정의를 따로 검증해 바로잡은 지표와 SQL", en: "A corrected metric and queries, with numerator and denominator definitions verified separately" },
-      how: { ko: "리뷰의 분모 지적 뒤 자체 검증으로 두 오류를 함께 수정하고 EXCEPT로 집합 검증, 순차 스캔을 끈 조건에서 5회 반복 실측", en: "After an outside review, verified on my own and fixed both errors together, checked sets with EXCEPT, and measured 5 repeated runs with sequential scans disabled" },
+      how: { ko: "Q24 LAG 이전 성적 NULL을 CASE에서 먼저 분류해 첫 수강 오류 교정. Q16 EXCEPT 집합 검증은 별도 문항; 재구매율 분자·분모 검증 및 성능 실험도 별개", en: "For Q24, CASE checks LAG's NULL previous grade first to correct first-enrollment classification. The Q16 EXCEPT set test, purchase-rate validation and performance experiment are separate." },
       effect: { ko: "재구매율 분모를 2,228명에서 1,698명으로 바로잡아 10.13%로 정정, 종합실습 2에서 오분류 902건 교정", en: "Corrected the repurchase-rate denominator from 2,228 to 1,698 customers (10.13%), and fixed 902 misclassified rows in lab 2" },
     },
     context: {
-      ko: "SKALA 4기 DB/SQL 종합실습(개인), 실습 세 개가 각각 100점(S)\n완성된 답을 베끼지 않고 쿼리를 직접 작성\n주석은 가이드 문구를 옮기지 않고 이해한 내용을 내 표현으로 다시 정리한다는 원칙으로 진행",
-      en: "SKALA Cohort 4 DB/SQL comprehensive lab (individual); each of the three labs scored 100 (S)\nWrote the queries myself instead of copying finished answers\nI worked on the principle of restating comments in my own words instead of copying the guide",
+      ko: "SKALA 4기 DB/SQL 종합실습(개인), 실습 세 개가 각각 100점(S)\n2026.7.24 스마트 데이터 이해 및 활용 Day2(백정열/김덕우): 교수 제공 CampusHub 학생1,000·수강2,302(고아 ID2)·고객500·주문3,000·사원311, PostgreSQL17 psql, 25/25·118p·87캡처\nQ24 개인 902건 수정은 4인 팀 데이터 분석과 구분",
+      en: "SKALA Cohort 4 individual comprehensive DB/SQL lab; each lab scored 100 (S)\nJul 24, 2026 Smart Data Understanding and Application Day 2: instructor-provided CampusHub data (1,000 students, 2,302 enrollments including 2 orphan IDs, 500 customers, 3,000 orders, 311 employees), PostgreSQL 17 psql, 25/25 tasks, 118-page report, 87 captures\nQ24's 902-row individual correction is distinct from the four-person team data-analysis exercise.",
     },
     story: {
       problem: {
@@ -923,8 +923,8 @@ export const portfolioProjects = [
         en: "One error let future orders into the numerator; the other let customers without a full 30-day window into the denominator\nThe lesson: even when a number looks plausible, verify the numerator and denominator definitions separately",
       },
       solution: {
-        ko: "두 오류를 함께 고쳐 10.13%로 정정(분모 1,698명, 분자 172명)\nNULL이 끼어든 삼값 논리 결함을 규명해 **오분류 902건 교정**, EXCEPT로 집합 검증\n순차 스캔을 끈 조건에서 5회 반복 실측, Materialized View(미리 계산해 저장해 둔 집계표) 갱신 비용과 잠금 영향 분석\n종합실습 2는 psql 실행 화면 87장으로 기록",
-        en: "Fixed both errors together and corrected the rate to 10.13% (1,698 customers in the denominator, 172 in the numerator)\nTraced a three-valued-logic flaw involving NULL and **corrected 902 misclassified rows**, verified with EXCEPT\nMeasured 5 repeated runs with sequential scans disabled, and analyzed the refresh cost and locking of a materialized view (a stored, precomputed summary table)\nRecorded capstone lab 2 in 87 psql captures",
+        ko: "두 오류를 함께 고쳐 재구매율 10.13%로 정정(분모 1,698명, 분자 172명)\nCampusHub Q24: LAG 이전 성적 NULL을 CASE에서 먼저 판별하여 첫 수강 902/2,302건을 하락에서 분리(하락1,876→974·첫902·상승426). Q16 EXCEPT는 별도 문항\n순차 스캔을 끈 조건에서 5회 반복 실측, Materialized View 갱신 비용과 잠금 영향 분석\n종합실습 2는 psql 실행 화면 87장으로 기록",
+        en: "Corrected both purchase-rate errors to 10.13% (172/1,698)\nCampusHub Q24: CASE now checks NULL from LAG first, moving 902 of 2,302 enrollments from decline to first enrollment (decline 1,876→974, first 902, rise 426). Q16 EXCEPT was a separate exercise\nMeasured five repeated runs with sequential scans disabled and analyzed Materialized View refresh costs and locking\nRecorded 87 psql execution captures in comprehensive lab 2",
       },
     },
     team: {
@@ -1039,12 +1039,12 @@ export const portfolioProjects = [
       en: "SKALA Cohort 4 Mini-project / AI Web Service Design",
     },
     title: {
-      ko: "ARGUS | 반도체 fab 부품 교체 승인을 돕는 온프레미스 AI 에이전트",
-      en: "ARGUS | An On-Premise AI Agent for Semiconductor Fab Part-Replacement Approval",
+      ko: "ARGUS | 반도체 공장 설비 부품 교체 승인 지원 서비스",
+      en: "ARGUS | Semiconductor Fab Part Replacement Approval Support",
     },
     summary: {
-      ko: "반도체 공장(fab) 설비의 부품 교체 요청이 들어오면 AI 에이전트가 규격과 호환, 법령과 조문, 안전서류를 검토해 근거를 붙이는 흐름입니다(3일 범위에서는 에이전트를 고정 응답으로 두고 흐름만 검증). **승인 여부는 안전관리자가 결정**하며, 외부 전송을 기본으로 막고 사내에 설치해 쓰는(온프레미스) 승인 워크플로우 서비스입니다.",
-      en: "An on-premise approval workflow for semiconductor fab part replacements: AI agents review spec compatibility, applicable regulations, and safety documents and attach the evidence, while the safety manager makes the approval decision.",
+      ko: "설비 담당자가 부품 교체를 신청하면 필요한 검토 근거를 모아 안전관리자가 승인 여부를 판단하도록 돕는 모의 서비스입니다.\n반도체 공장의 설비 담당자가 부품 교체를 요청할 때 규격·법령·안전서류에 흩어진 근거를 한 흐름에서 검토하고 안전관리자가 승인 여부를 결정하도록 돕는 모의 서비스입니다(2026.9.2~4, SKALA 4기 AI 웹 서비스 설계, 5명 팀). 팀원 현직자 인터뷰를 통해 가설을 보완했고, 저는 팀 백엔드 설계와 최종 발표 및 개인 저장소 검증을 맡았습니다. 3일간 AI 고정 응답(Mock)으로 승인 흐름을 시험하고 OpenAPI 명세·DBML ERD·41장 발표자료를 남겼습니다. 실제 공장 데이터·승인시간 단축의 실측은 없으며, AI는 근거를 모으고 사람은 최종 판단한다는 설계 원칙을 배웠습니다.",
+      en: "A simulated workflow that gathers review evidence for a safety manager to decide whether to approve a requested equipment part replacement.\nA simulated workflow for semiconductor fab staff requesting part replacement: collect scattered specification, regulatory and safety-document evidence for the safety manager to approve or reject (Sep 2–4, 2026, five-person SKALA AI web service design mini-project). A teammate's practitioner interview helped correct assumptions. I handled backend design for the team, the final presentation and verification in my separate repository. We tested the approval flow with fixed mock AI responses in three days and produced OpenAPI specifications, a DBML ERD and a 41-slide deck. We did not measure real factory data or approval time. The design principle was AI gathers evidence, people decide.",
     },
     notice: {
       ko: "아래 화면, 기술 스택, 수치는 팀 작업과 병행해 만든 **개인 저장소 기준**입니다. 5명 팀 공식 저장소는 Java와 Spring Boot로 구현했습니다.",
@@ -1250,12 +1250,12 @@ export const portfolioProjects = [
       en: "Google x Solana AI Agentic Hackathon",
     },
     title: {
-      ko: "장보고(JangBogo) | 에이전트 결제를 가맹점 쪽 정책 엔진이 검증하는 커머스 게이트웨이",
-      en: "JangBogo | A Commerce Gateway Where a Merchant-Side Policy Engine Verifies Agent Payments",
+      ko: "장보고(JangBogo) | AI 구매 요청의 권한과 예산을 확인하는 가맹점 서비스",
+      en: "JangBogo | Merchant Authorization and Budget Check for AI Shopping",
     },
     summary: {
-      ko: "구매 에이전트가 가맹점 견적을 비교하고 온체인으로 결제하면, 가맹점 쪽 결정론 정책 엔진이 위임장 서명, 유효기간, 범위, 카트, 예산, 온체인 지불을 **6단계로 검증**하는 에이전트 커머스 게이트웨이입니다.",
-      en: "An agent-commerce gateway: a buyer agent compares merchant quotes and pays on-chain, while a deterministic merchant-side policy engine verifies mandate signature, expiry, scope, cart, budget, and on-chain payment in six steps.",
+      ko: "AI가 대신 주문한 물건에 대해 가맹점이 구매 권한과 예산을 확인한 뒤 결제 요청을 수락할 수 있도록 기획한 테스트넷 데모입니다.\n구매 에이전트가 가맹점 견적을 비교하고 온체인으로 결제하면, 가맹점 쪽 결정론 정책 엔진이 위임장 서명, 유효기간, 범위, 카트, 예산, 온체인 지불을 **6단계로 검증**하는 에이전트 커머스 게이트웨이입니다.",
+      en: "A testnet demo helping merchants check the authorization and budget for an AI-initiated order before accepting the payment request.\nAn agent-commerce gateway: a buyer agent compares merchant quotes and pays on-chain, while a deterministic merchant-side policy engine verifies mandate signature, expiry, scope, cart, budget, and on-chain payment in six steps.",
     },
     brief: {
       what: { ko: "에이전트 결제를 가맹점 쪽에서 검증하는 커머스 게이트웨이, Google x Solana 해커톤 팀 사공이(등록 2명)", en: "Commerce gateway where the merchant verifies agent payments; Team Sagong-i (two registered members), Google x Solana hackathon" },
@@ -1425,12 +1425,12 @@ export const portfolioProjects = [
       en: "SKT 'Promp.T for Everyone' Contest, Life AX",
     },
     title: {
-      ko: "SKT Promp.T 최우수상작 | 부모님이 사기 문자를 스스로 알아보도록 돕는 훈련 코치 프롬프트",
-      en: "SKT Promp.T Top Excellence Award Entry | A Training-Coach Prompt That Helps Parents Spot Scam Texts on Their Own",
+      ko: "SKT 모두의 Promp.T | 부모님을 위한 사기 문자 판단 연습 코치",
+      en: "SKT Promp.T for Everyone | Scam Text Practice Coach for Parents",
     },
     summary: {
-      ko: "SKT 「모두의 Promp.T」 공모전 Life AX 부문에서 **최우수상을 받은 개인 출품작**입니다. AI에게 주는 지시문(프롬프트)으로, AI가 판별해 주지 않고 질문으로 이끌어 부모님이 문자에서 이상한 곳을 직접 찾게 합니다.",
-      en: "A solo entry that **won the Top Excellence Award** (Life AX category) in SKT's 'Promp.T for Everyone' contest. It is a prompt, the written instructions given to an AI: instead of judging for them, the AI guides with questions so parents find what looks wrong in a text themselves.",
+      ko: "부모님이 의심 문자를 스스로 판단할 수 있도록 정답을 알려주는 대신 질문으로 위험 신호를 찾게 돕는 개인 출품작입니다.\nSKT 「모두의 Promp.T」 공모전 Life AX 부문에서 **최우수상을 받은 개인 출품작**입니다. AI에게 주는 지시문(프롬프트)으로, AI가 판별해 주지 않고 질문으로 이끌어 부모님이 문자에서 이상한 곳을 직접 찾게 합니다.",
+      en: "An individual contest entry that helps parents recognize suspicious-message warning signs themselves through questions rather than simply giving them the answer.\nA solo entry that **won the Top Excellence Award** (Life AX category) in SKT's 'Promp.T for Everyone' contest. It is a prompt, the written instructions given to an AI: instead of judging for them, the AI guides with questions so parents find what looks wrong in a text themselves.",
     },
     brief: {
       what: { ko: "부모님이 사기 문자를 스스로 알아보게 돕는 훈련 코치 프롬프트, SKT 모두의 Promp.T Life AX 부문 개인 출품", en: "Training-coach prompt helping parents spot scam texts themselves; solo entry in SKT 'Promp.T for Everyone' (Life AX)" },
@@ -1629,12 +1629,12 @@ export const portfolioProjects = [
       en: "KRAFTON AI R&D Hackathon Round 1 / Individual",
     },
     title: {
-      ko: "MultiplierBoard | 6비트 이진 곱셈을 하는 작은 트랜스포머 설계 (KRAFTON AI R&D 해커톤 예선)",
-      en: "MultiplierBoard | Designing a Small Transformer for 6-bit Binary Multiplication (KRAFTON AI R&D Hackathon Qualifier)",
+      ko: "MultiplierBoard | 작은 AI 모델로 두 이진수를 곱하는 경연 실습",
+      en: "MultiplierBoard | Binary Multiplication with a Small AI Model",
     },
     summary: {
-      ko: "KRAFTON AI R&D 채용 연계형 해커톤 예선의 개인 과제입니다. 6비트 x 6비트 이진 곱셈을 하는 **가장 작은 트랜스포머를 만드는 과제**에서, 정확성 증명이 붙은 구성 해법과 학습 모델 두 가지를 내고 **제한 시간 4시간 안에 답안을 접수**했습니다. 결과는 본선 미진출입니다.",
-      en: "A solo task from the qualifier of the KRAFTON AI R&D recruitment-linked hackathon. In a task to build the smallest transformer that multiplies two 6-bit numbers, I submitted a constructive solution with a correctness proof and a learned model, and filed the answer within the 4-hour limit. I did not advance to the finals.",
+      ko: "제한된 시간 안에 두 이진수를 곱할 수 있는 작은 모델을 만들고 정확성과 모델 규모를 비교한 개인 과제입니다.\nKRAFTON AI R&D 채용 연계형 해커톤 예선의 개인 과제입니다. 6비트 x 6비트 이진 곱셈을 하는 **가장 작은 트랜스포머를 만드는 과제**에서, 정확성 증명이 붙은 구성 해법과 학습 모델 두 가지를 내고 **제한 시간 4시간 안에 답안을 접수**했습니다. 결과는 본선 미진출입니다.",
+      en: "An individual competition exercise comparing accuracy and model size for multiplying two binary numbers under a fixed time limit.\nA solo task from the qualifier of the KRAFTON AI R&D recruitment-linked hackathon. In a task to build the smallest transformer that multiplies two 6-bit numbers, I submitted a constructive solution with a correctness proof and a learned model, and filed the answer within the 4-hour limit. I did not advance to the finals.",
     },
     brief: {
       what: { ko: "6비트 x 6비트 이진 곱셈을 하는 작은 트랜스포머를 만드는 KRAFTON AI R&D 해커톤 예선 개인 과제", en: "Solo qualifier task of the KRAFTON AI R&D Hackathon: a small transformer for 6-bit x 6-bit binary multiplication" },
@@ -1816,12 +1816,12 @@ export const portfolioProjects = [
       en: "SSAFY Startup Camp",
     },
     title: {
-      ko: "EasyExam(Qlog) | 학원 출제, 채점, 관리를 하나의 루프로 만드는 AI SaaS 사업 피칭",
-      en: "EasyExam (Qlog) | Pitching an AI SaaS That Turns Academy Exam Work into One Loop",
+      ko: "EasyExam(Qlog) | 학원 강사의 시험지 출제·채점 지원 서비스",
+      en: "EasyExam (Qlog) | Exam Preparation and Marking for Academy Teachers",
     },
     summary: {
-      ko: "SSAFY 창업캠프(삼성, JA Korea)에 팀 No Problem으로 참가해 피칭한, 학원 강사용 AI 문제은행, 시험지 생성, 자동 채점 SaaS입니다. **창업관심팀 최우수팀**으로 선정되었습니다.",
-      en: "An AI question-bank, exam-builder, and auto-grading SaaS for academy instructors, pitched by Team No Problem at the SSAFY Startup Camp (Samsung and JA Korea). Selected as Best Team among startup-interest teams.",
+      ko: "학원 강사가 문제 검색, 시험지 만들기, 채점과 학생 약점 분석을 한곳에서 처리하도록 기획한 팀 사업 피칭입니다.\nSSAFY 창업캠프(삼성, JA Korea)에 팀 No Problem으로 참가해 피칭한, 학원 강사용 AI 문제은행, 시험지 생성, 자동 채점 SaaS입니다. **창업관심팀 최우수팀**으로 선정되었습니다.",
+      en: "A team business pitch to help tutors find questions, assemble exams, grade work and review student weak points in one place.\nAn AI question-bank, exam-builder, and auto-grading SaaS for academy instructors, pitched by Team No Problem at the SSAFY Startup Camp (Samsung and JA Korea). Selected as Best Team among startup-interest teams.",
     },
     brief: {
       what: { ko: "학원 강사용 AI 문제은행, 시험지 생성, 자동 채점 SaaS, SSAFY 창업캠프 팀 No Problem(5명) 피칭", en: "AI question bank, exam builder, and auto-grading SaaS for academy instructors; pitched by Team No Problem (5) at SSAFY Startup Camp" },
@@ -2158,12 +2158,12 @@ export const portfolioProjects = [
       en: "Genspark Meetup Seoul Hackathon / Solo entry",
     },
     title: {
-      ko: "GenWing Live | 행사 참가자의 첫 대화를 돕는 네트워킹 웹앱",
-      en: "GenWing Live | Networking Web App for First Conversations at Events",
+      ko: "GenWing Live | 행사 참가자의 첫 만남을 돕는 네트워킹 웹앱",
+      en: "GenWing Live | Networking Web App for Event Participants",
     },
     summary: {
-      ko: "Genspark Meetup Seoul 해커톤(2026.05.16)에서 Genspark OpenClaw 에이전트로 혼자 만들어 당일 17:00에 제출한 네트워킹 웹앱 프로토타입입니다. 참가자 카드, 퀴즈, 관심사 매칭으로 **첫 대화를 유도**합니다. 수상 기록은 없습니다.",
-      en: "A networking web app prototype I built alone with the Genspark OpenClaw agent and submitted at 17:00 on the day of the Genspark Meetup Seoul hackathon (May 16, 2026). It prompts first conversations through participant cards, a quiz and interest matching. No award.",
+      ko: "밋업 참가자가 관심사가 비슷한 사람을 찾고 자연스럽게 첫 대화를 시작하도록 만든 1인 웹앱 프로토타입입니다.\nGenspark Meetup Seoul 해커톤(2026.05.16)에서 Genspark OpenClaw 에이전트로 혼자 만들어 당일 17:00에 제출한 네트워킹 웹앱 프로토타입입니다. 참가자 카드, 퀴즈, 관심사 매칭으로 **첫 대화를 유도**합니다. 수상 기록은 없습니다.",
+      en: "A solo prototype helping meetup participants find people with similar interests and start a first conversation.\nA networking web app prototype I built alone with the Genspark OpenClaw agent and submitted at 17:00 on the day of the Genspark Meetup Seoul hackathon (May 16, 2026). It prompts first conversations through participant cards, a quiz and interest matching. No award.",
     },
     brief: {
       what: { ko: "행사 참가자 아이스브레이킹을 돕는 네트워킹 웹앱 프로토타입, Genspark 해커톤 1인 출품작", en: "Networking web app prototype for event icebreaking, solo entry at the Genspark hackathon" },
@@ -2313,12 +2313,12 @@ export const portfolioProjects = [
       en: "SSAFY specialized project",
     },
     title: {
-      ko: "DailyLog | AI가 먼저 질문하고 다음 행동을 추천하는 회고 서비스",
-      en: "DailyLog | AI-Driven Reflection & Decision Support",
+      ko: "DailyLog | 하루를 기록하고 돌아보는 대화형 회고 서비스",
+      en: "DailyLog | Conversational Daily Reflection Service",
     },
     summary: {
-      ko: "매일 기록을 이어가기 어려운 이유를 **'입력 부담'과 '회고 흐름 단절'**로 정의하고, AI 질문 흐름으로 푼 서비스입니다.",
-      en: "A service that solves user retention issues by defining the problem as 'input friction' and 'broken reflection flows', using AI-driven questioning.",
+      ko: "매일 빈 화면에서 무엇을 쓸지 막히는 사용자가 질문에 답하며 하루를 기록하고 다음 행동을 정하도록 돕는 팀 서비스입니다.\n하루가 끝나도 빈 기록 화면 앞에서 무엇을 쓸지 막히는 사용자를 위해, AI가 질문을 먼저 던지고 다음 행동을 추천하는 회고 서비스입니다(2026.2~4, SSAFY 14기 특화 프로젝트 6명 팀). SSAFY 교육생 설문에서 입력 시작의 부담을 확인했고, PM·프론트엔드로 사용자 여정과 부족한 정보만 묻는 질문 흐름, 우선순위와 화면을 설계했습니다. 음성 입력·검색·추천은 팀 구현입니다. 광주1반 8팀 중 3등을 받았지만 완료 3분은 목표지 실측 성과가 아닙니다. 11월 개인 후속 검증에서 결함을 수정하고 출시 기준 미충족도 확인했습니다.",
+      en: "A team service helping users who struggle with a blank diary page reflect on their day by answering prompts and choose a next action.\nA six-person SSAFY Cohort 14 specialized project (Feb–Apr 2026) for people who struggle to start a daily reflection: AI asks questions first and recommends a next action. A trainee survey identified the difficulty of starting. As PM and frontend contributor I shaped the user journey, question flow for missing information, priorities and UI; voice, retrieval and recommendation were team work. We placed third among eight teams in Gwangju Class 1, but three-minute completion was a target rather than a measured outcome. In November I independently retested defects and found unresolved release requirements.",
     },
     brief: {
       what: { ko: "AI 질문으로 회고와 다음 행동 추천을 돕는 서비스, SSAFY 특화 프로젝트 6명 팀(PM, 프론트엔드)", en: "Service using AI questions for reflection and next-action recommendation; SSAFY specialized project, six-person team (PM, frontend)" },
@@ -2534,12 +2534,12 @@ export const portfolioProjects = [
       en: "SSAFY 2nd-semester common project",
     },
     title: {
-      ko: "Loggy | 논의, 승인, 기록으로 의사결정의 맥락을 남기는 협업 플랫폼",
-      en: "Loggy | Decision Recording & Collaboration Platform",
+      ko: "Loggy | 회의와 의사결정의 근거를 남기는 협업 플랫폼",
+      en: "Loggy | Collaboration Platform for Recording Decisions",
     },
     summary: {
-      ko: "회의와 메신저에 흩어진 논의를 **논의, 승인, 기록의 구조**로 정리해 같은 논의의 반복을 줄이려는 플랫폼입니다.",
-      en: "A platform that organizes scattered discussions into a discussion, approval and record structure to reduce repeated discussions.",
+      ko: "팀원이 이전 논의와 결정의 이유를 나중에도 찾을 수 있도록 논의·승인·기록을 한 흐름에 모은 팀 서비스입니다.\n회의와 메신저에 흩어진 논의를 **논의, 승인, 기록의 구조**로 정리해 같은 논의의 반복을 줄이려는 플랫폼입니다.",
+      en: "A team service that keeps discussions, approvals and the reasons for decisions together so colleagues can retrieve them later.\nA platform that organizes scattered discussions into a discussion, approval and record structure to reduce repeated discussions.",
     },
     brief: {
       what: { ko: "논의, 승인, 기록 구조의 의사결정 협업 플랫폼, SSAFY 팀 프로젝트(본인은 기획, 화면 초안인 와이어프레임과 프로토타입, 발표, 시연)", en: "Decision-recording collaboration platform with discussion, approval, and record structure; SSAFY team project (I handled planning, the screen draft as wireframes and a prototype, the pitch and the demo)" },
@@ -2708,12 +2708,12 @@ export const portfolioProjects = [
       en: "2026 JEJU AWS Global Space Challenge hackathon",
     },
     title: {
-      ko: "Tamna-AI | 제주 재생에너지 출력 제한에 대응하는 분산 데이터센터 입지 분석 기획",
-      en: "Tamna-AI | Distributed Data Center Location Analysis",
+      ko: "Tamna-AI | 제주 잉여 재생에너지를 활용할 데이터센터 입지 분석",
+      en: "Tamna-AI | Data Center Siting Analysis for Surplus Renewable Power in Jeju",
     },
     summary: {
-      ko: "제주 재생에너지 출력 제한 문제를 **계통 혼잡과 수요 불일치 문제**로 다시 보고, 재해 위험을 피하면서 풍력 잠재력이 높은 곳에 데이터센터를 나눠 두는 입지 조합을 찾는 해커톤 결선 기획입니다.",
-      en: "A hackathon finals plan that reframes Jeju's renewable curtailment as grid congestion and demand mismatch, and searches for data-center site combinations with high wind potential while avoiding disaster risk.",
+      ko: "제주 재생에너지 출력 제한 문제에 대응할 수요처로 분산 데이터센터의 후보 입지를 검토한 해커톤 기획입니다.\n제주 재생에너지 출력 제한 문제를 **계통 혼잡과 수요 불일치 문제**로 다시 보고, 재해 위험을 피하면서 풍력 잠재력이 높은 곳에 데이터센터를 나눠 두는 입지 조합을 찾는 해커톤 결선 기획입니다.",
+      en: "A hackathon plan exploring distributed data center sites as potential electricity demand in response to renewable curtailment in Jeju.\nA hackathon finals plan that reframes Jeju's renewable curtailment as grid congestion and demand mismatch, and searches for data-center site combinations with high wind potential while avoiding disaster risk.",
     },
     brief: {
       what: { ko: "제주 재생에너지 출력 제한에 대응하는 데이터센터 입지 분석 서비스 기획, 제주 AWS Global Space Challenge 해커톤 팀(기획 담당)", en: "Plan for a data-center siting service on Jeju's renewable curtailment; Jeju AWS Global Space Challenge hackathon team (planning)" },
@@ -2863,12 +2863,12 @@ export const portfolioProjects = [
       en: "2025 Shinhan Hackathon with SSAFY",
     },
     title: {
-      ko: "Campus Chronicle | 대학생의 성장 데이터를 금융 가치로 잇는 서비스",
-      en: "Campus Chronicle | Growth Data-Driven Financial Service",
+      ko: "Campus Chronicle | 대학생 성장 기록과 금융 혜택을 연결하는 서비스",
+      en: "Campus Chronicle | Connecting Student Growth Records to Financial Benefits",
     },
     summary: {
-      ko: "대학생의 학습, 활동 데이터를 금융 가치와 연결한 플랫폼입니다. **성장 과정으로 신뢰를 쌓고** 금융 혜택을 받습니다.",
-      en: "A platform where students link learning and activity data to financial value, building trust through their growth process.",
+      ko: "학습과 활동 기록이 있는 대학생이 자신의 성장 과정을 금융 혜택 가능성과 연결하도록 제안한 팀 해커톤 기획입니다.\n대학생의 학습, 활동 데이터를 금융 가치와 연결한 플랫폼입니다. **성장 과정으로 신뢰를 쌓고** 금융 혜택을 받습니다.",
+      en: "A team hackathon concept proposing that university students connect their learning and activity histories with possible financial benefits.\nA platform where students link learning and activity data to financial value, building trust through their growth process.",
     },
     brief: {
       what: { ko: "대학생 성장 데이터를 금융 가치와 잇는 앱, 2025 신한 해커톤 with SSAFY 팀 언더독(5명), 본선 진출, 수상 없음", en: "App linking student growth data to financial value; Team Underdog (5) at the 2025 Shinhan Hackathon with SSAFY; reached the finals, no award" },
@@ -3013,12 +3013,12 @@ export const portfolioProjects = [
       en: "2025 Honam IS Coding Challenge (Jeonju ICT Innovation Square)",
     },
     title: {
-      ko: "호남IS 코딩챌린지 | 지역 문제를 하루 안에 디지털 솔루션으로 푸는 대회 참가",
-      en: "Honam IS Coding Challenge | Entering a One-Day Contest on Regional Problems",
+      ko: "호남IS 코딩챌린지 | 지역사회 문제 해결 대회 참가",
+      en: "Honam IS Coding Challenge | Regional Problem-Solving Competition",
     },
     summary: {
-      ko: "지역사회 문제와 특화산업을 주제로 하루 동안 솔루션을 설계하고 구현하는 대회의 본선에 개인으로 참가했습니다.",
-      en: "I took part on my own in the finals of a one-day contest to design and build solutions for regional community and industry problems.",
+      ko: "지역 문제를 하루 동안 디지털 기술로 해결하는 대회의 개인 본선에 참가했습니다. 구체 프로젝트 결과물은 자료 미확보입니다.\n지역사회 문제와 특화산업을 주제로 하루 동안 솔루션을 설계하고 구현하는 대회의 본선에 개인으로 참가했습니다.",
+      en: "An individual finalist participation in a one-day competition for digital regional problem-solving; specific project deliverables are not available.\nI took part on my own in the finals of a one-day contest to design and build solutions for regional community and industry problems.",
     },
     team: {
       ko: "개인 참가",
@@ -3078,12 +3078,12 @@ export const portfolioProjects = [
       en: "SSAFY 14th autonomous project final presentation",
     },
     title: {
-      ko: "Promtree | AI 노하우를 만들고 판매하는 플랫폼",
-      en: "Promtree | Marketplace for Executable AI Know-how",
+      ko: "Promtree | AI 활용 노하우를 바로 실행하는 워크플로우 마켓",
+      en: "Promtree | Ready-to-Run AI Workflow Marketplace",
     },
     summary: {
-      ko: "AI를 잘 쓰는 사람의 노하우를 사용자가 바로 실행할 수 있는 워크플로우 상품으로 제공하는 마켓플레이스입니다.",
-      en: "A marketplace that packages expert AI know-how as executable workflow products users can run immediately.",
+      ko: "AI 사용법이 익숙하지 않은 사람이 다른 사람의 노하우를 필요한 입력만 채워 바로 실행하게 하는 팀 마켓플레이스입니다.\nAI를 잘 쓰는 사람의 노하우를 사용자가 바로 실행할 수 있는 워크플로우 상품으로 제공하는 마켓플레이스입니다.",
+      en: "A team marketplace concept that lets people unfamiliar with AI use others' workflows by entering the required inputs.\nA marketplace that packages expert AI know-how as executable workflow products users can run immediately.",
     },
     brief: {
       what: { ko: "AI 노하우를 실행 가능한 워크플로우 상품으로 파는 마켓플레이스, SSAFY 14기 자율 프로젝트 F107 6명 팀", en: "Marketplace selling AI know-how as executable workflow products; SSAFY Cohort 14 autonomous project, six-person team F107" },
@@ -3345,12 +3345,12 @@ export const portfolioProjects = [
       en: "SSAFY 1st-semester integrated project",
     },
     title: {
-      ko: "S.A.L.E.S | 오프라인 매장 상담을 기록하고 제품을 추천하는 AI CRM",
-      en: "S.A.L.E.S | AI CRM that records in-store consultations and recommends products",
+      ko: "S.A.L.E.S | 가전매장 고객 상담과 제품 추천 서비스",
+      en: "S.A.L.E.S | Appliance Store Consultation and Product Recommendations",
     },
     summary: {
-      ko: "가전 매장 직원이 고객의 지난 상담을 기억하지 못해 설명을 처음부터 다시 하는 문제를, **상담 기록 저장과 AI 제품 추천**으로 푼 2명 팀 Django 프로젝트입니다.",
-      en: "A two-person Django project that addresses in-store staff re-explaining everything because no one remembers a customer's last consultation, by **saving consultation records and recommending products with AI**.",
+      ko: "매장 직원이 고객의 지난 상담을 조회하고 적합한 제품을 추천하며 배송 일정을 관리하도록 돕는 팀 CRM 실습입니다.\n가전 매장 직원이 고객의 지난 상담을 기억하지 못해 설명을 처음부터 다시 하는 문제를, **상담 기록 저장과 AI 제품 추천**으로 푼 2명 팀 Django 프로젝트입니다.",
+      en: "A team CRM lab helping store staff retrieve previous customer consultations, recommend suitable products and manage delivery schedules.\nA two-person Django project that addresses in-store staff re-explaining everything because no one remembers a customer's last consultation, by **saving consultation records and recommending products with AI**.",
     },
     brief: {
       what: { ko: "오프라인 가전 매장용 상담 CRM, SSAFY 1학기 관통 프로젝트 2명 팀(데이터 수집과 정제, 요구사항 정의서와 발표 스크립트 작성 담당)", en: "Consultation CRM for offline appliance stores; SSAFY 1st-semester integrated project, two-person team (I handled data collection and cleaning, the requirements spec and the presentation script)" },
@@ -3522,12 +3522,12 @@ export const portfolioProjects = [
       en: "SKALA Cohort 4 Backend Final Lab / Individual assignment",
     },
     title: {
-      ko: "Ops Sentinel | 동시 요청에서 쏟아지던 500을 락 안의 외부 AI 호출에서 찾아 구조로 수정",
-      en: "Ops Sentinel | Fixing 500s Caused by an AI Call Inside a Lock",
+      ko: "Ops Sentinel | 인프라 이상 상태를 기록하고 확인하는 운영 모니터링 API",
+      en: "Ops Sentinel | Infrastructure Incident Monitoring API",
     },
     summary: {
-      ko: "가상 인프라 지표를 감시하다 이상을 감지하면 사건을 만들고 조치를 기록하는 API입니다. 판단은 규칙 엔진이 하고 LLM은 사후 설명만 맡깁니다. 같은 리소스에 동시 요청 150건씩 3회를 보냈을 때 500이 360건 나던 구조를 고쳐 **450건 전부 201**로 바꿨습니다.",
-      en: "An API that watches virtual infrastructure metrics, opens an incident when it detects an anomaly, and records the response. A rule engine makes the decisions and the LLM only explains afterwards. Under 3 rounds of 150 concurrent requests on the same resource, 360 requests used to fail with 500; after the fix **all 450 returned 201**.",
+      ko: "서버 자원 상태에 이상이 생기면 담당자가 사건과 조치 이력을 확인할 수 있도록 만든 가상 인프라 개인 실습입니다.\n가상 인프라 지표를 감시하다 이상을 감지하면 사건을 만들고 조치를 기록하는 API입니다. 판단은 규칙 엔진이 하고 LLM은 사후 설명만 맡깁니다. 같은 리소스에 동시 요청 150건씩 3회를 보냈을 때 500이 360건 나던 구조를 고쳐 **450건 전부 201**로 바꿨습니다.",
+      en: "An individual simulated infrastructure lab that records incidents and actions when server resource metrics become abnormal.\nAn API that watches virtual infrastructure metrics, opens an incident when it detects an anomaly, and records the response. A rule engine makes the decisions and the LLM only explains afterwards. Under 3 rounds of 150 concurrent requests on the same resource, 360 requests used to fail with 500; after the fix **all 450 returned 201**.",
     },
     brief: {
       what: { ko: "인프라 지표 이상을 감지해 사건을 만들고 조치를 기록하는 백엔드 API, SKALA 4기 백엔드 최종 실습(개인)", en: "A backend API that detects metric anomalies, opens incidents and records responses; SKALA Cohort 4 backend final lab (individual)" },
@@ -3674,12 +3674,12 @@ export const portfolioProjects = [
       en: "Wanted AI Championship 2026 / Submitted entry",
     },
     title: {
-      ko: "RE:RUN | 깨진 업무 자동화를 진단하고 승인 뒤 실패 단계만 다시 돌리는 데모",
-      en: "RE:RUN | A Demo That Diagnoses a Broken Workflow and Reruns Only the Failed Step After Approval",
+      ko: "RE:RUN | 중단된 업무 자동화의 복구를 돕는 데모",
+      en: "RE:RUN | Demo for Recovering Interrupted Workflows",
     },
     summary: {
-      ko: "자연어로 정의한 업무 자동화가 예외 입력에서 깨지면 AI가 진단과 수정안을 내고, 사람이 승인하면 실패한 단계만 다시 돌리는 데모입니다. 나중에 \"정말 스스로 고치는가\"를 사전에 정한 25회로 다시 측정해 보니 **힌트가 있으면 18/25(72%), 힌트를 빼면 0/25**였고, 이 한계를 README에 적었습니다.",
-      en: "A demo in which, when a workflow defined in natural language breaks on an unexpected input, AI proposes a diagnosis and a fix, and after a person approves, only the failed step is rerun. Re-measuring \"does it really fix itself\" over 25 pre-registered runs gave **18/25 (72%) with a hint and 0/25 without one**, and I wrote that limit into the README.",
+      ko: "실무자가 만든 업무 자동화가 중간에 멈췄을 때 원인을 안내하고 확인을 받은 뒤 실패한 단계만 다시 실행하도록 설계한 데모입니다.\n자연어로 정의한 업무 자동화가 예외 입력에서 깨지면 AI가 진단과 수정안을 내고, 사람이 승인하면 실패한 단계만 다시 돌리는 데모입니다. 나중에 \"정말 스스로 고치는가\"를 사전에 정한 25회로 다시 측정해 보니 **힌트가 있으면 18/25(72%), 힌트를 빼면 0/25**였고, 이 한계를 README에 적었습니다.",
+      en: "A demo that explains failures in workflow automation and re-runs only the failed step after a person approves.\nA demo in which, when a workflow defined in natural language breaks on an unexpected input, AI proposes a diagnosis and a fix, and after a person approves, only the failed step is rerun. Re-measuring \"does it really fix itself\" over 25 pre-registered runs gave **18/25 (72%) with a hint and 0/25 without one**, and I wrote that limit into the README.",
     },
     brief: {
       what: { ko: "업무 자동화가 예외 입력에서 깨질 때 진단, 승인, 부분 재실행으로 복구하는 데모, 원티드 AI Championship 2026 과제 제출작", en: "A demo that recovers a broken workflow through diagnosis, approval and partial rerun; an entry submitted to Wanted AI Championship 2026" },
@@ -3805,12 +3805,12 @@ export const portfolioProjects = [
       en: "Personal prototype / Onboarding-training review assistant",
     },
     title: {
-      ko: "AX 첫걸음 | 근거가 붙은 복습 문제를 만들고, 정답이 한 자리에 몰리는 편향을 재서 바로잡은 복습 도우미",
-      en: "AX First Step | A Review Assistant That Builds Grounded Quiz Questions and Fixes the Answer-Position Bias It Measured",
+      ko: "AX 첫걸음 | 신입사원 교육자료 복습 문제 생성 서비스",
+      en: "AX First Step | Review Questions for New Employee Training",
     },
     summary: {
-      ko: "교육 자료를 넣으면 근거가 붙은 복습 문제를 만들고, 근거가 없으면 답을 유보하는 개인 시제품입니다. 생성된 문제의 정답이 **두 번째 보기에 62.5%** 몰린 것을 재서 섞은 뒤 최대 29.2%로 낮췄고, 수치가 좋아졌지만 다른 사례를 악화시킨 수정은 되돌렸습니다.",
-      en: "A personal prototype that turns training material into review questions with cited sources, and withholds an answer when there is no source. I measured that **62.5% of answers landed on the second option**, shuffled them down to at most 29.2%, and reverted a fix whose number improved but which made other cases worse.",
+      ko: "신입사원이 사내 교육자료를 기반으로 근거가 포함된 복습 문제를 풀 수 있도록 만든 개인 시제품입니다.\n교육 자료를 넣으면 근거가 붙은 복습 문제를 만들고, 근거가 없으면 답을 유보하는 개인 시제품입니다. 생성된 문제의 정답이 **두 번째 보기에 62.5%** 몰린 것을 재서 섞은 뒤 최대 29.2%로 낮췄고, 수치가 좋아졌지만 다른 사례를 악화시킨 수정은 되돌렸습니다.",
+      en: "An individual prototype helping new employees practice with questions grounded in their training materials.\nA personal prototype that turns training material into review questions with cited sources, and withholds an answer when there is no source. I measured that **62.5% of answers landed on the second option**, shuffled them down to at most 29.2%, and reverted a fix whose number improved but which made other cases worse.",
     },
     brief: {
       what: { ko: "교육 자료로 근거가 붙은 복습 문제를 만드는 개인 시제품(SKALA LangChain 과제와 같은 주제, 과제 제출물과는 별개)", en: "A personal prototype that builds grounded review questions from training material (same topic as a SKALA LangChain assignment, separate from the submitted assignment)" },
@@ -3943,12 +3943,12 @@ export const portfolioProjects = [
       en: "SKALA Cohort 4 Data Analysis Mini Project Day 2 / Individual competition",
     },
     title: {
-      ko: "독성 예측 경연 | 하루 5번 제출로 F1을 0.8220에서 0.8456으로, 공개 원본 정답을 찾고도 쓰지 않은 판단",
-      en: "Toxicity Prediction Competition | F1 from 0.8220 to 0.8456 in Five Submissions, and Choosing Not to Use a Public Answer Source",
+      ko: "신약 후보 독성 예측 | 분자 데이터 분류 경연",
+      en: "Drug Candidate Toxicity Prediction | Molecular Data Classification Competition",
     },
     summary: {
-      ko: "분자 구조로 독성 여부를 예측하는 하루 경연에서 5번 제출로 F1을 0.8220에서 **0.8456**으로 올려 119명 중 17위를 했습니다. 경연 데이터의 84.2%가 공개 원본에 있다는 것을 확인했지만, 공지와 스스로 정한 원칙에 따라 정답 조회는 쓰지 않았습니다.",
-      en: "In a one-day competition predicting toxicity from molecular structure, I raised F1 from 0.8220 to **0.8456** over five submissions and placed 17th of 119. I confirmed that 84.2% of the competition data existed in a public source, but following the notice and my own rule I did not look up answers.",
+      ko: "신약 후보의 분자 구조 데이터를 이용해 독성 여부를 분류하는 하루 개인 데이터분석 경연입니다.\n분자 구조로 독성 여부를 예측하는 하루 경연에서 5번 제출로 F1을 0.8220에서 **0.8456**으로 올려 119명 중 17위를 했습니다. 경연 데이터의 84.2%가 공개 원본에 있다는 것을 확인했지만, 공지와 스스로 정한 원칙에 따라 정답 조회는 쓰지 않았습니다.",
+      en: "A one-day individual data analysis competition classifying molecular structures by toxicity.\nIn a one-day competition predicting toxicity from molecular structure, I raised F1 from 0.8220 to **0.8456** over five submissions and placed 17th of 119. I confirmed that 84.2% of the competition data existed in a public source, but following the notice and my own rule I did not look up answers.",
     },
     brief: {
       what: { ko: "분자 구조 데이터로 독성 여부를 분류하는 하루 개인 경연(SKALA 4기, 119명)", en: "A one-day individual competition classifying toxicity from molecular-structure data (SKALA Cohort 4, 119 participants)" },
@@ -4076,12 +4076,12 @@ export const portfolioProjects = [
       en: "SKALA Cohort 4 AIOps course / Individual notebook and team project",
     },
     title: {
-      ko: "AIOps 서브노트 | 로그에는 승격, 응답은 그대로였던 조용한 실패를 재현하고 확인 기준을 응답 버전으로 바꿈",
-      en: "AIOps Lab Notebook | Reproducing a Silent Failure (Promoted in the Log, Unchanged in Responses) and Moving the Check to the Response Version",
+      ko: "AI 모델 운영 실습 | 새 모델이 실제 예측에 적용되는지 검증",
+      en: "AI Model Operations Lab | Verifying Actual Model Updates",
     },
     summary: {
-      ko: "재학습 뒤 로그에는 v2 승격이 찍혔는데 예측 응답은 v1 그대로이고 에러도 없던 조용한 실패를 재현했습니다. 원인인 서빙 캐시를 고친 뒤 **서버 재시작 없이 production-v6에서 v7로** 응답이 바뀌는 것을 확인했고, 승격 확인 기준을 로그가 아니라 예측 응답의 버전으로 바꿨습니다.",
-      en: "I reproduced a silent failure in which, after retraining, the log said v2 was promoted while prediction responses stayed on v1, with no error. After fixing the serving cache behind it, I confirmed responses moved **from production-v6 to v7 without a server restart**, and changed the promotion check from the log to the version in the prediction response.",
+      ko: "새 모델을 운영 환경으로 바꾸었을 때 실제 예측 결과에서도 새 버전이 반영되는지 확인한 모델 운영 실습입니다.\n재학습 뒤 로그에는 v2 승격이 찍혔는데 예측 응답은 v1 그대로이고 에러도 없던 조용한 실패를 재현했습니다. 원인인 서빙 캐시를 고친 뒤 **서버 재시작 없이 production-v6에서 v7로** 응답이 바뀌는 것을 확인했고, 승격 확인 기준을 로그가 아니라 예측 응답의 버전으로 바꿨습니다.",
+      en: "A model operations lab checking whether a newly promoted model version is actually reflected in prediction responses.\nI reproduced a silent failure in which, after retraining, the log said v2 was promoted while prediction responses stayed on v1, with no error. After fixing the serving cache behind it, I confirmed responses moved **from production-v6 to v7 without a server restart**, and changed the promotion check from the log to the version in the prediction response.",
     },
     brief: {
       what: { ko: "모델 서빙과 재학습, 승격 흐름을 직접 돌린 AIOps 개인 서브노트(58쪽)와 5명 조별 과제 MotiSense", en: "An individual AIOps lab notebook (58 pages) running serving, retraining and promotion, plus MotiSense, a five-person team project" },
@@ -4191,12 +4191,12 @@ export const portfolioProjects = [
       en: "SKALA Cohort 4 Copyright RAG Capstone Lab / Individual lab",
     },
     title: {
-      ko: "Copyright RAG 종합실습 | 정답지를 직접 만들어 측정하고, 원인을 하나씩 바꿔 Hit@3를 0.42에서 0.75로",
-      en: "Copyright RAG Capstone Lab | Building My Own Answer Key and Changing One Cause at a Time, Hit@3 from 0.42 to 0.75",
+      ko: "저작권 판례 안내 | 생활 속 저작권 질문의 근거 검색 실습",
+      en: "Copyright Case Guidance | Evidence Search for Everyday Copyright Questions",
     },
     summary: {
-      ko: "법을 모르는 사람이 평소 말로 물어도 맞는 판례를 찾는지, 정답지를 직접 만들어 측정하고 원인을 하나씩 바꿔 가며 확인한 개인 RAG 실습입니다. 같은 12문항 기준 **Hit@3 0.42에서 0.75**, Faithfulness 0.784에서 0.909로 올랐고, 같은 문항으로 고치고 다시 잰 값이라는 한계를 함께 적었습니다.",
-      en: "An individual RAG lab checking whether a person with no legal background, asking in everyday words, still gets the right precedent, using an answer key I built and changing one cause at a time. On the same 12 questions, **Hit@3 rose from 0.42 to 0.75** and Faithfulness from 0.784 to 0.909, and I noted that these were re-measured on the same questions I tuned against.",
+      ko: "법률 용어가 낯선 사람이 저작권 상황을 일상 언어로 묻더라도 관련 판례와 답변 근거를 찾도록 돕는 개인 실습입니다.\n법을 모르는 사람이 평소 말로 물어도 맞는 판례를 찾는지, 정답지를 직접 만들어 측정하고 원인을 하나씩 바꿔 가며 확인한 개인 RAG 실습입니다. 같은 12문항 기준 **Hit@3 0.42에서 0.75**, Faithfulness 0.784에서 0.909로 올랐고, 같은 문항으로 고치고 다시 잰 값이라는 한계를 함께 적었습니다.",
+      en: "An individual exercise helping people unfamiliar with legal terminology find relevant cases and evidence using everyday-language copyright questions.\nAn individual RAG lab checking whether a person with no legal background, asking in everyday words, still gets the right precedent, using an answer key I built and changing one cause at a time. On the same 12 questions, **Hit@3 rose from 0.42 to 0.75** and Faithfulness from 0.784 to 0.909, and I noted that these were re-measured on the same questions I tuned against.",
     },
     brief: {
       what: { ko: "저작권 판례를 평소 말로 묻는 질문에 맞게 찾아 답하는 RAG, SKALA 4기 개인 종합실습(Colab 노트북 71셀)", en: "A RAG that finds copyright precedents for questions asked in everyday words; SKALA Cohort 4 individual capstone lab (71-cell Colab notebook)" },
