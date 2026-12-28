@@ -90,3 +90,14 @@ GitHub Actions가 `main` 브랜치 푸시를 감지하면 자동으로 빌드 �
 
 - Create React App와 `react-scripts` 조합 특성상 설치 시 `--legacy-peer-deps` 사용을 권장합니다.
 - GitHub Pages 사용자 사이트 저장소(`jang961111-hash.github.io`)이므로 루트 경로 기준으로 배포됩니다.
+
+### Published asset compatibility (2026-12-28)
+
+For new shared PDF links, use the stable corrected downloads:
+
+- [한국어 portfolio PDF](https://jang961111-hash.github.io/downloads/portfolio-ko.pdf)
+- [English portfolio PDF](https://jang961111-hash.github.io/downloads/portfolio-en.pdf)
+
+The post-build check preserves the exact published JS/CSS bytes from the three fact-corrected releases (Pages builds `1b589fb`, `5b010a9`, `39ebccc`) until the first ordinary build on or after 2027-01-05 KST. Their previously published manifests have no other missing shared assets. Old filenames are not repurposed for new JS/CSS. Pre-audit JS is not restored; readers with an older cached page may need to reload. Old PDF bookmarks intentionally serve the current corrected file, not an outdated archived version. Existing hashed PDF links remain intact. No account, submission, or Pages settings are changed. This is limited compatibility, not a guarantee of continuous uptime or immediate cache invalidation.
+
+During the next regular release after the compatibility window, remove `scripts/compat-assets` and the expired JS/CSS retention list using the normal review and build process; retain the stable and legacy PDF aliases.
